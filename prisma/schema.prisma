@@ -2,6 +2,9 @@ generator client {
   provider = "prisma-client"
   output   = "../src/generated/prisma"
   runtime  = "bun"
+  // Vercel turns each .ts file into .js, so an import of "./enums.ts" is not found there.
+  // Bun resolves "./enums.js" to the .ts file everywhere else.
+  importFileExtension = "js"
 }
 
 datasource db {
