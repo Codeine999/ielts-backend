@@ -1,6 +1,18 @@
-import { readdirSync, readFileSync } from 'node:fs';
-import { join } from 'node:path';
 import { Elysia } from 'elysia';
+import fourDayWeek from './en/four-day-week.json';
+import full1 from './en/full-1.json';
+import full2 from './en/full-2.json';
+import full3 from './en/full-3.json';
+import full4 from './en/full-4.json';
+import full5 from './en/full-5.json';
+import full6 from './en/full-6.json';
+import full7 from './en/full-7.json';
+import full8 from './en/full-8.json';
+import full9 from './en/full-9.json';
+import listening1 from './en/listening-1.json';
+import placement from './en/placement.json';
+import plan from './en/plan.json';
+import urbanAllotment from './en/urban-allotment.json';
 
 /** Languages the web app can ask for with the X-Lang header. Everything is stored in Thai. */
 export type Lang = 'th' | 'en';
@@ -14,9 +26,25 @@ export const langOf = (headers: Headers): Lang => (headers.get(LANG_HEADER) === 
  * needs no change, plans and results saved earlier are covered, and a text without a translation
  * is simply shown in Thai.
  */
-const EN_DIR = join(import.meta.dirname, 'en');
+// Imported one by one, not read from the folder: a serverless build only packs what is imported.
+// A new file in en/ needs its line here; test/localize-files.test.ts fails until it has one.
 const ENGLISH = new Map<string, string>(
-  readdirSync(EN_DIR).flatMap((file) => Object.entries<string>(JSON.parse(readFileSync(join(EN_DIR, file), 'utf8')))),
+  [
+    fourDayWeek,
+    full1,
+    full2,
+    full3,
+    full4,
+    full5,
+    full6,
+    full7,
+    full8,
+    full9,
+    listening1,
+    placement,
+    plan,
+    urbanAllotment,
+  ].flatMap((file) => Object.entries<string>(file)),
 );
 
 /** Titles the plan generator builds from a fixed start and a lesson, topic or test name. */
