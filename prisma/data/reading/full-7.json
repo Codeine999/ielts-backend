@@ -1,0 +1,854 @@
+{
+ "id": "full-7",
+ "kind": "full",
+ "title": "General Training Reading Test 124",
+ "module": "General Training",
+ "minutes": 60,
+ "parts": [
+  {
+   "id": "S1",
+   "title": "Section 1",
+   "subtitle": "Questions 1–14",
+   "intro": "Customer service standards for the county libraries & Places to eat in Riverton — Read the two texts below and answer Questions 1–14.",
+   "texts": [
+    {
+     "title": "Text 1 · Customer service standards for the county libraries",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "We want to make you welcome in our libraries.\nWe will:\n• wear badges, which will show that we work in the library, and state the position we hold\n• always greet you, acknowledge those waiting for our attention, and try to avoid long queues\n• deal with the person in front of us before answering the telephone\n• publicise our opening hours and give at least six weeks’ notice of any planned changes to those hours – however, we may need to close the library at short notice in an emergency\n• provide clear directional signs to areas of the library, keep counter and display areas tidy, straighten shelves daily and make 90% of returns available on the day of return\n• help you to make use of our automated reservations service\n• carry out a planned programme of library refurbishment that will be reviewed annually.\n\nIn return, we will expect similar courtesy and respect from you, our customer."
+      },
+      {
+       "id": "",
+       "text": "Communication methods\nIn addition to visiting the library, you may access our services in a variety of ways, e.g. by telephone or email."
+      },
+      {
+       "id": "",
+       "text": "On the telephone\nWe will:\n• aim to answer calls within 10 rings, or provide a messaging service\n• answer clearly, giving the name of the library and/or department\n• let you know what is happening – if your enquiry cannot be dealt with immediately, we will call back within an agreed time\n• deal with messages as quickly as possible, at least twice a day when the library is open.\n\nWe may choose to end a telephone call if a caller becomes abusive, but only after giving due warning of what we are going to do and why."
+      },
+      {
+       "id": "",
+       "text": "Email enquiries\nWe will:\n• acknowledge emails within seven days of receipt but we may not be able to respond fully within this time. However, we will let you know when you can expect a full response.\n• give all comments and complaints our full consideration, and pass them on to Sue Jones, the Chief Librarian, when appropriate."
+      }
+     ]
+    },
+    {
+     "title": "Text 2 · Places to eat in Riverton",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "Don’t miss the re-opening of the newly-refurbished Strollers Restaurant next month. Its menus, serving locally-produced food, will change seasonally. The bar, with its relaxed atmosphere, will be the ideal setting for that pre-meal drink. Whether you choose from the cocktail or wine list, you will be spoilt for choice."
+      },
+      {
+       "id": "B",
+       "text": "Located near the main high street, within a pedestrianised area, Al Pomodoro offers an authentic taste of Italy. It overlooks the stunning 800-year-old City Parish Church. The atmosphere is relaxed, and you can eat on the terrace all year round (be sure to dress warmly on chilly evenings!). There is a varied menu with vegetarian options and fresh fish at reasonable prices. The house wines are also good value. Closed Mondays."
+      },
+      {
+       "id": "C",
+       "text": "The Old Tavern is a popular meeting point before and after events at the city’s stadium. If you can’t get a ticket for the big match, you can see it on one of the giant screens whilst still soaking up the atmosphere; it is a great place to chill out in deep sofas. The Old Tavern also offers a range of meals and snacks, all freshly prepared, starting from just £3.50."
+      },
+      {
+       "id": "D",
+       "text": "Situated in the city centre, the Thai Palace is one of the best restaurants in Riverton. It has a good mix of regular customers, including some well-known faces from music, sport and the media. It sources much of its produce locally, and blends Welsh lamb and beef with fresh herbs and spices flown in each week from Thailand. The friendly waiters wear a different Thai costume each week and provide attentive service. The restaurant caters for groups of all sizes, from meals for two to conference dinners."
+      },
+      {
+       "id": "E",
+       "text": "Go to Riverton Hall for an evening in historic surroundings. In the famous Banqueting Hall, which seats up to 150, you can enjoy the best of the local food. On arrival you will be welcomed with mead, a traditional medieval drink. Hosts will serve your meal and keep you entertained with a selection of folk songs. A set menu of four courses – at a price of £55 a person – will be served together with wine or soft drinks."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "tfng",
+     "title": "Questions 1–6",
+     "instruction": "Do the following statements agree with the information given in Text 1? Write TRUE, FALSE, or NOT GIVEN.",
+     "tech": "True / False / Not Given: เทียบทีละเงื่อนไขกับ Text 1 โดยเฉพาะคำบอกเวลา (immediately / within a week / annually) และคำว่า all / every.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "All library staff are required to display their job titles.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "wear badges, which will show that we work in the library, and state the position we hold"
+        },
+        "how": "<b>display their job titles</b> = <i>wear badges ... and state the position we hold</i>.",
+        "think": "<b>TRUE</b>."
+       }
+      },
+      {
+       "n": 2,
+       "text": "Library staff may interrupt their conversation with a customer in the library in order to answer the phone.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "deal with the person in front of us before answering the telephone"
+        },
+        "how": "พนักงานจะดูแลลูกค้าตรงหน้าให้เสร็จก่อนรับโทรศัพท์ ไม่ได้หยุดคุยกลางคันเพื่อไปรับสาย.",
+        "think": "ขัดแย้งกับบทความ → <b>FALSE</b>."
+       }
+      },
+      {
+       "n": 3,
+       "text": "Books that have been reserved will be kept behind the counter ready for collection.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "help you to make use of our automated reservations service"
+        },
+        "how": "บทความพูดถึงบริการจองอัตโนมัติ แต่ไม่ได้บอกว่าหนังสือที่จองไว้จะถูกเก็บไว้หลังเคาน์เตอร์.",
+        "think": "<b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 4,
+       "text": "There is a schedule for improving the library every year.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "carry out a planned programme of library refurbishment that will be reviewed annually."
+        },
+        "how": "<b>schedule for improving</b> = <i>planned programme of library refurbishment</i>, <b>every year</b> = <i>annually</i>.",
+        "think": "<b>TRUE</b>."
+       }
+      },
+      {
+       "n": 5,
+       "text": "If someone phoning the library is rude, library staff will immediately put the phone down.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "We may choose to end a telephone call if a caller becomes abusive, but only after giving due warning of what we are going to do and why."
+        },
+        "how": "พนักงานจะไม่วางสายทันที (<i>immediately</i>) แต่จะเตือนก่อนและบอกเหตุผล.",
+        "think": "<b>FALSE</b>."
+       }
+      },
+      {
+       "n": 6,
+       "text": "Library staff will give complete answers to all written enquiries within a week.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "acknowledge emails within seven days of receipt but we may not be able to respond fully within this time."
+        },
+        "how": "จะตอบรับภายใน 7 วัน (<i>within a week</i>) แต่อาจยังไม่สามารถตอบอย่างสมบูรณ์ (<i>respond fully</i>) ได้ในเวลานั้น.",
+        "think": "<b>FALSE</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "title": "Questions 7–14",
+     "instruction": "Look at the five advertisements for eating places, A–E, in Text 2. Which place matches each statement? You may use any letter more than once.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "tech": "Matching information: อ่านคำถามทั้งหมดแล้วสแกนหาคำพ้องความหมายในร้าน A–E เช่น celebrities = well-known faces, walk = pedestrianised area, closed = re-opening next month.",
+     "questions": [
+      {
+       "n": 7,
+       "text": "You can see celebrities eating at this place.",
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "including some well-known faces from music, sport and the media."
+        },
+        "how": "<b>celebrities</b> = <i>well-known faces from music, sport and the media</i>.",
+        "think": "<b>D</b> (Thai Palace)."
+       }
+      },
+      {
+       "n": 8,
+       "text": "This place offers a wide range of wines.",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "Whether you choose from the cocktail or wine list, you will be spoilt for choice."
+        },
+        "how": "<b>wide range of wines</b> = <i>wine list, you will be spoilt for choice</i>.",
+        "think": "<b>A</b> (Strollers Restaurant)."
+       }
+      },
+      {
+       "n": 9,
+       "text": "You have to walk to this place.",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "within a pedestrianised area"
+        },
+        "how": "<b>have to walk</b> = อยู่ในเขตคนเดิน (<i>pedestrianised area</i>).",
+        "think": "<b>B</b> (Al Pomodoro)."
+       }
+      },
+      {
+       "n": 10,
+       "text": "Everyone pays the same amount for their meal at this place.",
+       "answer": "E",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 4,
+         "quote": "A set menu of four courses – at a price of £55 a person"
+        },
+        "how": "<b>pays the same amount</b> = เซตเมนูราคาเดียวต่อคน (<i>£55 a person</i>).",
+        "think": "<b>E</b> (Riverton Hall)."
+       }
+      },
+      {
+       "n": 11,
+       "text": "This place has very comfortable seating.",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "it is a great place to chill out in deep sofas."
+        },
+        "how": "<b>very comfortable seating</b> = <i>deep sofas</i>.",
+        "think": "<b>C</b> (The Old Tavern)."
+       }
+      },
+      {
+       "n": 12,
+       "text": "You can listen to music at this place.",
+       "answer": "E",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 4,
+         "quote": "keep you entertained with a selection of folk songs."
+        },
+        "how": "<b>listen to music</b> = <i>a selection of folk songs</i>.",
+        "think": "<b>E</b>."
+       }
+      },
+      {
+       "n": 13,
+       "text": "You can have your meal outside at this place.",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "you can eat on the terrace all year round"
+        },
+        "how": "<b>outside</b> = <i>on the terrace</i>.",
+        "think": "<b>B</b>."
+       }
+      },
+      {
+       "n": 14,
+       "text": "This place is currently closed.",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "Don’t miss the re-opening of the newly-refurbished Strollers Restaurant next month."
+        },
+        "how": "จะเปิดใหม่อีกครั้งเดือนหน้า แปลว่าตอนนี้ปิดปรับปรุงอยู่.",
+        "think": "<b>A</b>."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "Section 2",
+   "subtitle": "Questions 15–27",
+   "intro": "J&G’s commitments to candidates & Pool cars – guidance notes — Read the two texts below and answer Questions 15–27.",
+   "texts": [
+    {
+     "title": "Text 1 · J&G’s commitments to candidates",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "As a well-established employment agency with a strong track record in helping candidates to find temporary employment assignments, J&G is committed to:"
+      },
+      {
+       "id": "1",
+       "text": "Offering you tailored assignments\nJ&G commits to working closely with you to confirm your assignment expectations, while helping you to ensure that these are achievable. We will also ensure that assignments offered to you are appropriate for your skills set."
+      },
+      {
+       "id": "2",
+       "text": "Keeping you informed\nWe will keep you informed throughout all stages of the recruitment process. We will do our best to find you suitable temporary roles, and give you updates on positions available, feedback during and following an assignment and useful advice for your future development. We will inform you as soon as possible about when temporary assignments will end."
+      },
+      {
+       "id": "3",
+       "text": "Developing your skills and experience\nJ&G commits to ensuring that, prior to attending interviews with potential employers, you are briefed and given advice on interview techniques. After you have completed nine months’ continuous employment with us, we will carry out a Career Development assessment with you."
+      },
+      {
+       "id": "4",
+       "text": "Helping you avoid accidents at work\nJ&G commits to informing you of any health and safety regulations, and will contact your employer immediately if you make us aware of any health and safety issues. If you find you are facing significant danger in an assignment, we will give you our full support and make it a priority to search for another assignment for you."
+      },
+      {
+       "id": "5",
+       "text": "Recruiting without discrimination\nJ&G commits to recruiting without discrimination – we base our selection decisions on professional criteria only. We are proud of our record in ensuring that staff are employed purely on the basis of whether they can do the job."
+      },
+      {
+       "id": "6",
+       "text": "Helping you benefit from the advantages J&G offers\nJ&G commits to offering you access to advantages such as database training, as well as loyalty programmes providing discounts on purchases from a number of major retailers, exclusively available to J&G employees. J&G commits to offering you access to further developmental tools, skills set refreshers, advice and assistance whenever you wish throughout your professional career."
+      }
+     ]
+    },
+    {
+     "title": "Text 2 · Pool cars – guidance notes",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Pool cars are provided to allow staff to undertake company business without having to use their own private vehicle. Pool cars are provided predominantly for business mileage only. A small amount of private mileage may be incurred by an individual, but this must be declared on the log sheet and will be recharged to the individual through the payroll system."
+      },
+      {
+       "id": "",
+       "text": "Booking procedure\nBefore booking a pool car, please ensure that you obtain the permission of your line manager. He/she will be contacted when you make the booking, to check that this has been authorised.\n\nPool cars can be booked by contacting the Helpdesk, either by email (helpdesk@KFK.com) or telephone (01793-525252). It is advisable to give as much notice as possible when making a booking, as otherwise you may find that no pool car is available when you need it."
+      },
+      {
+       "id": "",
+       "text": "Collection process\nThe keys and logbook must be collected from Reception during normal working hours (8.30am to 5.30pm). If you need to collect the car outside these hours, you must make alternative arrangements with the Helpdesk."
+      },
+      {
+       "id": "",
+       "text": "Where are the pool cars kept?\nCars are kept in the lower basement car park. Enter by the stairs closest to the Octagon building. There is a security key pad on the door, where you will need to enter the code shown on the inside front cover of the pool car logbook. Pool cars are always parked in marked bays and nowhere else in the car park."
+      },
+      {
+       "id": "",
+       "text": "Before driving off\nPlease check the vehicle before driving off. Any faults must be reported to the Helpdesk immediately. You should enter into the logbook the mileage that is indicated, and check it is identical to the end mileage recorded by the previous driver. If this is not the case, you should report this upon returning the vehicle."
+      },
+      {
+       "id": "",
+       "text": "Exiting the car park\nInside the front cover of the logbook is an access card. This will need to be swiped through the card reader to raise the exit shutter. The shutter closes automatically when the car has driven through."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "input",
+     "title": "Questions 15–21",
+     "instruction": "Complete the notes below. Choose ONE WORD ONLY from Text 1 for each answer.",
+     "tech": "Summary / notes completion (ONE WORD ONLY): ข้อ 15–21 เรียงตามหัวข้อ 1–6 ใน Text 1 โดยตรง อ่านหัวข้อให้ตรงแล้วดึงคำเดียวมาเติม.",
+     "questions": [
+      {
+       "n": 15,
+       "text": "Tailored assignments: to meet your ___ regarding assignments",
+       "answer": "expectations",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "confirm your assignment expectations"
+        },
+        "how": "หัวข้อ 1 พูดถึงการยืนยันความคาดหวังต่องาน.",
+        "think": "<b>expectations</b>."
+       }
+      },
+      {
+       "n": 16,
+       "text": "Information: to give updates, ___ and advice",
+       "answer": "feedback",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "give you updates on positions available, feedback during and following an assignment and useful advice"
+        },
+        "how": "เรียงตามลำดับในประโยค: updates, feedback และ advice.",
+        "think": "<b>feedback</b>."
+       }
+      },
+      {
+       "n": 17,
+       "text": "Skills development: to help you prepare for ___",
+       "answer": [
+        "interviews",
+        "interview"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "prior to attending interviews with potential employers, you are briefed and given advice on interview techniques."
+        },
+        "how": "<b>prepare for</b> = เตรียมตัวก่อนเข้าสัมภาษณ์งาน.",
+        "think": "<b>interviews</b>."
+       }
+      },
+      {
+       "n": 18,
+       "text": "Avoiding accidents: to back you up if you are in serious ___",
+       "answer": "danger",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "If you find you are facing significant danger in an assignment, we will give you our full support"
+        },
+        "how": "<b>back you up</b> = <i>give you our full support</i>, <b>serious</b> = <i>significant</i>.",
+        "think": "<b>danger</b>."
+       }
+      },
+      {
+       "n": 19,
+       "text": "Non-discriminatory recruitment: to consider only ___ matters when recruiting",
+       "answer": "professional",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "we base our selection decisions on professional criteria only."
+        },
+        "how": "<b>matters</b> = <i>criteria</i>.",
+        "think": "<b>professional</b>."
+       }
+      },
+      {
+       "n": 20,
+       "text": "Advantages: to offer you training, e.g. in using a ___",
+       "answer": "database",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 6,
+         "quote": "offering you access to advantages such as database training"
+        },
+        "how": "<b>e.g.</b> = <i>such as</i>.",
+        "think": "<b>database</b>."
+       }
+      },
+      {
+       "n": 21,
+       "text": "Advantages: to offer you ___ when buying from certain stores",
+       "answer": "discounts",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 6,
+         "quote": "providing discounts on purchases from a number of major retailers"
+        },
+        "how": "<b>buying from certain stores</b> = <i>purchases from a number of major retailers</i>.",
+        "think": "<b>discounts</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 22–27",
+     "instruction": "Complete the flow-chart below. Choose NO MORE THAN TWO WORDS from Text 2 for each answer.",
+     "tech": "Flow-chart completion (NO MORE THAN TWO WORDS): ขั้นตอนการยืมรถเรียงตามหัวข้อย่อยใน Text 2 ตั้งแต่ Booking procedure จนถึง Exiting the car park.",
+     "questions": [
+      {
+       "n": 22,
+       "text": "Borrowing a pool car: ask your ___ for authorisation",
+       "answer": "line manager",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "ensure that you obtain the permission of your line manager."
+        },
+        "how": "<b>ask ... for authorisation</b> = <i>obtain the permission of</i>.",
+        "think": "<b>line manager</b>."
+       }
+      },
+      {
+       "n": 23,
+       "text": "Borrowing a pool car: to book email or call the ___",
+       "answer": "helpdesk",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "Pool cars can be booked by contacting the Helpdesk, either by email (helpdesk@KFK.com) or telephone"
+        },
+        "how": "ติดต่อจองรถผ่านอีเมลหรือโทรศัพท์ที่ Helpdesk.",
+        "think": "<b>helpdesk</b>."
+       }
+      },
+      {
+       "n": 24,
+       "text": "To enter the lower basement car park use the ___ given in the logbook",
+       "answer": [
+        "security code",
+        "code"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "There is a security key pad on the door, where you will need to enter the code shown on the inside front cover of the pool car logbook."
+        },
+        "how": "ใช้รหัสที่ระบุไว้ในปกหน้าด้านในของสมุดบันทึก.",
+        "think": "<b>(security) code</b>."
+       }
+      },
+      {
+       "n": 25,
+       "text": "Collect the car from one of the ___ in the car park",
+       "answer": "marked bays",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "Pool cars are always parked in marked bays and nowhere else in the car park."
+        },
+        "how": "รถจะจอดไว้ในช่องจอดที่มีเครื่องหมายกำหนดเท่านั้น.",
+        "think": "<b>marked bays</b>."
+       }
+      },
+      {
+       "n": 26,
+       "text": "Check the car and inform the helpdesk about any ___ at once",
+       "answer": "faults",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 4,
+         "quote": "Any faults must be reported to the Helpdesk immediately."
+        },
+        "how": "<b>at once</b> = <i>immediately</i>.",
+        "think": "<b>faults</b>."
+       }
+      },
+      {
+       "n": 27,
+       "text": "Write the current ___ in the logbook",
+       "answer": [
+        "mileage",
+        "mileage indicated"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 4,
+         "quote": "You should enter into the logbook the mileage that is indicated"
+        },
+        "how": "<b>Write ... in the logbook</b> = <i>enter into the logbook</i>.",
+        "think": "<b>mileage (indicated)</b>."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "Section 3",
+   "subtitle": "Questions 28–40",
+   "intro": "Why some mammals have developed a cooperative approach to raising their young — Read the text below and answer Questions 28–40.",
+   "texts": [
+    {
+     "title": "Why some mammals have developed a cooperative approach to raising their young",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "Meerkats are one of the most cooperative species of mammal on the planet. Their home is in the flat, arid landscape of the huge Kalahari Desert in Southern Africa where there is no water throughout many months of the year. The scarcity of food and the difficulty of finding anywhere suitable to hide from predators have led them to live in groups where they share the roles of food hunters. Meerkats live in large families of up to 50 individuals, but only one dominant male and female will breed, while their pups are fed and raised by the others in the group. The subordinate females produce milk for the pups and take care of them in their underground burrows during the first three weeks of life. For the next three months these females continue to provide their nutrition by giving away up to 40% of the food they find."
+      },
+      {
+       "id": "B",
+       "text": "This strategy is hugely successful – dominant female meerkats can produce up to 20 pups in a year, increasing their group’s size so they can hold precious land against rival families. But the evolution of this strategy makes little sense when individuals are typically out to help themselves. In most animals, the drive for survival and to pass on their own genes means few will help to raise the offspring of others and in some cases, such as lions and some monkeys, they will even kill the young of rivals. ‘It’s easy to understand why animals compete,’ said Professor Tim Clutton-Brock, a zoologist at the University of Cambridge. ‘It is less easy to understand why in some cases individuals might spend a large section of their lives helping other individuals.’"
+      },
+      {
+       "id": "C",
+       "text": "This is what Prof. Clutton-Brock and his colleagues set out to understand as part of an ambitious six-year project. They observed and monitored more than 700 wild meerkats from 30 different groups in the Kalahari, taking genetic and hormone samples of the animals throughout their lives. They found that meerkats show an unusually high level of kinship to others in their group compared to that found in other social animals, such as African hunting dogs and primates. In other words, almost all members of a meerkat group are brothers and sisters. As the meerkats within a group all share copies of the same genes, it means they also have a vested interest in ensuring that their mother’s offspring reach adulthood, says Prof. Clutton-Brock. He explains that other females can ensure the genes they share are passed on by helping to raise their brothers and sisters. ‘It makes cooperation much stronger.’"
+      },
+      {
+       "id": "D",
+       "text": "In other social animals, such as chimpanzees and baboons, kinship is much lower within groups. This means that higher primates, including humans, have to engage in far more social manoeuvering and alliance-forming within their group. Prof. Clutton-Brock says. This could have been one of the driving forces for the increases in intelligence and brain size seen in humans. ‘Most of the animals that live in groups with low levels of kinship tend to be what we would regard as cognitively developed,’ said Prof. Clutton-Brock. Even humans live in groups with very low average levels of relatedness. The moral is that if you are living in a group where not everyone is closely related to you and might be looking to disadvantage you if they get a chance, you need to be clever."
+      },
+      {
+       "id": "E",
+       "text": "Other cooperative animals have evolved different strategies to help ensure the group sticks together. Banded mongooses, the meerkats’ larger cousins, create a ‘veil of ignorance’ that helps to ensure the group work together to raise their young. Unlike meerkats, four to six females breed at the same time. While younger females typically mate a few days after the older ones, they synchronise their pregnancies so all the females give birth on exactly the same morning. The communal litter is then raised by the group. Professor Michael Cant, an evolutionary biologist at the University of Exeter, UK, who has been studying mongooses since 1995, says, ‘Synchronising to give birth at the same moment is a way to avoid infanticide. We think none of the females know who their own pups are so they care for all of them just in case they are their own.’ It is a selfish act that leads to something like a true community."
+      },
+      {
+       "id": "F",
+       "text": "To examine this behaviour in more detail, Prof. Cant and his team fed half of the breeding females in each mongoose group with additional nutrient-rich food during pregnancy. They found that while the mothers that had been fed the extra food gave birth to larger pups, they then worked extra hard to raise the offspring of mothers who had not had the extra food, levelling out the differences between them. ‘[Banded] mongooses always [seem to] do the opposite of what we think they should do,’ said Prof. Cant, whose assumption had been that pups who were bigger at birth would benefit from their head start in life. Instead, the females focused on raising the weakest individuals. Further results due to be published later also show that those whose mothers were not fed extra food during pregnancy may actually end up doing better in later life.\nProf. Cant believes that the results could also have implications for testing theories of cooperation in humans. ‘Humans are cooperative breeders – our offspring are raised by grandparents and siblings as well as their parents.’"
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 28–33",
+     "instruction": "The text has six sections, A–F. Choose the correct heading for each section from the list of headings below.",
+     "list": [
+      "i  Characteristics meerkats have recently developed",
+      "ii  A previous theory disproved",
+      "iii  The strong bond between a mother and her pup",
+      "iv  An unusual approach that assists in territorial defence",
+      "v  How to progress without many family connections",
+      "vi  Cooperation between species",
+      "vii  The benefits of operating to an identical timetable",
+      "viii  A remarkable number of siblings",
+      "ix  Community life in a very harsh environment"
+     ],
+     "options": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii",
+      "viii",
+      "ix"
+     ],
+     "tech": "Matching headings: อ่านใจความหลักของแต่ละย่อหน้า A–F แล้วจับคู่กับ List of Headings (จะมีหัวข้อเกินมาเป็นตัวหลอก).",
+     "questions": [
+      {
+       "n": 28,
+       "text": "Section A",
+       "answer": "ix",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "Their home is in the flat, arid landscape of the huge Kalahari Desert in Southern Africa where there is no water throughout many months of the year."
+        },
+        "how": "สภาพแวดล้อมที่แห้งแล้ง ขาดน้ำ และมีผู้ล่า ทำให้เมียร์แคทต้องอยู่รวมกันเป็นกลุ่มใหญ่และช่วยกันเลี้ยงลูก.",
+        "think": "<b>ix</b> (Community life in a very harsh environment)."
+       }
+      },
+      {
+       "n": 29,
+       "text": "Section B",
+       "answer": "iv",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "increasing their group’s size so they can hold precious land against rival families."
+        },
+        "how": "<b>territorial defence</b> = <i>hold precious land against rival families</i>, <b>unusual approach</b> = ช่วยเลี้ยงลูกตัวอื่น.",
+        "think": "<b>iv</b>."
+       }
+      },
+      {
+       "n": 30,
+       "text": "Section C",
+       "answer": "viii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "almost all members of a meerkat group are brothers and sisters."
+        },
+        "how": "<b>siblings</b> = <i>brothers and sisters</i>.",
+        "think": "<b>viii</b> (A remarkable number of siblings)."
+       }
+      },
+      {
+       "n": 31,
+       "text": "Section D",
+       "answer": "v",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "if you are living in a group where not everyone is closely related to you and might be looking to disadvantage you if they get a chance, you need to be clever."
+        },
+        "how": "<b>without many family connections</b> = <i>low levels of kinship</i>, <b>progress</b> = <i>cognitively developed / be clever</i>.",
+        "think": "<b>v</b>."
+       }
+      },
+      {
+       "n": 32,
+       "text": "Section E",
+       "answer": "vii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "they synchronise their pregnancies so all the females give birth on exactly the same morning."
+        },
+        "how": "<b>operating to an identical timetable</b> = <i>synchronise their pregnancies ... give birth on exactly the same morning</i>.",
+        "think": "<b>vii</b>."
+       }
+      },
+      {
+       "n": 33,
+       "text": "Section F",
+       "answer": "ii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "whose assumption had been that pups who were bigger at birth would benefit from their head start in life. Instead, the females focused on raising the weakest individuals."
+        },
+        "how": "ผลการทดลองหักล้างสมมติฐานเดิม (<i>assumption</i>) ที่นักวิจัยตั้งไว้.",
+        "think": "<b>ii</b> (A previous theory disproved)."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 34–36",
+     "instruction": "Complete the summary below. Choose ONE WORD ONLY from the text for each answer.",
+     "tech": "Summary completion (ONE WORD ONLY): ข้อ 34–36 สรุปข้อมูลเมียร์แคทจาก Section A.",
+     "questions": [
+      {
+       "n": 34,
+       "text": "Meerkats have to survive without ___ for long periods, and there is little available for them to eat in the desert.",
+       "answer": "water",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "where there is no water throughout many months of the year."
+        },
+        "how": "<b>without ... for long periods</b> = <i>no water throughout many months</i>.",
+        "think": "<b>water</b>."
+       }
+      },
+      {
+       "n": 35,
+       "text": "There are also not many places in the bare landscape where they can safely keep clear of ___.",
+       "answer": "predators",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "the difficulty of finding anywhere suitable to hide from predators"
+        },
+        "how": "<b>keep clear of</b> = <i>hide from</i>.",
+        "think": "<b>predators</b>."
+       }
+      },
+      {
+       "n": 36,
+       "text": "The dominant female is the only one to give birth to young, and these are looked after by other females who provide them with ___ initially and keep them safe in burrows.",
+       "answer": "milk",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "The subordinate females produce milk for the pups and take care of them in their underground burrows during the first three weeks of life."
+        },
+        "how": "ช่วง 3 สัปดาห์แรก (<i>initially</i>) ตัวเมียตัวอื่นจะผลิตน้ำนมให้ลูกเมียร์แคท.",
+        "think": "<b>milk</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "title": "Questions 37–40",
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "tech": "Multiple choice: ระบุชื่อนักวิจัยหรือ Section ที่โจทย์อ้างถึง (เช่น Section B / Prof. Clutton-Brock / Prof. Cant) แล้วตัดตัวเลือกที่ไม่ตรง.",
+     "questions": [
+      {
+       "n": 37,
+       "text": "In Section B, when describing how meerkats breed, Professor Clutton-Brock is",
+       "options": [
+        "concerned that this may lead to aggression within the group.",
+        "doubtful that there will be enough food to support bigger groups.",
+        "puzzled by the way they have evolved to assist the members of the group.",
+        "amazed by the way a group can defend itself against other larger species."
+       ],
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "It is less easy to understand why in some cases individuals might spend a large section of their lives helping other individuals."
+        },
+        "how": "<b>puzzled</b> = <i>It is less easy to understand</i>.",
+        "think": "<b>C</b>."
+       }
+      },
+      {
+       "n": 38,
+       "text": "What conclusion did Professor Clutton-Brock reach during his study of meerkats?",
+       "options": [
+        "Groups are genetically related to other groups in the area.",
+        "Females will only look after pups that look the same as them.",
+        "Pups ignore others in the group that do not have the same mother.",
+        "Females secure the survival of their genes by nursing the group’s pups."
+       ],
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "other females can ensure the genes they share are passed on by helping to raise their brothers and sisters."
+        },
+        "how": "การช่วยเลี้ยงลูกของฝูงทำให้ยีนที่แชร์ร่วมกันถูกส่งต่อไปได้.",
+        "think": "<b>D</b>."
+       }
+      },
+      {
+       "n": 39,
+       "text": "What does Professor Clutton-Brock think is important about lower kinship groups?",
+       "options": [
+        "Members value the support of others more.",
+        "Co-operation can no longer be relied on in families.",
+        "Members have to become smarter in order to do well.",
+        "Cleverness is regarded as the key characteristic of a leader."
+       ],
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "if you are living in a group where not everyone is closely related to you and might be looking to disadvantage you if they get a chance, you need to be clever."
+        },
+        "how": "เมื่ออยู่กับคนที่ไม่ใช่ญาติสนิท ต้องรู้จักคิดและฉลาดขึ้นเพื่อเอาตัวรอด.",
+        "think": "<b>C</b>."
+       }
+      },
+      {
+       "n": 40,
+       "text": "Following his team’s experiment with feeding mongooses, Professor Cant",
+       "options": [
+        "admits to being constantly surprised by the behaviour of the species",
+        "finds the mothers’ efforts to help the weakest pups admirable",
+        "thinks it could show some human carers in a negative light",
+        "is unsure what later findings of the study will reveal."
+       ],
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "‘[Banded] mongooses always [seem to] do the opposite of what we think they should do,’ said Prof. Cant"
+        },
+        "how": "<b>constantly surprised</b> = <i>always seem to do the opposite of what we think they should do</i>.",
+        "think": "<b>A</b>."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

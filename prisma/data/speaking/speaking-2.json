@@ -1,0 +1,45 @@
+{
+  "id": "speaking-2",
+  "title": "Speaking Test 2",
+  "topics": [
+    "Work, study and food",
+    "A public place",
+    "Shared spaces in cities"
+  ],
+  "part1": [
+    {
+      "topic": "Work or studies",
+      "questions": [
+        "Do you work, or are you a student?",
+        "Why did you choose that job or subject?",
+        "What is the most difficult part of your day?"
+      ]
+    },
+    {
+      "topic": "Food",
+      "questions": [
+        "What kind of food do you eat most often?",
+        "Do you prefer eating at home or eating out?",
+        "Is there a dish you would like to learn to cook?"
+      ]
+    }
+  ],
+  "part2": {
+    "prompt": "Describe a public place in your town or city that you enjoy visiting.",
+    "points": [
+      "where it is",
+      "what it looks like",
+      "what people do there"
+    ],
+    "closing": "and explain why you enjoy spending time in this place."
+  },
+  "part3": {
+    "topic": "Public spaces",
+    "questions": [
+      "Why do people need public spaces in cities?",
+      "Who should pay for looking after parks and squares?",
+      "Do people use public places differently now compared with the past?",
+      "How might public spaces change over the next twenty years?"
+    ]
+  }
+}

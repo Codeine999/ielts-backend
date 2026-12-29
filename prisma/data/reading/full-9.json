@@ -1,0 +1,961 @@
+{
+ "id": "full-9",
+ "kind": "full",
+ "title": "General Training Reading Test 7",
+ "module": "General Training",
+ "minutes": 60,
+ "parts": [
+  {
+   "id": "S1",
+   "title": "Section 1",
+   "subtitle": "Questions 1–14",
+   "intro": "Campsites on the Wexcombe coast & Returning an item — Read the two texts below and answer Questions 1–14.",
+   "texts": [
+    {
+     "title": "Text 1 · Campsites on the Wexcombe coast",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "Fairlight Farm\nReached by a narrow, winding lane, this small site on a working farm is not suitable for caravans or motorhomes. Facilities are basic, but campers are welcome to watch the cows being milked each morning, and fresh eggs and home-made bread can be bought at the farmhouse door. Bookings are taken by telephone only."
+      },
+      {
+       "id": "B",
+       "text": "Cliff Top Park\nEvery pitch here has an uninterrupted view of the sea, although the lack of trees means that tents can take a battering when the wind gets up. The shower block was completely rebuilt last winter. Charges are the same all year round, which makes the site a bargain in August but rather less of one in April."
+      },
+      {
+       "id": "C",
+       "text": "Oakhanger Woods\nCars must be left at the entrance and luggage taken to the pitches by trolley, so children can run around in safety. Campfires are permitted in the metal containers provided, and logs are on sale at reception. There is no phone signal on most of the site, which many regulars regard as its main attraction."
+      },
+      {
+       "id": "D",
+       "text": "Sandy Bay Holiday Village\nWith a heated pool, a cinema room and activities from breakfast onwards, there is no excuse for being bored here. The downside is that the entertainment rarely finishes before midnight, and light sleepers may regret not bringing earplugs. The on-site supermarket is well stocked but charges considerably more than those in town."
+      },
+      {
+       "id": "E",
+       "text": "Riverside Meadow\nThis level, grassy site is five minutes’ walk from the centre of Wexcombe, with its restaurants and railway station. Canoes can be rented by the hour. The lower field was under water twice last year, so it is worth asking for a pitch near the gate if heavy rain is forecast. Dogs are not accepted."
+      }
+     ]
+    },
+    {
+     "title": "Text 2 · Harland’s: returning an item",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "We hope you will be delighted with everything you buy from Harland’s. If you change your mind, however, most items can be returned within 35 days of the date you received them if you bring them to one of our stores, or within 28 days if you send them by post. Items must be unused and, wherever possible, in their original packaging. You will need to show your receipt or order confirmation email. If you have neither, we may still be able to help: staff can offer a gift card for the current selling price of the item, which may be lower than the amount you originally paid."
+      },
+      {
+       "id": "",
+       "text": "Some goods cannot be returned unless they are faulty. These include earrings, swimwear from which the hygiene strip has been removed, and anything made to your own measurements, such as curtains and blinds. Food hampers may be returned only if the seal is unbroken. Mattresses are covered by a separate 60-night trial, details of which are given on the label."
+      },
+      {
+       "id": "",
+       "text": "Returning an item by post is free if you use the label enclosed with your order. Drop the parcel off at any of our collection points and ask for proof of postage, as we cannot accept responsibility for parcels that go missing before they reach us. Large items such as sofas and wardrobes have to be collected from your home, and a charge of £35 will be deducted from your refund for this service. Please do not send back items from different orders in the same parcel, as this is likely to cause delays."
+      },
+      {
+       "id": "",
+       "text": "Refunds are made to the card used for the original purchase. In store, this is done while you wait, although your bank may take up to five days to show the payment. For postal returns, please allow 14 days from the date you sent the parcel. If the item was a present, the refund will be given to you in the form of a gift card, and we will not inform the person who bought it. Should a fault develop within a year of purchase, contact our customer service team before returning the item. In many cases they will be able to arrange a repair at our expense or send you a replacement part, saving you a journey."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 1–8",
+     "instruction": "Look at the five descriptions of campsites, A–E, in Text 1. For which campsite are the following statements true? You may use any letter more than once.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "tech": "Matching information: อ่านโจทย์ทั้ง 8 ข้อก่อน แล้วไล่อ่านทีละที่พัก คำตอบแทบไม่ใช้คำเดียวกับโจทย์ เช่น <b>flooding</b> = <i>under water</i>. ถ้าเห็นคำซ้ำกับโจทย์ตรงตัว ให้สงสัยไว้ก่อนว่าเป็นตัวหลอก.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "You may have difficulty getting a good night’s rest at this site.",
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "the entertainment rarely finishes before midnight, and light sleepers may regret not bringing earplugs."
+        },
+        "how": "<b>difficulty getting a good night’s rest</b> = <i>light sleepers may regret not bringing earplugs</i> (คนหลับยากจะเสียดายที่ไม่ได้เอาที่อุดหูมา) เพราะกิจกรรมเลิกหลังเที่ยงคืน.",
+        "think": "<b>D</b> (Sandy Bay Holiday Village).",
+        "trap": {
+         "answer": "B",
+         "why": "B บอกว่าเต็นท์โดนลมแรง (<i>take a battering</i>) แต่ไม่ได้พูดเรื่องนอนไม่หลับ"
+        }
+       }
+      },
+      {
+       "n": 2,
+       "text": "This site would be convenient for people arriving by public transport.",
+       "answer": "E",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "five minutes’ walk from the centre of Wexcombe, with its restaurants and railway station."
+        },
+        "how": "<b>public transport</b> = <i>railway station</i> และเดินแค่ 5 นาทีถึง.",
+        "think": "<b>E</b> (Riverside Meadow).",
+        "trap": {
+         "answer": "C",
+         "why": "C ให้จอดรถไว้ที่ทางเข้า (<i>Cars must be left at the entrance</i>) แปลว่าคนยังขับรถมาอยู่ ไม่ได้บอกว่าใกล้ขนส่งสาธารณะ"
+        }
+       }
+      },
+      {
+       "n": 3,
+       "text": "Some of the facilities at this site have recently been replaced.",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "The shower block was completely rebuilt last winter."
+        },
+        "how": "<b>facilities ... recently been replaced</b> = <i>shower block was completely rebuilt last winter</i>.",
+        "think": "<b>B</b> (Cliff Top Park).",
+        "trap": {
+         "answer": "A",
+         "why": "A มีคำว่า <i>Facilities</i> ตรงตัว แต่บอกว่า <i>basic</i> คือเรียบง่าย ไม่ได้บอกว่าทำใหม่"
+        }
+       }
+      },
+      {
+       "n": 4,
+       "text": "Some visitors like the fact that it is hard to contact people from here.",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "There is no phone signal on most of the site, which many regulars regard as its main attraction."
+        },
+        "how": "<b>hard to contact people</b> = <i>no phone signal</i> และ <b>Some visitors like</b> = <i>many regulars regard as its main attraction</i>.",
+        "think": "<b>C</b> (Oakhanger Woods).",
+        "trap": {
+         "answer": "A",
+         "why": "A รับจองทางโทรศัพท์เท่านั้น เป็นวิธีจอง ไม่ได้แปลว่าติดต่อใครไม่ได้"
+        }
+       }
+      },
+      {
+       "n": 5,
+       "text": "Part of this site is at risk of flooding.",
+       "answer": "E",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "The lower field was under water twice last year"
+        },
+        "how": "<b>Part of this site</b> = <i>The lower field</i> และ <b>flooding</b> = <i>under water</i>.",
+        "think": "<b>E</b> (Riverside Meadow).",
+        "trap": {
+         "answer": "B",
+         "why": "B อยู่ริมทะเลและลมแรง แต่ไม่มีข้อความว่าน้ำท่วม"
+        }
+       }
+      },
+      {
+       "n": 6,
+       "text": "The cost of staying at this site does not depend on the season.",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "Charges are the same all year round"
+        },
+        "how": "<b>does not depend on the season</b> = <i>the same all year round</i>.",
+        "think": "<b>B</b> (Cliff Top Park).",
+        "trap": {
+         "answer": "D",
+         "why": "D พูดเรื่องราคาเหมือนกัน แต่เป็นราคาของในซูเปอร์มาร์เก็ต ไม่ใช่ค่าที่พัก"
+        }
+       }
+      },
+      {
+       "n": 7,
+       "text": "Visitors can observe a daily task being carried out at this site.",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "campers are welcome to watch the cows being milked each morning"
+        },
+        "how": "<b>observe</b> = <i>watch</i>, <b>a daily task</b> = <i>cows being milked each morning</i>.",
+        "think": "<b>A</b> (Fairlight Farm).",
+        "trap": {
+         "answer": "D",
+         "why": "D มีกิจกรรมทั้งวันก็จริง แต่เป็นความบันเทิงให้ร่วมสนุก ไม่ใช่งานประจำวันที่ไปยืนดู"
+        }
+       }
+      },
+      {
+       "n": 8,
+       "text": "Buying food at this site is relatively expensive.",
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "The on-site supermarket is well stocked but charges considerably more than those in town."
+        },
+        "how": "<b>relatively expensive</b> = <i>charges considerably more than those in town</i>.",
+        "think": "<b>D</b> (Sandy Bay Holiday Village).",
+        "trap": {
+         "answer": "A",
+         "why": "A มีไข่และขนมปังขาย แต่ไม่ได้บอกว่าแพง"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 9–14",
+     "instruction": "Do the following statements agree with the information given in Text 2? Write TRUE, FALSE, or NOT GIVEN.",
+     "tech": "True / False / Not Given: ข้อเรียงตามลำดับบทความ หาประโยคที่พูดเรื่องเดียวกันแล้วเทียบทุกเงื่อนไข. <b>FALSE ต้องชี้ประโยคที่ขัดได้</b> ถ้าเจอแค่หัวข้อแต่ไม่มีคำตอบ = <b>NOT GIVEN</b>.",
+     "questions": [
+      {
+       "n": 9,
+       "text": "Customers have longer to return an item to a store than to send it back by post.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "within 35 days of the date you received them if you bring them to one of our stores, or within 28 days if you send them by post."
+        },
+        "how": "ที่ร้านมีเวลา 35 วัน ทางไปรษณีย์ 28 วัน นับจากวันรับของเหมือนกัน.",
+        "think": "35 มากกว่า 28 จึงเป็น <b>TRUE</b>."
+       }
+      },
+      {
+       "n": 10,
+       "text": "Customers with no proof of purchase will be given the amount they originally paid.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "staff can offer a gift card for the current selling price of the item, which may be lower than the amount you originally paid."
+        },
+        "how": "<b>no proof of purchase</b> = <i>If you have neither</i> (ไม่มีทั้งใบเสร็จและอีเมล). จะได้ gift card ตาม <i>ราคาขายปัจจุบัน</i> ซึ่งอาจต่ำกว่าที่จ่ายจริง.",
+        "think": "ข้อความขัดกันตรงๆ จึงเป็น <b>FALSE</b>.",
+        "trap": {
+         "answer": "TRUE",
+         "why": "เห็นคำว่า <i>the amount you originally paid</i> ตรงกับโจทย์แล้วรีบตอบ แต่ในบทความมี <i>may be lower than</i> นำหน้า"
+        }
+       }
+      },
+      {
+       "n": 11,
+       "text": "Food hampers must be returned sooner than other items.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "Food hampers may be returned only if the seal is unbroken."
+        },
+        "how": "บทความให้เงื่อนไขของ food hampers เรื่องเดียวคือซีลต้องไม่ขาด ไม่ได้บอกว่ามีกำหนดเวลาสั้นกว่าสินค้าอื่น.",
+        "think": "เจอหัวข้อ แต่ไม่มีข้อมูลเรื่องเวลา จึงเป็น <b>NOT GIVEN</b>.",
+        "trap": {
+         "answer": "TRUE",
+         "why": "ใช้ความรู้ตัวเองว่าอาหารเสียง่าย จึงน่าจะต้องคืนเร็ว ข้อสอบไม่ได้ถามความน่าจะเป็น"
+        }
+       }
+      },
+      {
+       "n": 12,
+       "text": "Harland’s will compensate customers whose parcel is lost on its way back to the company.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "we cannot accept responsibility for parcels that go missing before they reach us."
+        },
+        "how": "<b>lost on its way back</b> = <i>go missing before they reach us</i> และบริษัท <i>cannot accept responsibility</i>.",
+        "think": "ไม่รับผิดชอบ = ไม่ชดเชย จึงเป็น <b>FALSE</b>.",
+        "trap": {
+         "answer": "TRUE",
+         "why": "บทความบอกให้ขอ <i>proof of postage</i> ทำให้เข้าใจว่าใช้เคลมกับ Harland’s ได้ แต่ประโยคเดียวกันปฏิเสธความรับผิดชอบไว้แล้ว"
+        }
+       }
+      },
+      {
+       "n": 13,
+       "text": "Items that were bought in separate orders should be posted separately.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "Please do not send back items from different orders in the same parcel"
+        },
+        "how": "<b>separate orders</b> = <i>different orders</i> และ <i>do not send ... in the same parcel</i> = <b>posted separately</b>.",
+        "think": "ประโยคปฏิเสธในบทความมีความหมายเท่ากับประโยคบอกเล่าในโจทย์ จึงเป็น <b>TRUE</b>."
+       }
+      },
+      {
+       "n": 14,
+       "text": "Refunds given in store reach customers faster if they paid by debit card.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "In store, this is done while you wait, although your bank may take up to five days to show the payment."
+        },
+        "how": "บทความบอกว่าคืนเงินเข้าบัตรที่ใช้ซื้อ และธนาคารอาจใช้เวลาถึง 5 วัน แต่ไม่ได้เทียบความเร็วระหว่างบัตรแต่ละประเภท.",
+        "think": "ไม่มีการเปรียบเทียบให้ตัดสิน จึงเป็น <b>NOT GIVEN</b>.",
+        "trap": {
+         "answer": "FALSE",
+         "why": "ไม่มีประโยคไหนขัดกับโจทย์ ถ้าชี้ประโยคที่ขัดไม่ได้ ห้ามตอบ FALSE"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "Section 2",
+   "subtitle": "Questions 15–27",
+   "intro": "A staff mentoring scheme & Closing the Visitor Centre — Read the two texts below and answer Questions 15–27.",
+   "texts": [
+    {
+     "title": "Text 1 · The staff mentoring scheme at Dunmore Council",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "What is mentoring?\nMentoring is a way of learning from the experience of a colleague who does not manage you directly. Unlike training courses, which tend to concentrate on particular skills, mentoring is intended to help you think about your long-term career. The scheme is open to all staff who have completed their probation period, whether they work full time or part time."
+      },
+      {
+       "id": "",
+       "text": "Finding a mentor\nTo join the scheme, complete the online profile, which asks about your current role, your interests and what you hope to gain. The Learning Team will use it to suggest up to three possible mentors, and you should arrange a brief conversation with each of them before making a choice. Every effort is made to find people from a different department, as this has been found to encourage a franker exchange of views. If none of those suggested seems right, simply ask for further names."
+      },
+      {
+       "id": "",
+       "text": "The first meeting\nYour first meeting should take place within a month of your being matched. Its main purpose is to draw up a written agreement covering how often you will meet, where, and what each of you expects. Your goals should be discussed at this stage too, but there is no need to settle them immediately; many people find that these become clearer after two or three sessions."
+      },
+      {
+       "id": "",
+       "text": "Keeping it going\nMost pairs meet every six weeks for about an hour. It is the responsibility of the person being mentored, not the mentor, to book a room and to send out an agenda a few days beforehand. Your line manager must release you for meetings during working hours but is not entitled to ask what was said, since everything discussed is confidential. The only exception is where there is a risk to someone’s safety."
+      },
+      {
+       "id": "",
+       "text": "Bringing it to an end\nThe relationship normally lasts for twelve months, after which both of you will be sent a short questionnaire. The answers help us to improve the scheme and are not passed on to your department. If things are not working out, either person can withdraw at any point without giving a reason, although we would ask you to let the Learning Team know. Many former participants go on to become mentors themselves, for which a half-day workshop is provided."
+      }
+     ]
+    },
+    {
+     "title": "Text 2 · Closing the Visitor Centre: notes for duty supervisors",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "INTRODUCTION\nThese notes are for anyone acting as duty supervisor at the Hartwell Visitor Centre at the end of the day. Closing normally takes about 40 minutes. Please work through the tasks in the order given, and do not leave until each one has been done."
+      },
+      {
+       "id": "",
+       "text": "CLEARING THE BUILDING\nAn announcement should be made half an hour before closing time and again ten minutes before. Once the last visitors have gone, walk through the galleries from the top floor down, checking the toilets and the lift as you go. Any property left behind should be labelled with the date and the place where it was found, and then put in the cupboard in the staff room. Valuables such as phones and purses go in the safe instead."
+      },
+      {
+       "id": "",
+       "text": "CAFÉ\nKitchen staff are responsible for cleaning all surfaces and switching off the ovens, but the supervisor must check that this has been done. Write down the temperature of each fridge in the blue folder by the kitchen door. If any reading is above five degrees, call the engineer, whose number is on the front of the folder. Sandwiches which have reached their use-by date must be thrown away and may not be taken home by staff."
+      },
+      {
+       "id": "",
+       "text": "SHOP AND TICKET DESK\nEach till should be cashed up by the person who has been operating it, while a second member of staff watches. Leave £50 in coins and small notes in the drawer for the next morning, and place the rest in a sealed bag together with the day’s summary. Gaps on the shelves can wait until the following day, but anything that has sold out should be reported to the shop manager by email."
+      },
+      {
+       "id": "",
+       "text": "SECURITY\nClose all the windows, including the small one in the first-floor office, which is easily overlooked. Set the alarm using the panel beside the rear exit; you will then have 60 seconds to get out and lock the door. If the alarm goes off by mistake, ring the security company at once and give them the password, otherwise the police will be sent and the Centre will be charged. Finally, make sure that the barrier at the entrance to the car park has been lowered. If a vehicle is still there, note its registration number, leave the barrier up and inform the manager the following day."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "input",
+     "title": "Questions 15–21",
+     "instruction": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from Text 1 for each answer.",
+     "tech": "Sentence completion (NO MORE THAN TWO WORDS): ดูคำหน้าช่องก่อน (<b>a / an / their / another</b>) เพื่อรู้ชนิดคำ แล้วหาประโยคที่ความหมายตรงกัน ข้อเรียงตามหัวข้อย่อยใน Text 1.",
+     "questions": [
+      {
+       "n": 15,
+       "text": "Mentoring differs from training courses in that it focuses on an employee’s ___ rather than on specific skills.",
+       "answer": [
+        "long-term career",
+        "career"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "mentoring is intended to help you think about your long-term career."
+        },
+        "how": "<b>differs from training courses</b> = <i>Unlike training courses</i>, <b>specific skills</b> = <i>particular skills</i>.",
+        "think": "สิ่งที่ mentoring เน้นคือ <b>long-term career</b> (คำที่มีขีดกลางนับเป็น 1 คำ รวมเป็น 2 คำ)."
+       }
+      },
+      {
+       "n": 16,
+       "text": "Employees cannot take part in the scheme until they reach the end of their ___.",
+       "answer": [
+        "probation period",
+        "probation"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "open to all staff who have completed their probation period"
+        },
+        "how": "<b>cannot take part until they reach the end of</b> = <i>open to all staff who have completed</i>.",
+        "think": "<b>probation period</b> (ช่วงทดลองงาน)."
+       }
+      },
+      {
+       "n": 17,
+       "text": "People who would like a mentor have to fill in an ___.",
+       "answer": "online profile",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "To join the scheme, complete the online profile"
+        },
+        "how": "<b>fill in</b> = <i>complete</i>. คำหน้าช่องเป็น <b>an</b> คำตอบจึงต้องขึ้นต้นด้วยเสียงสระ.",
+        "think": "<b>online profile</b>.",
+        "trap": {
+         "answer": "profile",
+         "why": "ใส่ <i>profile</i> คำเดียวผิดไวยากรณ์ เพราะต้องเป็น <i>a profile</i>"
+        }
+       }
+      },
+      {
+       "n": 18,
+       "text": "To encourage open discussion, the Learning Team tries to suggest mentors who belong to another ___.",
+       "answer": "department",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "Every effort is made to find people from a different department, as this has been found to encourage a franker exchange of views."
+        },
+        "how": "<b>open discussion</b> = <i>a franker exchange of views</i>, <b>tries to</b> = <i>Every effort is made to</i>, <b>another</b> = <i>a different</i>.",
+        "think": "<b>department</b>.",
+        "trap": {
+         "answer": "different department",
+         "why": "ความหมายซ้ำกับ <i>another</i> ที่มีอยู่ในโจทย์แล้ว"
+        }
+       }
+      },
+      {
+       "n": 19,
+       "text": "The most important task at the first meeting is to prepare a ___ about how the arrangement will work.",
+       "answer": [
+        "written agreement",
+        "agreement"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "Its main purpose is to draw up a written agreement covering how often you will meet, where, and what each of you expects."
+        },
+        "how": "<b>most important task</b> = <i>main purpose</i>, <b>prepare</b> = <i>draw up</i>.",
+        "think": "<b>written agreement</b>.",
+        "trap": {
+         "answer": "goals",
+         "why": "<i>goals</i> อยู่ในย่อหน้าเดียวกัน แต่บทความบอกว่ายังไม่ต้องสรุปทันที (<i>no need to settle them immediately</i>)"
+        }
+       }
+      },
+      {
+       "n": 20,
+       "text": "Before each session, the person being mentored should provide an ___.",
+       "answer": "agenda",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "to book a room and to send out an agenda a few days beforehand."
+        },
+        "how": "<b>provide</b> = <i>send out</i>, <b>Before each session</b> = <i>a few days beforehand</i>.",
+        "think": "<b>agenda</b> (เข้ากับ <b>an</b> ด้วย).",
+        "trap": {
+         "answer": "room",
+         "why": "ห้องเป็นสิ่งที่ต้อง <i>book</i> ไม่ใช่ <i>provide</i> และ <i>an room</i> ผิดไวยากรณ์"
+        }
+       }
+      },
+      {
+       "n": 21,
+       "text": "At the end of the scheme, feedback is collected from both people by means of a ___.",
+       "answer": [
+        "questionnaire",
+        "short questionnaire"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "after which both of you will be sent a short questionnaire."
+        },
+        "how": "<b>feedback is collected</b> = <i>The answers help us to improve the scheme</i>, <b>both people</b> = <i>both of you</i>.",
+        "think": "<b>(short) questionnaire</b>.",
+        "trap": {
+         "answer": "workshop",
+         "why": "<i>half-day workshop</i> มีไว้สำหรับคนที่จะไปเป็น mentor ต่อ ไม่ใช่การเก็บความเห็น"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 22–27",
+     "instruction": "Complete the notes below. Choose ONE WORD ONLY from Text 2 for each answer.",
+     "tech": "Notes completion (ONE WORD ONLY): ใช้หัวข้อในโน้ต (Café, Security) กระโดดไปย่อหน้าที่ตรงกัน ในย่อหน้ามักมีคำนามชนิดเดียวกัน 2 คำ เช่น <i>cupboard / safe</i> ให้เช็กเงื่อนไขในโจทย์ก่อนเลือก.",
+     "questions": [
+      {
+       "n": 22,
+       "text": "Clearing the building: lock away any expensive items that visitors have forgotten in the ___",
+       "answer": "safe",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "Valuables such as phones and purses go in the safe instead."
+        },
+        "how": "<b>expensive items</b> = <i>Valuables</i>, <b>forgotten</b> = <i>left behind</i>.",
+        "think": "<b>safe</b> (ตู้เซฟ เป็นคำนาม).",
+        "trap": {
+         "answer": "cupboard",
+         "why": "<i>cupboard</i> ใช้เก็บของที่ลืมทั่วไป คำว่า <i>instead</i> บอกว่าของมีค่าแยกไปอีกที่"
+        }
+       }
+      },
+      {
+       "n": 23,
+       "text": "Café: make a record of how cold each ___ is",
+       "answer": "fridge",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "Write down the temperature of each fridge in the blue folder by the kitchen door."
+        },
+        "how": "<b>make a record of</b> = <i>Write down</i>, <b>how cold</b> = <i>the temperature</i>.",
+        "think": "<b>fridge</b> (หลัง each ต้องเป็นเอกพจน์)."
+       }
+      },
+      {
+       "n": 24,
+       "text": "Café: get in touch with the ___ if a reading is too high",
+       "answer": "engineer",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "If any reading is above five degrees, call the engineer"
+        },
+        "how": "<b>get in touch with</b> = <i>call</i>, <b>too high</b> = <i>above five degrees</i>.",
+        "think": "<b>engineer</b>.",
+        "trap": {
+         "answer": "supervisor",
+         "why": "<i>supervisor</i> คือคนที่กำลังอ่านบันทึกนี้อยู่เอง"
+        }
+       }
+      },
+      {
+       "n": 25,
+       "text": "Shop and ticket desk: put most of the day’s takings in a ___ which has been sealed",
+       "answer": "bag",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "place the rest in a sealed bag together with the day’s summary."
+        },
+        "how": "<b>most of the day’s takings</b> = <i>the rest</i> (ที่เหลือหลังแบ่งไว้ £50), <b>which has been sealed</b> = <i>sealed</i>.",
+        "think": "<b>bag</b>.",
+        "trap": {
+         "answer": "drawer",
+         "why": "<i>drawer</i> ใช้เก็บแค่ £50 สำหรับเช้าวันถัดไป"
+        }
+       }
+      },
+      {
+       "n": 26,
+       "text": "Security: if the alarm is set off accidentally, tell the security company the ___",
+       "answer": "password",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 4,
+         "quote": "If the alarm goes off by mistake, ring the security company at once and give them the password"
+        },
+        "how": "<b>set off accidentally</b> = <i>goes off by mistake</i>, <b>tell</b> = <i>give them</i>.",
+        "think": "<b>password</b>."
+       }
+      },
+      {
+       "n": 27,
+       "text": "Security: check that the ___ is down unless there is still a vehicle in the car park",
+       "answer": "barrier",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 4,
+         "quote": "make sure that the barrier at the entrance to the car park has been lowered."
+        },
+        "how": "<b>check that</b> = <i>make sure that</i>, <b>is down</b> = <i>has been lowered</i>.",
+        "think": "<b>barrier</b> (ไม้กั้นทางเข้า)."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "Section 3",
+   "subtitle": "Questions 28–40",
+   "intro": "The long journey of the European eel — Read the text below and answer Questions 28–40.",
+   "texts": [
+    {
+     "title": "The long journey of the European eel",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "For a creature that was once among the commonest in Europe’s rivers, the eel has been remarkably good at keeping its secrets. In ancient times fishermen caught eels in enormous numbers, yet no one ever found one containing eggs, and no one saw them mate. The Greek philosopher Aristotle concluded that they simply came into being out of mud. The Roman writer Pliny the Elder suggested that they rubbed themselves against rocks and that the scrapings of skin came to life. Nor did such ideas die out with the ancient world: as late as the nineteenth century, country people in parts of Britain would still tell you that eels grew from the hairs of horses’ tails that had fallen into the water. What all these accounts had in common was that they were attempts to make up for something that was missing."
+      },
+      {
+       "id": "B",
+       "text": "As scientific methods improved, the puzzle only deepened. In 1876 a young student named Sigmund Freud, later to become famous for his work on the human mind, was sent to the port of Trieste to look for the male reproductive organs of the eel. He cut open some 400 specimens but was unable to reach a firm conclusion. The reason, which nobody then realised, is that these organs do not fully develop until eels have left fresh water for good. Meanwhile, another clue was being overlooked. A tiny, transparent sea creature shaped like a willow leaf had been described in 1856 and classified as a fish in its own right. Only in the 1890s did two Italian biologists, who were keeping some of these animals in a tank, see one of them turn into a young eel. The eel, it was now clear, began its life in the sea. But in which part of the sea?"
+      },
+      {
+       "id": "C",
+       "text": "The man who set out to answer that question was Johannes Schmidt, a Danish biologist. In 1904 he netted one of the leaf-shaped larvae in the Atlantic near the Faroe Islands, far from the Mediterranean, where all the previous examples had been found. He reasoned that, if larvae grow as they drift, the smallest must be those closest to their starting point. The search he then began would occupy him for the best part of two decades. With limited funds, he persuaded the captains of cargo ships to tow nets for him on their regular crossings; a research vessel was wrecked, and the First World War brought work to a halt. Little by little, however, the measurements he marked on his charts grew smaller towards the south-west. By the early 1920s he was able to announce that the eel’s birthplace was the Sargasso Sea, a vast area of calm, weed-covered water in the western Atlantic."
+      },
+      {
+       "id": "D",
+       "text": "What happens after hatching is now reasonably well understood. Ocean currents carry the larvae towards Europe, a passage which may last two years or more. On reaching the coast they become ‘glass eels’, no longer than a finger and so clear that their internal organs can be seen. Many make their way up rivers, where they darken and settle into an unhurried existence, feeding at night and often remaining in the same stretch of water for as long as twenty years. Then, usually on a dark, stormy night in autumn, something prompts them to go. By this time their bodies have altered once again: their eyes have grown larger, their sides have turned silver, and their stomachs have begun to shrink, for they will not eat again. They must cover at least 5,000 kilometres on the fat they have stored."
+      },
+      {
+       "id": "E",
+       "text": "Following them has proved extraordinarily difficult. For years, electronic tags showed eels heading out into the Atlantic, swimming hundreds of metres down by day and rising closer to the surface after dark, but contact was always lost long before they reached their destination. A breakthrough came when a team decided to release tagged eels not from the mainland but from the Azores, islands which lie some way out into the ocean along the route. In results published in 2022, several were shown to have arrived in the Sargasso Sea, the first direct proof that adults do indeed return there. What the team had not expected was the animals’ lack of haste. Rather than racing to breed at the first opportunity, they appeared to be travelling slowly at depth, perhaps in order to save energy and to avoid being eaten. Even so, nobody has yet witnessed European eels breeding in the wild, or collected a single one of their eggs from the open sea."
+      },
+      {
+       "id": "F",
+       "text": "Solving what remains of the mystery has become a matter of urgency. The number of glass eels arriving on European shores has fallen by more than 90 per cent since the early 1980s, and the species is now officially listed as critically endangered. No single explanation has been agreed on. Fishing, pollution, an introduced parasite and changes in ocean currents have all been blamed, as have the dams and weirs that prevent eels from moving freely along rivers. This last problem is at least one that can be tackled, and in many places sloping channels lined with bristles now allow young eels to climb past such barriers. Breeding eels in captivity, on the other hand, which might take the pressure off wild stocks, has so far met with limited success. Scientists can persuade the fish to produce eggs, but few of the larvae survive for long, partly because no one is sure what they eat. After more than two thousand years of study, the eel is still not ready to tell us everything."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 28–33",
+     "instruction": "The text has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+     "list": [
+      "i  A change of profession for a well-known scientist",
+      "ii  A new approach brings a long-awaited result",
+      "iii  The importance of eels as a food in earlier times",
+      "iv  Transformations that take place during a lifetime",
+      "v  Evidence whose importance was not recognised at first",
+      "vi  Imaginative solutions to an ancient puzzle",
+      "vii  The effects of war on scientific research",
+      "viii  A species in need of help",
+      "ix  A long search for the place where life begins"
+     ],
+     "options": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii",
+      "viii",
+      "ix"
+     ],
+     "tech": "Matching headings: ถามตัวเองว่า <b>ทั้งย่อหน้า</b> เล่าเรื่องอะไร heading ที่จับได้แค่ประโยคเดียว (เช่น สงคราม อาชีพของ Freud) คือตัวหลอก.",
+     "questions": [
+      {
+       "n": 28,
+       "text": "Paragraph A",
+       "answer": "vi",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "they were attempts to make up for something that was missing."
+        },
+        "how": "ทั้งย่อหน้าเล่าคำอธิบายแปลกๆ ว่าปลาไหลเกิดจากโคลน เศษหนัง หรือขนหางม้า = <b>Imaginative solutions</b>.",
+        "think": "<b>vi</b>.",
+        "trap": {
+         "answer": "iii",
+         "why": "มีชาวประมงจับปลาไหลได้มาก แต่เป็นแค่รายละเอียดเปิดเรื่อง ไม่มีการพูดถึงการกิน"
+        }
+       }
+      },
+      {
+       "n": 29,
+       "text": "Paragraph B",
+       "answer": "v",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "Meanwhile, another clue was being overlooked."
+        },
+        "how": "หลักฐานสองชิ้นที่คนยุคนั้นไม่เข้าใจ คือผลผ่าของ Freud (<i>which nobody then realised</i>) และสัตว์รูปใบไม้ที่ถูกจัดเป็นปลาคนละชนิด.",
+        "think": "<b>not recognised at first</b> = <i>overlooked</i> จึงตอบ <b>v</b>.",
+        "trap": {
+         "answer": "i",
+         "why": "Freud ไปดังเรื่องจิตใจมนุษย์ทีหลังจริง แต่เป็นข้อมูลแทรกแค่วลีเดียว"
+        }
+       }
+      },
+      {
+       "n": 30,
+       "text": "Paragraph C",
+       "answer": "ix",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "he was able to announce that the eel’s birthplace was the Sargasso Sea"
+        },
+        "how": "Schmidt ตามหาตัวอ่อนที่เล็กลงเรื่อยๆ อยู่เกือบ 20 ปี (<i>the best part of two decades</i>) จนเจอจุดเกิด <b>the place where life begins</b> = <i>birthplace / starting point</i>.",
+        "think": "<b>ix</b>.",
+        "trap": {
+         "answer": "vii",
+         "why": "สงครามโลกครั้งที่ 1 ทำให้งานหยุด แต่เป็นอุปสรรคข้อเดียวในหลายข้อ"
+        }
+       }
+      },
+      {
+       "n": 31,
+       "text": "Paragraph D",
+       "answer": "iv",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "By this time their bodies have altered once again"
+        },
+        "how": "ไล่ตั้งแต่ตัวอ่อน → glass eel ใส → ตัวเข้มขึ้น → ตาโต ตัวสีเงิน กระเพาะหด.",
+        "think": "<b>Transformations ... during a lifetime</b> จึงตอบ <b>iv</b>."
+       }
+      },
+      {
+       "n": 32,
+       "text": "Paragraph E",
+       "answer": "ii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "A breakthrough came when a team decided to release tagged eels not from the mainland but from the Azores"
+        },
+        "how": "<b>A new approach</b> = ปล่อยปลาจาก Azores แทนแผ่นดินใหญ่, <b>long-awaited result</b> = <i>the first direct proof</i> หลังล้มเหลวมาหลายปี.",
+        "think": "<b>ii</b>.",
+        "trap": {
+         "answer": "ix",
+         "why": "ย่อหน้านี้มี Sargasso Sea เหมือนกัน แต่เป็นการตามปลาโตเต็มวัยไปปลายทาง ส่วนการหาจุดกำเนิดจบไปแล้วใน C"
+        }
+       }
+      },
+      {
+       "n": 33,
+       "text": "Paragraph F",
+       "answer": "viii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "the species is now officially listed as critically endangered."
+        },
+        "how": "จำนวนลดลงกว่า 90% สาเหตุที่เป็นไปได้ และวิธีช่วย (ทางลาดให้ปลาปีน การเพาะพันธุ์).",
+        "think": "<b>in need of help</b> จึงตอบ <b>viii</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 34–36",
+     "instruction": "Complete the summary below. Choose ONE WORD ONLY from the text for each answer.",
+     "tech": "Summary completion (ONE WORD ONLY): หาก่อนว่า summary สรุปย่อหน้าไหน ข้อ 34–36 มาจากย่อหน้า D ทั้งหมด แล้วเลือกคำที่เข้าทั้งความหมายและไวยากรณ์.",
+     "questions": [
+      {
+       "n": 34,
+       "text": "Young eels are transported across the ocean by ___, reaching Europe after two years or more.",
+       "answer": "currents",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "Ocean currents carry the larvae towards Europe, a passage which may last two years or more."
+        },
+        "how": "<b>transported ... by</b> = <i>carry</i> (โจทย์เปลี่ยนเป็น passive).",
+        "think": "<b>currents</b> (ห้ามเขียน <i>ocean currents</i> เพราะเกิน 1 คำ)."
+       }
+      },
+      {
+       "n": 35,
+       "text": "Before they begin the return journey many years later, their appearance changes: their ___ become bigger and they take on a silver colour.",
+       "answer": "eyes",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "their eyes have grown larger, their sides have turned silver"
+        },
+        "how": "<b>become bigger</b> = <i>have grown larger</i>.",
+        "think": "<b>eyes</b>.",
+        "trap": {
+         "answer": "stomachs",
+         "why": "<i>stomachs</i> อยู่ในประโยคเดียวกันแต่หดเล็กลง (<i>shrink</i>) ความหมายตรงข้าม"
+        }
+       }
+      },
+      {
+       "n": 36,
+       "text": "As they do not feed on the way, they have to rely on their reserves of ___.",
+       "answer": "fat",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "They must cover at least 5,000 kilometres on the fat they have stored."
+        },
+        "how": "<b>do not feed</b> = <i>will not eat again</i>, <b>reserves of</b> = <i>they have stored</i>.",
+        "think": "<b>fat</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "title": "Questions 37–40",
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "tech": "Multiple choice: ข้อเรียงตามบทความ (B, C, E, F). ตัวเลือกผิดมักใช้คำจากบทความจริงแต่ <b>สลับเหตุผลหรือเพิ่มสิ่งที่ไม่ได้พูด</b> ให้กลับไปอ่านประโยคเต็มก่อนตัด.",
+     "questions": [
+      {
+       "n": 37,
+       "text": "What does the writer say about Sigmund Freud in paragraph B?",
+       "answer": "C",
+       "options": [
+        "He was chosen for the task because of his interest in the human mind.",
+        "He failed because he did not examine enough eels.",
+        "His work was made harder by a fact that was unknown at the time.",
+        "He refused to accept a discovery made by other biologists."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "The reason, which nobody then realised, is that these organs do not fully develop until eels have left fresh water for good."
+        },
+        "how": "Freud หาไม่พบเพราะอวัยวะยังพัฒนาไม่เต็มที่ และตอนนั้น <i>nobody then realised</i> = <b>unknown at the time</b>.",
+        "think": "<b>C</b>.",
+        "trap": {
+         "answer": "B",
+         "why": "ตัวเลข 400 ตัวมีไว้แสดงว่าผ่าไปเยอะแล้ว ปัญหาไม่ได้อยู่ที่จำนวน"
+        }
+       }
+      },
+      {
+       "n": 38,
+       "text": "Johannes Schmidt worked out where eels come from by",
+       "answer": "B",
+       "options": [
+        "following adult eels as they left the coast of Europe.",
+        "comparing the size of larvae caught in different places.",
+        "collecting reports of eels seen by the captains of ships.",
+        "studying larvae that had been found in the Mediterranean."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "He reasoned that, if larvae grow as they drift, the smallest must be those closest to their starting point."
+        },
+        "how": "ยิ่งเล็กยิ่งใกล้จุดเกิด เขาจึงเทียบขนาดตัวอ่อนจากหลายจุดบนแผนที่ (<i>the measurements he marked on his charts grew smaller towards the south-west</i>).",
+        "think": "<b>B</b>.",
+        "trap": {
+         "answer": "C",
+         "why": "กัปตันเรือสินค้าช่วยลากอวนให้เท่านั้น ไม่ได้รายงานว่าเห็นปลาไหล"
+        }
+       }
+      },
+      {
+       "n": 39,
+       "text": "What did researchers find surprising about the eels released from the Azores?",
+       "answer": "D",
+       "options": [
+        "the depth at which they swam during the day",
+        "the number that were eaten by other animals",
+        "the fact that they did not return to the mainland",
+        "the relaxed pace at which they travelled"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "What the team had not expected was the animals’ lack of haste."
+        },
+        "how": "<b>surprising</b> = <i>had not expected</i>, <b>lack of haste</b> = ไม่รีบ.",
+        "think": "<b>D</b>.",
+        "trap": {
+         "answer": "A",
+         "why": "การดำลึกตอนกลางวันเป็นสิ่งที่ tag รุ่นก่อนแสดงให้เห็นมาหลายปีแล้ว ไม่ใช่เรื่องที่ทีมนี้แปลกใจ"
+        }
+       }
+      },
+      {
+       "n": 40,
+       "text": "In paragraph F, what does the writer suggest about efforts to protect eels?",
+       "answer": "A",
+       "options": [
+        "Helping them to move along rivers is a realistic aim.",
+        "Restricting fishing would be the most effective measure.",
+        "Breeding them in captivity has damaged wild populations.",
+        "Experts agree about which problem is the most serious."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "This last problem is at least one that can be tackled"
+        },
+        "how": "<i>This last problem</i> คือเขื่อนและฝายที่กั้นแม่น้ำ และ <i>can be tackled</i> = <b>a realistic aim</b> มีทางลาดใช้จริงแล้วหลายที่.",
+        "think": "<b>A</b>.",
+        "trap": {
+         "answer": "D",
+         "why": "บทความบอกตรงข้าม: <i>No single explanation has been agreed on</i>"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

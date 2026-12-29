@@ -1,0 +1,45 @@
+{
+  "id": "speaking-1",
+  "title": "Speaking Test 1",
+  "topics": [
+    "Home and mornings",
+    "A skill you learned",
+    "Learning and teaching"
+  ],
+  "part1": [
+    {
+      "topic": "Your home",
+      "questions": [
+        "Do you live in a house or an apartment?",
+        "What do you like most about the area where you live?",
+        "Is there anything you would like to change about your home?"
+      ]
+    },
+    {
+      "topic": "Mornings",
+      "questions": [
+        "What do you usually do first in the morning?",
+        "Do you prefer to get up early or late? Why?",
+        "Were your mornings different when you were a child?"
+      ]
+    }
+  ],
+  "part2": {
+    "prompt": "Describe a practical skill that you learned from another person.",
+    "points": [
+      "what the skill is",
+      "who taught you",
+      "how long it took to learn"
+    ],
+    "closing": "and explain how you felt when you could do it on your own."
+  },
+  "part3": {
+    "topic": "Learning from other people",
+    "questions": [
+      "What skills do young people in your country usually learn from older relatives?",
+      "Do you think some skills are being lost? Why might that happen?",
+      "How does learning from a video differ from learning from a person?",
+      "What makes someone a good teacher, apart from knowing the subject?"
+    ]
+  }
+}

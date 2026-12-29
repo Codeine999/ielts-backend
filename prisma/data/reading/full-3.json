@@ -1,0 +1,859 @@
+{
+ "id": "full-3",
+ "kind": "full",
+ "title": "General Training Reading Test 3",
+ "module": "General Training",
+ "minutes": 60,
+ "parts": [
+  {
+   "id": "S1",
+   "title": "Section 1",
+   "subtitle": "Questions 1–14",
+   "intro": "Kestrel Bay Holiday Park — Guest Information. Read the three texts below and answer Questions 1–14.",
+   "texts": [
+    {
+     "title": "Text A · Accommodation",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Beach Cabin — sleeps 4 — £85 per night — private veranda overlooking the sea; two bedrooms, one with bunk beds\nWoodland Lodge — sleeps 6 — £120 per night — hot tub and barbecue area; minimum stay two nights\nGarden Studio — sleeps 2 — £60 per night — level access throughout, suitable for guests with limited mobility\nFamily Caravan — sleeps 5 — £70 per night — reduced rates for stays of a week or longer; towels not supplied\n\nBed linen is included in every unit. Towels are supplied in cabins, lodges and studios only. During the school summer holidays prices are 25 per cent higher than those shown. A refundable £50 damage deposit is taken from all guests on arrival. Check-in is from 3 p.m. and check-out is by 10 a.m."
+      }
+     ]
+    },
+    {
+     "title": "Text B · Park Rules and Safety",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Quiet hours apply from 10.30 p.m. until 7 a.m.; during that time no music may be played outdoors. Dogs are welcome, subject to a limit of two per booking, and must be on a lead in all communal areas. The pool is open from 10 a.m. to 6 p.m. and under-12s must be accompanied by an adult throughout. Barbecues may be lit only in the marked areas shown on the park map; open fires are banned in all circumstances. The speed limit on park roads is 5 mph. Guests wishing to stay longer than booked must notify reception by 10 a.m. on the day they are due to leave, but an extension cannot be promised in peak periods. Wi-Fi is available throughout the park, but the signal is weakest near the beach."
+      }
+     ]
+    },
+    {
+     "title": "Text C · Activities for Children",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "The Kestrel Kids' Club operates on weekdays for children aged 5 to 12. Mornings (9.30 a.m. to noon) are devoted to outdoor activities such as rock-pool exploring and kite making; afternoons are spent on indoor crafts and games, which means the programme is unaffected by bad weather. Each session costs £8, or £30 for the whole week, and because attendance is capped at 20 children per session, advance booking is recommended. All supervisors have undergone police checks and first-aid training, so parents are free to leave their children. Teenagers (13–16) have their own group on Saturday evenings, which offers sport and film nights. Under-fives may play in the soft-play area beside the café provided an adult stays with them. Parents are asked to collect children promptly at the end of each session."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "input",
+     "title": "Questions 1–5",
+     "instruction": "Complete the sentences below using information from Text A. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
+     "tech": "ข้อมูลใน Text A เป็นรูปแบบตาราง (ชื่อที่พัก — จำนวนคน — ราคา — จุดเด่น). หาชื่อที่พักในโจทย์ก่อน แล้วอ่านข้อมูลในบรรทัดนั้น. ตัวเลขเป็นกับดักบ่อย (sleeps 6 vs. £120) ต้องดูว่าโจทย์ถามอะไร.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "The Beach Cabin offers a private ___ with views of the sea.",
+       "answer": "veranda",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "private veranda overlooking the sea"
+        },
+        "how": "<b>views of the sea</b> = overlooking the sea. ในบรรทัด Beach Cabin มีตัวเลขหลายตัว (sleeps 4, £85, two bedrooms) เป็นตัวหลอก.",
+        "think": "<b>veranda</b>."
+       }
+      },
+      {
+       "n": 2,
+       "text": "Up to ___ people can stay in the Woodland Lodge.",
+       "answer": [
+        "6",
+        "six"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "Woodland Lodge — sleeps 6"
+        },
+        "how": "<b>Up to … people</b> = sleeps. กับดัก: £120 และ minimum stay two nights.",
+        "think": "<b>6</b>."
+       }
+      },
+      {
+       "n": 3,
+       "text": "The nightly rate for the Garden Studio is £___ outside the school holidays.",
+       "answer": "60",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "Garden Studio — sleeps 2 — £60 per night"
+        },
+        "how": "<b>nightly rate</b> = per night, <b>outside the school holidays</b> = ราคาที่แสดง (ช่วงปิดเทอมบวก 25%).",
+        "think": "<b>60</b> (ไม่ใช่ 75 ซึ่งเป็นราคาช่วงปิดเทอมที่ต้องคำนวณเอง)."
+       }
+      },
+      {
+       "n": 4,
+       "text": "The Garden Studio has level access throughout, making it suitable for visitors with restricted ___.",
+       "answer": "mobility",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "level access throughout, suitable for guests with limited mobility"
+        },
+        "how": "<b>restricted</b> = limited, <b>visitors</b> = guests.",
+        "think": "<b>mobility</b>."
+       }
+      },
+      {
+       "n": 5,
+       "text": "The Family Caravan is cheaper for stays of ___ or longer.",
+       "answer": [
+        "a week",
+        "one week",
+        "7 nights",
+        "seven nights"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "reduced rates for stays of a week or longer"
+        },
+        "how": "<b>cheaper</b> = reduced rates, <b>stays of … or longer</b>.",
+        "think": "<b>a week</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 6–10",
+     "instruction": "Do the following statements agree with the information given in Text B? Write TRUE / FALSE / NOT GIVEN.",
+     "tech": "T/F/NG เรียงลำดับ. ข้อที่มีเวลา/จำนวน (10.30 p.m., two, before 10 a.m.) ให้อ่านละเอียด. ระวังข้อที่ใช้คำ \"barbecue\" และ \"open fires\" ที่คล้ายกันแต่ความหมายต่างกัน.",
+     "questions": [
+      {
+       "n": 6,
+       "text": "Residents may listen to music outside their accommodation late at night.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "no music may be played outdoors"
+        },
+        "how": "<b>late at night</b> = quiet hours 10.30 p.m.–7 a.m., <b>outside</b> = outdoors.",
+        "think": "ห้ามเปิดเพลงกลางแจ้งช่วง quiet hours → <b>FALSE</b>."
+       }
+      },
+      {
+       "n": 7,
+       "text": "A single booking may include as many as two dogs.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "subject to a limit of two per booking"
+        },
+        "how": "<b>as many as two</b> = limit of two.",
+        "think": "<b>TRUE</b>."
+       }
+      },
+      {
+       "n": 8,
+       "text": "The swimming pool closes earlier at weekends than on weekdays.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "The pool is open from 10 a.m. to 6 p.m."
+        },
+        "how": "<b>closes earlier at weekends</b>. passage ให้เวลาเปิดเดียว ไม่แยกวัน.",
+        "think": "ไม่มีข้อมูลเปรียบเทียบ → <b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 9,
+       "text": "Guests may light open fires inside the designated barbecue areas.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "open fires are banned in all circumstances"
+        },
+        "how": "<b>open fires</b>, <b>designated barbecue areas</b> = marked areas.",
+        "think": "Barbecues จุดได้ในพื้นที่กำหนด แต่ open fires ห้ามทุกกรณี → <b>FALSE</b>."
+       }
+      },
+      {
+       "n": 10,
+       "text": "Guests who want to extend their stay should tell reception before 10 a.m. on the day of departure.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "must notify reception by 10 a.m. on the day they are due to leave"
+        },
+        "how": "<b>tell reception</b> = notify, <b>day of departure</b> = day they are due to leave.",
+        "think": "<b>TRUE</b> (ส่วนหลังที่ว่าขยายให้ไม่ได้ในช่วงเต็ม ไม่ขัดกับข้อความโจทย์)."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 11–14",
+     "instruction": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from Text C for each answer.",
+     "tech": "Short answer: ดูคำถาม (What is the maximum / How much / On which day / Where) เพื่อเดาชนิดคำตอบ แล้วค้นใน Text C. ตัวเลขหลายตัว (5–12, 9.30, £8, £30, 20) ต้องเลือกตัวที่ตรงกับคำถาม.",
+     "questions": [
+      {
+       "n": 11,
+       "text": "How many children can attend a single Kids' Club session at most?",
+       "answer": [
+        "20",
+        "twenty"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "attendance is capped at 20 children per session"
+        },
+        "how": "<b>at most</b> = capped, <b>single session</b>.",
+        "think": "<b>20</b>."
+       }
+      },
+      {
+       "n": 12,
+       "text": "What is the price of attending the Kids' Club every day for a week?",
+       "answer": [
+        "£30",
+        "30"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "£30 for the whole week"
+        },
+        "how": "<b>every day for a week</b> = the whole week.",
+        "think": "<b>£30</b> (ไม่ใช่ £8 ต่อ session)."
+       }
+      },
+      {
+       "n": 13,
+       "text": "When does the group for older children meet?",
+       "answer": [
+        "saturday evenings",
+        "saturday evening",
+        "saturday",
+        "saturdays"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "Teenagers (13–16) have their own group on Saturday evenings"
+        },
+        "how": "<b>older children</b> = teenagers.",
+        "think": "<b>Saturday evenings</b>."
+       }
+      },
+      {
+       "n": 14,
+       "text": "Where may very young children play if an adult stays with them?",
+       "answer": [
+        "soft-play area",
+        "the soft-play area",
+        "soft play area"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "Under-fives may play in the soft-play area beside the café provided an adult stays with them"
+        },
+        "how": "<b>very young children</b> = under-fives.",
+        "think": "<b>soft-play area</b>."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "Section 2",
+   "subtitle": "Questions 15–27",
+   "texts": [
+    {
+     "title": "Text 1 · Understanding Your Employment Contract",
+     "note": "Questions 15–20 refer to this text.",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "An employment contract is a legal agreement between an employer and an employee, setting out the terms on which the work will be carried out. It does not have to be a long document; in many countries, a written statement of the main terms must be provided within two months of the start date, although it is sensible to ask for one before accepting a job."
+      },
+      {
+       "id": "B",
+       "text": "The contract should state the job title, the place of work, the hours expected and the rate of pay, including how often wages are paid. It should also explain how much holiday the employee is entitled to, and whether this includes public holidays. Employees on fixed-term contracts must be told the date on which their employment will end. Where the job involves shifts, the contract should also state how much notice must be given of changes to the rota."
+      },
+      {
+       "id": "C",
+       "text": "Many contracts contain a probationary period, typically lasting between three and six months, during which either party can end the arrangement with shorter notice. Employees are not entitled to the same protection against dismissal during this time, but employers are still prohibited from dismissing someone for discriminatory reasons. A probationary period may be extended, but only if the contract allows it."
+      },
+      {
+       "id": "D",
+       "text": "Some contracts include restrictions on what employees may do after leaving. A confidentiality clause, for example, prevents them from sharing sensitive information about the employer's customers or methods. A non-compete clause may stop them from joining a rival firm for a set period, although courts will enforce such clauses only if they are reasonable in duration and scope."
+      },
+      {
+       "id": "E",
+       "text": "Changes to a contract cannot normally be made without the employee's agreement. If an employer wishes to alter the hours or location of work, it must first consult the employee and give reasonable notice. Employees who feel pressured to accept new terms are advised to seek independent advice from a trade union or a free legal service before signing anything."
+      },
+      {
+       "id": "F",
+       "text": "Contracts should be kept in a safe place for the whole period of employment and beyond, since they may be needed as evidence in a dispute. Employees who lose their copy may ask the employer for another, and they are entitled to receive it without charge."
+      }
+     ]
+    },
+    {
+     "title": "Text 2 · Fire Safety Procedures at Halden Office Park",
+     "note": "Questions 21–27 refer to this text.",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "All staff at Halden Office Park are required to read and sign the fire safety procedures when they join the company. Fire wardens, who are volunteers drawn from each department, receive additional training and wear a high-visibility vest during evacuations. A list of current wardens is displayed beside every lift. New starters are shown the evacuation route for their own floor on their first day."
+      },
+      {
+       "id": "B",
+       "text": "If the alarm sounds, employees must leave the building immediately by the nearest exit, without stopping to collect personal belongings. Lifts must never be used. Anyone who is unable to use the stairs should go to the designated refuge point on each floor and wait for assistance from the wardens, who will inform the fire service of their location. Visitors are the responsibility of the member of staff who invited them."
+      },
+      {
+       "id": "C",
+       "text": "Once outside, everyone must assemble at the car park on the western side of the site, where the wardens will check names against the daily register. Nobody may re-enter the building until the senior warden has confirmed that it is safe, even if the alarm has stopped. Fire drills take place twice a year, and one of them is always held without warning so that staff can practise responding to a real emergency. Staff with a disability that affects mobility are given an individual evacuation plan, which is reviewed whenever they change desks or floors."
+      },
+      {
+       "id": "D",
+       "text": "Fire extinguishers are positioned throughout the building, but employees should attempt to use one only if the fire is small, they have been trained, and they have a clear route of escape. In all other cases, the priority is to raise the alarm and leave. Defective equipment, blocked exits and any other hazards must be reported to the facilities team, which carries out safety checks every month."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 15–20",
+     "instruction": "Text 1 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "tech": "Matching information: ไม่เรียงลำดับ. ทำทีละข้อ: ขีด keyword → เดา paraphrase → สแกนหาในย่อหน้า. ระวังย่อหน้าที่มีหัวข้อใกล้กัน (เช่น B และ C ต่างพูดถึงช่วงเวลา/ระยะสัญญา).",
+     "questions": [
+      {
+       "n": 15,
+       "text": "a time limit for supplying a document",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "a written statement of the main terms must be provided within two months of the start date"
+        },
+        "how": "<b>time limit</b> = within two months, <b>supplying</b> = provided.",
+        "think": "<b>A</b>."
+       }
+      },
+      {
+       "n": 16,
+       "text": "constraints that continue to apply once an employee has left",
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "Some contracts include restrictions on what employees may do after leaving"
+        },
+        "how": "<b>constraints</b> = restrictions, <b>once … has left</b> = after leaving.",
+        "think": "<b>D</b>."
+       }
+      },
+      {
+       "n": 17,
+       "text": "something that must be communicated to workers hired for a set duration",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "Employees on fixed-term contracts must be told the date on which their employment will end"
+        },
+        "how": "<b>hired for a set duration</b> = fixed-term, <b>communicated</b> = told.",
+        "think": "<b>B</b>."
+       }
+      },
+      {
+       "n": 18,
+       "text": "a recommendation to obtain impartial help before accepting altered terms",
+       "answer": "E",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "Employees who feel pressured to accept new terms are advised to seek independent advice"
+        },
+        "how": "<b>impartial help</b> = independent advice, <b>altered terms</b> = new terms.",
+        "think": "<b>E</b>."
+       }
+      },
+      {
+       "n": 19,
+       "text": "an indication that employee safeguards are reduced early in a job",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "Employees are not entitled to the same protection against dismissal during this time"
+        },
+        "how": "<b>safeguards</b> = protection, <b>early in a job</b> = probationary period.",
+        "think": "<b>C</b>."
+       }
+      },
+      {
+       "n": 20,
+       "text": "a right to obtain a replacement of a lost document at no cost",
+       "answer": "F",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "Employees who lose their copy may ask the employer for another, and they are entitled to receive it without charge"
+        },
+        "how": "<b>replacement</b> = another, <b>no cost</b> = without charge.",
+        "think": "<b>F</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 21–24",
+     "instruction": "Do the following statements agree with the information given in Text 2? Write TRUE / FALSE / NOT GIVEN.",
+     "tech": "T/F/NG ใน Text 2 เรียงตามย่อหน้า (21 = A, 22–23 = B, 24 = C). ระวัง always / never / all ในประโยค.",
+     "questions": [
+      {
+       "n": 21,
+       "text": "Volunteer wardens are given further instruction beyond what other staff receive.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "Fire wardens, who are volunteers drawn from each department, receive additional training"
+        },
+        "how": "<b>further instruction</b> = additional training.",
+        "think": "<b>TRUE</b>."
+       }
+      },
+      {
+       "n": 22,
+       "text": "People who cannot manage stairs should use the lifts to reach the refuge point.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "Lifts must never be used"
+        },
+        "how": "<b>cannot manage stairs</b> = unable to use the stairs; <b>use the lifts</b>.",
+        "think": "ห้ามใช้ลิฟต์เด็ดขาด → <b>FALSE</b>."
+       }
+      },
+      {
+       "n": 23,
+       "text": "Guests are expected to follow a separate evacuation route from staff.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "Visitors are the responsibility of the member of staff who invited them"
+        },
+        "how": "<b>Guests</b> = visitors. ข้อความบอกแค่ว่าพนักงานผู้เชิญรับผิดชอบ.",
+        "think": "ไม่มีเรื่องเส้นทางแยก → <b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 24,
+       "text": "Employees know in advance when every fire drill will take place.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "one of them is always held without warning"
+        },
+        "how": "<b>every</b> vs. one … without warning.",
+        "think": "<b>FALSE</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "title": "Questions 25–27",
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "tech": "MCQ: อ่านคำถามก่อน หา keyword (what to do after leaving / when to return / when to use). ตัดตัวเลือกที่ขัดกับ passage หรือไม่ได้พูดถึง.",
+     "questions": [
+      {
+       "n": 25,
+       "text": "After evacuating, what are staff required to do?",
+       "answer": "B",
+       "options": [
+        "Re-enter to retrieve their possessions.",
+        "Assemble at the car park on the western side.",
+        "Await instructions from the fire service.",
+        "Inform the senior warden by telephone."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "everyone must assemble at the car park on the western side of the site"
+        },
+        "how": "<b>After evacuating</b> = Once outside.",
+        "think": "B ✓. A ผิด: ห้ามเก็บของ. C ไม่มีข้อมูล. D ไม่มีข้อมูล."
+       }
+      },
+      {
+       "n": 26,
+       "text": "Under what circumstances may people return to the building?",
+       "answer": "C",
+       "options": [
+        "Once the alarm has stopped.",
+        "When the register has been checked.",
+        "After the senior warden gives the all-clear.",
+        "After a fixed period of time."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "Nobody may re-enter the building until the senior warden has confirmed that it is safe"
+        },
+        "how": "<b>return</b> = re-enter.",
+        "think": "C ✓. A ผิด: แม้เสียงเตือนหยุดแล้วก็ยังเข้าไม่ได้. B การเช็กรายชื่อเป็นขั้นตอนแยก. D ไม่มีข้อมูล."
+       }
+      },
+      {
+       "n": 27,
+       "text": "According to paragraph D, when should an employee tackle a fire with an extinguisher?",
+       "answer": "D",
+       "options": [
+        "Whenever a fire breaks out.",
+        "Only after the alarm has sounded for five minutes.",
+        "Whenever the facilities team requests it.",
+        "Only if the fire is small, they are trained and they can escape."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "only if the fire is small, they have been trained, and they have a clear route of escape"
+        },
+        "how": "<b>tackle</b> = attempt to use.",
+        "think": "D ✓ (ต้องครบสามเงื่อนไข). A/B/C ไม่ตรงกับ passage."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "Section 3",
+   "subtitle": "Questions 28–40",
+   "texts": [
+    {
+     "title": "The Unexpected Success of Urban Beekeeping",
+     "note": "You should spend about 20 minutes on Questions 28–40, which are based on the reading passage below.",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "A decade ago, few people would have imagined that the rooftops of major cities could become a thriving habitat for honeybees. Today, hives can be found on the roofs of hotels, museums and office blocks from Paris to Toronto. The number of registered beekeepers in one European capital has more than tripled since 2010, and honey produced in the city is sold at premium prices in local shops. Enthusiasts claim that bees are doing better in urban areas than in the countryside, where intensive farming has reduced the diversity of wild flowers and exposed insects to pesticides. Interest has also been fuelled by alarming reports of falling bee numbers, which have encouraged many city-dwellers to feel that keeping a hive is a practical way of helping."
+      },
+      {
+       "id": "B",
+       "text": "There is some evidence for this view. Studies of hives in several cities have found that urban bees produce more honey on average than those in surrounding farmland, partly because gardens, parks and street trees offer flowers throughout most of the year. The warmer temperatures of the urban heat island also allow bees to begin foraging earlier in spring. Dr Helena Marsh, an ecologist who has monitored hives in three cities, says that the city's variety of plants, many of them chosen by gardeners for their long flowering season, provides a more reliable food supply than a field of a single crop. In addition, the absence of large fields sprayed with chemicals means that city bees are less likely to be poisoned while foraging."
+      },
+      {
+       "id": "C",
+       "text": "Not everyone is persuaded that the trend is entirely beneficial. Marsh herself warns that the popularity of beekeeping may be causing a new problem. Honeybees are managed insects rather than wild ones, and they compete for nectar with the many species of wild bee, hoverfly and butterfly that also live in cities. When hives are placed too densely, she argues, the wild pollinators can lose out. In one park in which the number of hives doubled in two years, researchers recorded a marked fall in the number of wild bumblebees. Beekeepers counter that honeybees account for only a small fraction of the insects visiting urban flowers, but there are few reliable counts to settle the question."
+      },
+      {
+       "id": "D",
+       "text": "Tom Okafor, who manages hives for a number of businesses in the capital, accepts that density is an issue but believes the risk is exaggerated. \"Most of the people who install a hive are motivated by a love of nature,\" he says. \"They are also the people who plant flowers and who campaign to keep green space. If we exclude them, we may lose more than we gain.\" He suggests that the answer lies in education: new beekeepers, he says, should be taught to keep hives at modest numbers and to grow flowers for all pollinators. He also points out that a well-managed rooftop hive can start useful conversations about the environment with colleagues and visitors."
+      },
+      {
+       "id": "E",
+       "text": "City officials have taken an interest. In one city, the council has introduced a voluntary register of hives, which allows it to monitor the number in each district. A spokesperson for the council, Priya Nair, says that the aim is not to restrict beekeeping but to gather evidence. \"At the moment we simply do not know how many hives a neighbourhood can support,\" she explains. \"We would prefer to make decisions based on data rather than rely on opinions, however strongly held.\" The register also helps the authorities to respond quickly if a disease is detected. Residents who object to hives near their homes, often because of fears about stings, can submit complaints through the same system."
+      },
+      {
+       "id": "F",
+       "text": "Disease is indeed a serious concern. Bees kept close together can transmit parasites and infections to one another, and the problem is compounded when inexperienced keepers fail to recognise the symptoms. One parasite in particular has devastated colonies across the world, and in some cities as many as a third of hives fail to survive the winter. Experts therefore advise newcomers to join a local association, where they can learn from established beekeepers and arrange to have their hives inspected. Winter losses are generally higher among colonies that are underfed or left uninspected, which is why many associations run training courses before spring."
+      },
+      {
+       "id": "G",
+       "text": "Despite these difficulties, the movement shows little sign of slowing. Hives have become a status symbol for companies keen to demonstrate their environmental credentials, and schools are using them as teaching resources. Whether urban beekeeping proves to be a benefit or a threat to biodiversity may depend on the degree to which keepers, scientists and authorities can work together. The evidence, at least, is beginning to accumulate. A number of cities have also begun to plant flower-rich meadows on roofs and verges so that bees and other pollinators have more to feed on."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 28–32",
+     "instruction": "Look at the following statements and the list of people below. Match each statement with the correct person, A, B or C. You may use any letter more than once.",
+     "list": [
+      "A  Dr Helena Marsh",
+      "B  Tom Okafor",
+      "C  Priya Nair"
+     ],
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "tech": "Matching features (จับคู่ความเห็นกับบุคคล): ขีดชื่อบุคคลใน passage (Marsh, Okafor, Nair) แล้วอ่านรอบชื่อ. ความเห็นของแต่ละคนมักอยู่ในย่อหน้าที่ระบุชื่อ แต่ Marsh ปรากฏในสองย่อหน้า (B และ C) — ต้องเทียบความหมาย ไม่ใช่แค่ชื่อ.",
+     "questions": [
+      {
+       "n": 28,
+       "text": "Cities can offer pollinators a steadier supply of food than agricultural land.",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "provides a more reliable food supply than a field of a single crop"
+        },
+        "how": "<b>steadier</b> = more reliable, <b>agricultural land</b> = a field of a single crop.",
+        "think": "ความเห็นของ Dr Marsh (B) → <b>A</b>."
+       }
+      },
+      {
+       "n": 29,
+       "text": "Excluding enthusiasts might ultimately cost conservation more than it benefits.",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "If we exclude them, we may lose more than we gain"
+        },
+        "how": "<b>Excluding</b> = exclude, <b>cost … more than it benefits</b> = lose more than we gain.",
+        "think": "Tom Okafor (D) → <b>B</b>."
+       }
+      },
+      {
+       "n": 30,
+       "text": "Policy decisions ought to rest on data instead of conviction.",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "We would prefer to make decisions based on data rather than rely on opinions"
+        },
+        "how": "<b>data</b> ตรงตัว, <b>conviction</b> = opinions, however strongly held.",
+        "think": "Priya Nair (E) → <b>C</b>."
+       }
+      },
+      {
+       "n": 31,
+       "text": "Honeybee numbers that are too concentrated can disadvantage other insect species.",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "When hives are placed too densely, she argues, the wild pollinators can lose out"
+        },
+        "how": "<b>too concentrated</b> = too densely, <b>disadvantage</b> = lose out.",
+        "think": "\"she argues\" = Marsh (C) → <b>A</b>. กับดัก: Okafor ก็พูดเรื่อง density แต่เห็นว่าความเสี่ยงถูกพูดเกินจริง."
+       }
+      },
+      {
+       "n": 32,
+       "text": "Novice keepers need instruction so that they keep a modest number of hives.",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "new beekeepers, he says, should be taught to keep hives at modest numbers"
+        },
+        "how": "<b>Novice</b> = new, <b>instruction</b> = taught.",
+        "think": "Okafor (D) → <b>B</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 33–36",
+     "instruction": "Do the following statements agree with the information given in Reading Passage 3? Write TRUE / FALSE / NOT GIVEN.",
+     "tech": "T/F/NG ข้อ 33 อยู่ A, 34 อยู่ B, 35 อยู่ E, 36 อยู่ F (เรียงตามลำดับ). ระวังตัวเลขและคำเปรียบเทียบ (more than, less than, a third).",
+     "questions": [
+      {
+       "n": 33,
+       "text": "The count of registered beekeepers in one European capital has grown to more than three times its 2010 level.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "The number of registered beekeepers in one European capital has more than tripled since 2010"
+        },
+        "how": "<b>more than three times</b> = more than tripled.",
+        "think": "<b>TRUE</b>."
+       }
+      },
+      {
+       "n": 34,
+       "text": "Urban hives tend to produce less honey than hives located among farms.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "urban bees produce more honey on average than those in surrounding farmland"
+        },
+        "how": "<b>less</b> vs. <b>more honey</b>.",
+        "think": "<b>FALSE</b>."
+       }
+      },
+      {
+       "n": 35,
+       "text": "Registration has led to a rise in the number of people keeping bees.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "the council has introduced a voluntary register of hives, which allows it to monitor the number in each district"
+        },
+        "how": "<b>Registration</b> = register. ใช้เพื่อ monitor เท่านั้น.",
+        "think": "ไม่มีข้อมูลว่าจำนวนผู้เลี้ยงเพิ่มเพราะการลงทะเบียน → <b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 36,
+       "text": "Specialists suggest that people new to beekeeping should seek out a local association.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "Experts therefore advise newcomers to join a local association"
+        },
+        "how": "<b>Specialists</b> = experts, <b>people new to</b> = newcomers.",
+        "think": "<b>TRUE</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "title": "Questions 37–40",
+     "instruction": "Complete the summary using the list of words, A–G, below. Write the correct letter, A–G.",
+     "list": [
+      "A  parasites",
+      "B  inexperienced",
+      "C  survive",
+      "D  symbol",
+      "E  professional",
+      "F  replace",
+      "G  enemies"
+     ],
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "tech": "Summary completion + word bank: เดาชนิดคำของช่องว่าง (นาม / คุณศัพท์ / กริยา) ตัดคำใน bank ที่ชนิดไม่ตรง แล้วค้นใน passage (ย่อหน้า F–G). มีคำเกิน.",
+     "questions": [
+      {
+       "n": 37,
+       "text": "Colonies housed close together can spread ___ and infections among themselves.",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "Bees kept close together can transmit parasites and infections to one another"
+        },
+        "how": "<b>spread</b> = transmit.",
+        "think": "<b>A parasites</b>."
+       }
+      },
+      {
+       "n": 38,
+       "text": "The situation worsens when ___ beekeepers do not recognise symptoms.",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "the problem is compounded when inexperienced keepers fail to recognise the symptoms"
+        },
+        "how": "<b>worsens</b> = is compounded.",
+        "think": "<b>B inexperienced</b>."
+       }
+      },
+      {
+       "n": 39,
+       "text": "In certain cities about one hive in three does not ___ the winter.",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "as many as a third of hives fail to survive the winter"
+        },
+        "how": "<b>about one in three</b> = a third.",
+        "think": "<b>C survive</b>."
+       }
+      },
+      {
+       "n": 40,
+       "text": "For many firms a hive has become a ___ of their environmental commitment.",
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 6,
+         "quote": "Hives have become a status symbol for companies keen to demonstrate their environmental credentials"
+        },
+        "how": "<b>firms</b> = companies.",
+        "think": "<b>D symbol</b>."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

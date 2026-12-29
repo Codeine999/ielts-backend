@@ -1,0 +1,928 @@
+{
+  "id": "full-6",
+  "kind": "full",
+  "title": "General Training Reading Test 6",
+  "module": "General Training",
+  "minutes": 60,
+  "parts": [
+    {
+      "id": "S1",
+      "title": "Section 1",
+      "subtitle": "Questions 1–14",
+      "intro": "Marlow Public Library — Read the three texts below and answer Questions 1–14.",
+      "texts": [
+        {
+          "title": "Text A · Borrowing and Membership",
+          "paragraphs": [
+            {
+              "id": "",
+              "text": "Membership of Marlow Public Library is free to anyone who lives, works or studies in the borough. To join, bring one form of photo identification and one document showing your address, such as a utility bill dated within the last three months. Your card is issued on the spot and is valid for five years."
+            },
+            {
+              "id": "",
+              "text": "Adults may borrow up to ten items at a time for a period of three weeks. Children under sixteen may borrow up to fifteen items, as books for young readers are often thinner. Most items can be renewed twice, online or by telephone, unless another member has reserved them. Reserving an item costs 50p, except for children's books, which are reserved free of charge."
+            },
+            {
+              "id": "",
+              "text": "Overdue charges were abolished for children's books in 2022. For adult items, a charge of 15p per day applies, up to a maximum of £3.00 per item. Members who owe more than £10 in total will not be able to borrow further items until the balance has been paid. Lost items must be paid for at the replacement price, although the fee is halved if the item is returned in good condition within a year."
+            }
+          ]
+        },
+        {
+          "title": "Text B · Computers and Study Spaces",
+          "paragraphs": [
+            {
+              "id": "",
+              "text": "The ground floor has twenty-four public computers, which may be used for up to two hours a day. Members log in with their card number; visitors without a card may buy a day pass for £2. Printing costs 10p per black-and-white page and 40p per colour page. Free wireless internet is available throughout the building and does not require a password."
+            },
+            {
+              "id": "",
+              "text": "The first floor is a quiet study zone. Mobile telephones must be switched to silent and conversations are not permitted. Thirty individual desks can be reserved up to a week in advance for a four-hour session; desks not occupied within fifteen minutes of the start time are released to other users. Students sitting examinations are given priority in May and June."
+            },
+            {
+              "id": "",
+              "text": "Two group study rooms, each seating up to six, are located on the second floor. They must be booked at the enquiry desk and can only be used by groups of three or more. Food is not allowed in any study area, although covered drinks are permitted."
+            }
+          ]
+        },
+        {
+          "title": "Text C · Events at the Library",
+          "paragraphs": [
+            {
+              "id": "",
+              "text": "Story Time for children aged two to five takes place every Tuesday and Thursday at 10.30 a.m. and lasts about forty minutes. No booking is needed, but parents or carers must stay in the room throughout. During the school holidays a craft workshop is also held on Wednesday afternoons for children aged six to ten; places are limited to fifteen and must be reserved in advance."
+            },
+            {
+              "id": "",
+              "text": "For adults, the Marlow Reading Circle meets on the first Monday of each month in the café area to discuss a chosen novel. New members are welcome and copies of the book are available at the enquiry desk. The Family History Club, led by volunteer researchers, meets on alternate Saturdays and offers help with tracing ancestors using the library's free access to online census records."
+            },
+            {
+              "id": "",
+              "text": "A monthly Digital Skills Drop-in is held on the last Friday of the month, when volunteers help older people to use email, online banking and video calls. Attendance is free. Visitors are asked to bring their own devices if possible, although a limited number of tablets can be borrowed on the day."
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "type": "input",
+          "title": "Questions 1–5",
+          "instruction": "Complete the notes below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from Text A for each answer.",
+          "tech": "Note completion: <b>ก่อนมองหาคำใน text ให้ดูช่องว่างก่อน</b> — คำที่อยู่ก่อน/หลังช่องคือตัวบอกชนิดคำ (a/the/some → นาม, is/are → adj/V3, ตัวเลข+___ → หน่วย/นาม, ___ + noun → adj). แล้วเทียบ <i>ความหมาย</i> ของทั้งประโยคกับ text ไม่ใช่แค่จับ keyword ที่อยู่ใกล้ๆ. ข้อต่างๆ เรียงตามลำดับในบทความ.",
+          "questions": [
+            {
+              "n": 1,
+              "text": "Joining the library: show photo identification and proof of ___.",
+              "answer": "address",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 0,
+                  "quote": "one document showing your address"
+                },
+                "how": "<b>proof of ___</b>: ตามหลัง of ต้องเป็นนาม. ใน text: <i>one document showing your address</i> → document ที่ 'พิสูจน์' อะไร = address. <b>proof</b> = document showing.",
+                "think": "<b>address</b>.",
+                "trap": {
+                  "answer": "utility bill",
+                  "why": "utility bill เป็น 'ตัวอย่าง' ของเอกสาร (such as) ไม่ใช่สิ่งที่เอกสารพิสูจน์ — proof of utility bill ความหมายผิด. ต้องถามว่าเอกสารนั้น 'แสดงอะไร'"
+                }
+              }
+            },
+            {
+              "n": 2,
+              "text": "Library card: valid for ___ years.",
+              "answer": [
+                "five",
+                "5"
+              ],
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 0,
+                  "quote": "is valid for five years"
+                },
+                "how": "ช่องว่างอยู่หน้า <b>years</b> → ต้องเป็น <b>ตัวเลข</b>. ย่อหน้า A มีตัวเลขหลายตัว (three months, five years) — เลือกตัวที่ผูกกับ <b>card ... valid</b>.",
+                "think": "<b>five</b> (หรือ 5).",
+                "trap": {
+                  "answer": "three",
+                  "why": "three months เป็นอายุของใบแจ้งหนี้ที่ใช้ยืนยันที่อยู่ ไม่ใช่อายุบัตร"
+                }
+              }
+            },
+            {
+              "n": 3,
+              "text": "A reservation costs 50p, but it is free for ___ books.",
+              "answer": [
+                "children's",
+                "childrens"
+              ],
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 1,
+                  "quote": "except for children's books, which are reserved free of charge"
+                },
+                "how": "<b>free</b> = free of charge, <b>reservation</b> = reserved. ช่องว่างอยู่หน้า <b>books</b> → ต้องเป็นคำบอกประเภท (adj./possessive noun).",
+                "think": "<b>children's</b> (คัดตรงตัว รวม 's).",
+                "trap": {
+                  "answer": "young",
+                  "why": "'young readers' อยู่ในย่อหน้าเดียวกันแต่พูดถึงจำนวนที่ยืมได้ (fifteen items) ไม่ใช่เรื่องการจองฟรี"
+                }
+              }
+            },
+            {
+              "n": 4,
+              "text": "Late return of adult items: 15p per day, with a ___ of £3.00 per item.",
+              "answer": "maximum",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 2,
+                  "quote": "up to a maximum of £3.00 per item"
+                },
+                "how": "<b>a ___ of</b> → นามเอกพจน์ที่ตามด้วย of. <i>up to a maximum of £3.00</i> = with a maximum of £3.00. ระวังตัวเลข £10 ในย่อหน้าเดียวกัน (ยอดค้างที่ห้ามยืม) ซึ่งเป็นคนละเรื่อง.",
+                "think": "<b>maximum</b>.",
+                "trap": {
+                  "answer": "limit",
+                  "why": "limit ไม่มีใน text — ต้องคัดคำจากบทความเท่านั้น"
+                }
+              }
+            },
+            {
+              "n": 5,
+              "text": "Replacement of a lost item: the fee is ___ if the item is returned in good condition within a year.",
+              "answer": "halved",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 2,
+                  "quote": "the fee is halved if the item is returned in good condition within a year"
+                },
+                "how": "<b>the fee is ___</b> → ต้องเป็น adj./V3. ประโยคใน text เกือบเหมือนโจทย์: <i>the fee is halved</i>.",
+                "think": "<b>halved</b>.",
+                "trap": {
+                  "answer": "half",
+                  "why": "half ไม่ปรากฏใน text และคำที่ถูกคือ V3 'halved' ตามไวยากรณ์ 'is + V3'"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "title": "Questions 6–10",
+          "instruction": "Do the following statements agree with the information given in Text B? Write TRUE, FALSE or NOT GIVEN.",
+          "tech": "True / False / Not Given: ทำทีละขั้น (1) หาประโยคใน text ที่พูดเรื่องเดียวกับโจทย์ (2) <b>เจอและความหมายตรงกัน = TRUE</b> (3) <b>เจอแต่ความหมายตรงข้าม/ขัดกัน = FALSE</b> (4) <b>หาไม่เจอ หรือ text พูดไม่พอให้ตัดสิน = NOT GIVEN</b>. อย่าใช้ความรู้ของตัวเอง และอย่าตอบ FALSE เพียงเพราะ 'ไม่เห็นเขียนไว้' — FALSE ต้องมีประโยคที่ขัดจริงๆ.",
+          "questions": [
+            {
+              "n": 6,
+              "text": "Library members may use the public computers for as long as they wish.",
+              "answer": "FALSE",
+              "teach": {
+                "evidence": {
+                  "text": 1,
+                  "paragraph": 0,
+                  "quote": "which may be used for up to two hours a day"
+                },
+                "how": "<b>as long as they wish</b> (ไม่จำกัด) ขัดกับ <b>up to two hours a day</b> (จำกัด).",
+                "think": "text พูดเรื่องนี้ตรงๆ และขัดกัน → <b>FALSE</b>."
+              }
+            },
+            {
+              "n": 7,
+              "text": "People who do not hold a library card are able to use the public computers if they pay.",
+              "answer": "TRUE",
+              "teach": {
+                "evidence": {
+                  "text": 1,
+                  "paragraph": 0,
+                  "quote": "visitors without a card may buy a day pass for £2"
+                },
+                "how": "<b>do not hold a library card</b> = visitors without a card, <b>if they pay</b> = buy a day pass.",
+                "think": "<b>TRUE</b>."
+              }
+            },
+            {
+              "n": 8,
+              "text": "The library intends to install more public computers.",
+              "answer": "NOT GIVEN",
+              "teach": {
+                "evidence": {
+                  "text": 1,
+                  "paragraph": 0,
+                  "quote": "The ground floor has twenty-four public computers"
+                },
+                "how": "text บอกเพียงจำนวนคอมที่มีอยู่ตอนนี้ (twenty-four) ไม่มีประโยคใดพูดถึง <b>แผนในอนาคต</b> เลย.",
+                "think": "ไม่มีทั้งข้อมูลที่ตรงและข้อมูลที่ขัด → <b>NOT GIVEN</b>.",
+                "trap": {
+                  "answer": "FALSE",
+                  "why": "FALSE ต้องมีประโยคที่บอกว่า 'ไม่มีแผน' หรือ 'จะลดจำนวน' — แต่ text เงียบเรื่องนี้ จึงเป็น NG ไม่ใช่ FALSE"
+                }
+              }
+            },
+            {
+              "n": 9,
+              "text": "Students taking examinations are given priority for study desks throughout the year.",
+              "answer": "FALSE",
+              "teach": {
+                "evidence": {
+                  "text": 1,
+                  "paragraph": 1,
+                  "quote": "Students sitting examinations are given priority in May and June."
+                },
+                "how": "<b>throughout the year</b> ขัดกับ <b>in May and June</b> (เฉพาะ 2 เดือน). keyword priority/examinations ตรง แต่ขอบเขตเวลาต่างกัน.",
+                "think": "<b>FALSE</b> — ตัวขัดคือช่วงเวลา."
+              }
+            },
+            {
+              "n": 10,
+              "text": "The group study rooms have to be reserved at the enquiry desk.",
+              "answer": "TRUE",
+              "teach": {
+                "evidence": {
+                  "text": 1,
+                  "paragraph": 2,
+                  "quote": "They must be booked at the enquiry desk"
+                },
+                "how": "<b>have to be reserved</b> = must be booked.",
+                "think": "<b>TRUE</b>."
+              }
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "title": "Questions 11–14",
+          "instruction": "Which text, A, B or C, contains the following information? Write the correct letter, A, B or C. You may use any letter more than once.",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "tech": "Matching information (ชุดข้อความสั้น): ขีด keyword ของแต่ละข้อ แล้วเดา <b>คำที่ text น่าจะใช้แทน</b> (paraphrase) ก่อนสแกน. ข้อนี้ไม่เรียงลำดับ.",
+          "questions": [
+            {
+              "n": 11,
+              "text": "a rule that an adult must remain with young children during an activity",
+              "answer": "C",
+              "teach": {
+                "evidence": {
+                  "text": 2,
+                  "paragraph": 0,
+                  "quote": "parents or carers must stay in the room throughout"
+                },
+                "how": "<b>adult</b> = parents or carers, <b>remain</b> = stay, <b>during an activity</b> = throughout (Story Time).",
+                "think": "<b>C</b>."
+              }
+            },
+            {
+              "n": 12,
+              "text": "a service that people without membership can pay a small amount to use",
+              "answer": "B",
+              "teach": {
+                "evidence": {
+                  "text": 1,
+                  "paragraph": 0,
+                  "quote": "visitors without a card may buy a day pass for £2"
+                },
+                "how": "<b>without membership</b> = without a card, <b>pay a small amount</b> = day pass for £2.",
+                "think": "<b>B</b>."
+              }
+            },
+            {
+              "n": 13,
+              "text": "a payment that must be made when an item is not returned on time",
+              "answer": "A",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 2,
+                  "quote": "a charge of 15p per day applies"
+                },
+                "how": "<b>not returned on time</b> = overdue, <b>payment</b> = charge.",
+                "think": "<b>A</b>."
+              }
+            },
+            {
+              "n": 14,
+              "text": "an opportunity to use equipment belonging to the library for a short time",
+              "answer": "C",
+              "teach": {
+                "evidence": {
+                  "text": 2,
+                  "paragraph": 2,
+                  "quote": "a limited number of tablets can be borrowed on the day"
+                },
+                "how": "<b>equipment</b> = tablets, <b>for a short time</b> = borrowed on the day.",
+                "think": "<b>C</b>."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Section 2",
+      "subtitle": "Questions 15–27",
+      "intro": "Working safely at a screen & Staff study leave — Read the two texts below and answer Questions 15–27.",
+      "texts": [
+        {
+          "title": "Text 1 · Working Comfortably with Display Screens",
+          "note": "Bramley Print & Design — Staff Guide. Questions 15–20 refer to this text.",
+          "paragraphs": [
+            {
+              "id": "A",
+              "text": "Staff who use a computer for an hour or more each day are classed as display screen users under health and safety regulations. The company is legally required to assess every such workstation and to provide training so that employees can set up their equipment correctly. New starters should arrange their first assessment with the Health and Safety Officer within their first two weeks."
+            },
+            {
+              "id": "B",
+              "text": "Your chair is the most important item of equipment. The seat height should allow your feet to rest flat on the floor, with your thighs roughly horizontal, and the backrest should support the curve of your lower back. If your feet do not reach the floor, ask for a footrest; do not simply sit on the edge of the chair. Armrests, if fitted, should allow your shoulders to relax."
+            },
+            {
+              "id": "C",
+              "text": "The screen should be positioned about an arm's length from your face, with the top of the display level with, or slightly below, your eyes. Place it at right angles to windows to avoid glare and reflections, and use blinds when sunlight is strong. Brightness and contrast should be adjusted so that text is clear without causing strain."
+            },
+            {
+              "id": "D",
+              "text": "Typing and mouse use can cause aches in the wrists and forearms if the hands are held at awkward angles. Keep your wrists straight and leave a gap of about ten centimetres at the front of the desk so that you can rest your hands between bursts of typing. Many employees find a wrist rest unnecessary, but one will be supplied on request."
+            },
+            {
+              "id": "E",
+              "text": "Even a perfect workstation cannot prevent problems if you sit still for too long. Short, frequent breaks are more effective than occasional long ones: five minutes away from the screen every hour is recommended. Use the time to stand up, stretch or carry out a different task, such as filing or making a telephone call."
+            },
+            {
+              "id": "F",
+              "text": "Employees who experience persistent headaches or discomfort should report it to their line manager promptly rather than waiting for their next scheduled assessment. The company will arrange a free eye test for display screen users on request and will contribute up to £60 towards the cost of glasses needed specifically for screen work."
+            }
+          ]
+        },
+        {
+          "title": "Text 2 · Study Leave and Training Support",
+          "note": "Pellham Borough Council — Staff Handbook. Questions 21–27 refer to this text.",
+          "paragraphs": [
+            {
+              "id": "A",
+              "text": "Pellham Borough Council encourages all permanent staff to develop their skills and offers support for approved courses that are relevant to their current role or future career within the Council. Staff on temporary contracts may apply only if their contract has at least six months left to run."
+            },
+            {
+              "id": "B",
+              "text": "To apply, employees complete a Training Request Form and submit it to their line manager at least six weeks before the course begins. Managers must forward the form, with their comments, to the Training Panel within ten working days. The panel meets on the first Wednesday of each month and notifies applicants of its decision in writing within a week of meeting."
+            },
+            {
+              "id": "C",
+              "text": "Where a course is approved, the Council will normally pay 75 per cent of the tuition fees. The remaining amount is paid by the employee, who may choose to have it deducted from salary in equal monthly instalments. Fees for examinations and the cost of textbooks are not covered, although staff may borrow books from the Council's staff library."
+            },
+            {
+              "id": "D",
+              "text": "Employees attending an approved course are entitled to paid study leave of up to ten days per year, which may be taken as individual days or as longer blocks. Leave to sit examinations is granted in addition to this allowance. Courses that take place entirely in the employee's own time do not qualify for study leave."
+            },
+            {
+              "id": "E",
+              "text": "Staff who leave the Council within two years of completing a funded course must repay a proportion of the fees. The amount owed falls each month, so that nothing is due after two years. The Council may waive repayment in the event of redundancy."
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "type": "match",
+          "title": "Questions 15–20",
+          "instruction": "Text 1 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix. There are more headings than paragraphs, so you will not use them all.",
+          "list": [
+            "i  Rules about personal use of computers at work",
+            "ii  Positioning the monitor and controlling glare",
+            "iii  Who is covered by the regulations and what the employer must do",
+            "iv  The benefits of taking short pauses",
+            "v  Choosing the best desk for a small office",
+            "vi  Help available for staff with health concerns",
+            "vii  Keeping hands and wrists comfortable",
+            "viii  Getting the seat right",
+            "ix  The cost of replacing faulty equipment"
+          ],
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "tech": "Matching headings: อ่าน <b>ประโยคแรก (และประโยคสุดท้าย)</b> ของแต่ละย่อหน้า สรุปใจความหลักเป็นคำไทยสั้นๆ แล้วเลือก heading ที่ครอบคลุมทั้งย่อหน้า. heading ที่เป็นกับดักมักใช้คำที่ปรากฏเป็น <i>รายละเอียดย่อย</i> (เช่น desk, cost) แต่ไม่ใช่ใจความหลัก.",
+          "questions": [
+            {
+              "n": 15,
+              "text": "Paragraph A",
+              "answer": "iii",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 0,
+                  "quote": "The company is legally required to assess every such workstation and to provide training"
+                },
+                "how": "ย่อหน้า A บอกว่า <b>ใครเข้าข่าย</b> (an hour or more each day) และ <b>บริษัทต้องทำอะไร</b> (assess, provide training).",
+                "think": "<b>iii</b>."
+              }
+            },
+            {
+              "n": 16,
+              "text": "Paragraph B",
+              "answer": "viii",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 1,
+                  "quote": "Your chair is the most important item of equipment."
+                },
+                "how": "ทั้งย่อหน้าพูดเรื่องเก้าอี้: seat height, backrest, footrest, armrests.",
+                "think": "<b>viii</b> Getting the seat right."
+              }
+            },
+            {
+              "n": 17,
+              "text": "Paragraph C",
+              "answer": "ii",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 2,
+                  "quote": "Place it at right angles to windows to avoid glare and reflections"
+                },
+                "how": "ระยะจอ ระดับสายตา มุมกับหน้าต่าง ความสว่าง = positioning the monitor + glare.",
+                "think": "<b>ii</b>."
+              }
+            },
+            {
+              "n": 18,
+              "text": "Paragraph D",
+              "answer": "vii",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 3,
+                  "quote": "Keep your wrists straight and leave a gap of about ten centimetres at the front of the desk"
+                },
+                "how": "ใจความ: wrists/forearms/hands สบาย.",
+                "think": "<b>vii</b>.",
+                "trap": {
+                  "answer": "v",
+                  "why": "v พูดเรื่อง 'เลือกโต๊ะ' แต่ D แค่ให้เว้นที่ขอบโต๊ะ (รายละเอียดย่อย) ไม่ใช่การเลือกโต๊ะ และไม่เกี่ยวกับ small office"
+                }
+              }
+            },
+            {
+              "n": 19,
+              "text": "Paragraph E",
+              "answer": "iv",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 4,
+                  "quote": "Short, frequent breaks are more effective than occasional long ones"
+                },
+                "how": "<b>short pauses</b> = short, frequent breaks.",
+                "think": "<b>iv</b>."
+              }
+            },
+            {
+              "n": 20,
+              "text": "Paragraph F",
+              "answer": "vi",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 5,
+                  "quote": "The company will arrange a free eye test for display screen users on request"
+                },
+                "how": "report discomfort + free eye test = help for staff with health concerns.",
+                "think": "<b>vi</b>.",
+                "trap": {
+                  "answer": "ix",
+                  "why": "ix 'cost of replacing faulty equipment' — F พูดถึงแว่นตา £60 แต่เป็นเงินช่วยเรื่องสายตา ไม่ใช่การเปลี่ยนอุปกรณ์เสีย"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "title": "Questions 21–24",
+          "instruction": "Do the following statements agree with the information given in Text 2? Write TRUE, FALSE or NOT GIVEN.",
+          "tech": "True / False / Not Given: ทำทีละขั้น (1) หาประโยคใน text ที่พูดเรื่องเดียวกับโจทย์ (2) <b>เจอและความหมายตรงกัน = TRUE</b> (3) <b>เจอแต่ความหมายตรงข้าม/ขัดกัน = FALSE</b> (4) <b>หาไม่เจอ หรือ text พูดไม่พอให้ตัดสิน = NOT GIVEN</b>. อย่าใช้ความรู้ของตัวเอง และอย่าตอบ FALSE เพียงเพราะ 'ไม่เห็นเขียนไว้' — FALSE ต้องมีประโยคที่ขัดจริงๆ. ข้อ 21–24 เรียงตามย่อหน้า A, B, B, E.",
+          "questions": [
+            {
+              "n": 21,
+              "text": "Staff on temporary contracts are never eligible for support with training.",
+              "answer": "FALSE",
+              "teach": {
+                "evidence": {
+                  "text": 1,
+                  "paragraph": 0,
+                  "quote": "Staff on temporary contracts may apply only if their contract has at least six months left to run."
+                },
+                "how": "<b>never eligible</b> (ไม่เคยมีสิทธิ์เลย) ขัดกับ <b>may apply ... if at least six months left</b> (มีสิทธิ์ถ้าสัญญาเหลือ ≥ 6 เดือน). คำสุดโต่ง never เป็นสัญญาณให้ดูว่ามีข้อยกเว้นไหม.",
+                "think": "<b>FALSE</b>."
+              }
+            },
+            {
+              "n": 22,
+              "text": "Most applications submitted to the Training Panel are successful.",
+              "answer": "NOT GIVEN",
+              "teach": {
+                "evidence": {
+                  "text": 1,
+                  "paragraph": 1,
+                  "quote": "The panel meets on the first Wednesday of each month"
+                },
+                "how": "text บอกว่า panel ประชุมเมื่อไรและแจ้งผลอย่างไร แต่<b>ไม่บอกสัดส่วนที่ได้รับอนุมัติ</b>เลย.",
+                "think": "<b>NOT GIVEN</b>.",
+                "trap": {
+                  "answer": "TRUE",
+                  "why": "การที่ Council 'encourages' staff ไม่ได้แปลว่าส่วนใหญ่ได้อนุมัติ — นี่คือการเดาจากความรู้/ความรู้สึก ซึ่งห้ามทำใน TFNG"
+                }
+              }
+            },
+            {
+              "n": 23,
+              "text": "Applicants are told the outcome of their request in writing.",
+              "answer": "TRUE",
+              "teach": {
+                "evidence": {
+                  "text": 1,
+                  "paragraph": 1,
+                  "quote": "notifies applicants of its decision in writing"
+                },
+                "how": "<b>told the outcome</b> = notifies ... of its decision.",
+                "think": "<b>TRUE</b>."
+              }
+            },
+            {
+              "n": 24,
+              "text": "Employees must repay fees in every case where they leave within two years of finishing a course.",
+              "answer": "FALSE",
+              "teach": {
+                "evidence": {
+                  "text": 1,
+                  "paragraph": 4,
+                  "quote": "The Council may waive repayment in the event of redundancy."
+                },
+                "how": "<b>in every case</b> ขัดกับ <b>may waive repayment in the event of redundancy</b> (มีข้อยกเว้น). เทียบกับข้อ 22: ที่นี่ text 'พูดและขัด' จึงเป็น FALSE ไม่ใช่ NG.",
+                "think": "<b>FALSE</b>."
+              }
+            }
+          ]
+        },
+        {
+          "type": "input",
+          "title": "Questions 25–27",
+          "instruction": "Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from Text 2 for each answer.",
+          "tech": "Sentence completion: เดา <b>ชนิดของคำ</b> จากคำรอบช่อง (___ weeks → ตัวเลข, from their ___ → นาม, longer ___ → นามพหูพจน์) แล้วหาประโยคที่ paraphrase กัน. คัดคำจาก text ตรงตัว ห้ามเกินจำนวนคำที่กำหนด.",
+          "questions": [
+            {
+              "n": 25,
+              "text": "Applications must be given to a line manager no later than ___ weeks before the course starts.",
+              "answer": [
+                "six",
+                "6"
+              ],
+              "teach": {
+                "evidence": {
+                  "text": 1,
+                  "paragraph": 1,
+                  "quote": "at least six weeks before the course begins"
+                },
+                "how": "<b>no later than ... before</b> = at least ... before. ช่องว่างหน้า weeks = ตัวเลข.",
+                "think": "<b>six</b>.",
+                "trap": {
+                  "answer": "ten",
+                  "why": "ten working days คือเวลาที่ 'manager' ต้องส่งต่อให้ panel ไม่ใช่เวลาที่พนักงานต้องยื่น"
+                }
+              }
+            },
+            {
+              "n": 26,
+              "text": "Employees may pay their share of the fees in equal monthly instalments taken from their ___.",
+              "answer": "salary",
+              "teach": {
+                "evidence": {
+                  "text": 1,
+                  "paragraph": 2,
+                  "quote": "deducted from salary in equal monthly instalments"
+                },
+                "how": "<b>taken from</b> = deducted from; ช่องว่างตามหลัง their → นาม.",
+                "think": "<b>salary</b>."
+              }
+            },
+            {
+              "n": 27,
+              "text": "Paid study leave can be taken as single days or in longer ___.",
+              "answer": "blocks",
+              "teach": {
+                "evidence": {
+                  "text": 1,
+                  "paragraph": 3,
+                  "quote": "individual days or as longer blocks"
+                },
+                "how": "<b>single days</b> = individual days. <b>longer ___</b> → นามพหูพจน์ (blocks ไม่ใช่ block).",
+                "think": "<b>blocks</b>."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Section 3",
+      "subtitle": "Questions 28–40",
+      "texts": [
+        {
+          "title": "Mending Instead of Throwing Away",
+          "note": "You should spend about 20 minutes on Questions 28–40, which are based on the reading passage below.",
+          "paragraphs": [
+            {
+              "id": "A",
+              "text": "On the first Saturday of every month, the hall of a community centre in the north of the city is transformed. Tables are covered with sewing machines, soldering irons and screwdrivers, and visitors queue with broken toasters, torn jackets and wobbly chairs. Volunteers, most of them retired engineers, tailors and carpenters, examine each item, explain what has gone wrong and, where possible, help the owner to put it right. This is a repair café, and the idea has spread rapidly: from a single event in Amsterdam in 2009, the movement has grown to include groups in dozens of countries. Most cafés are run entirely by volunteers and are hosted in libraries, schools or churches, which lend their rooms free of charge. Organisers say that the atmosphere is closer to a neighbourhood party than a workshop, with children often invited to hold the screwdriver while an expert guides their hand."
+            },
+            {
+              "id": "B",
+              "text": "The reasons for this enthusiasm are not hard to find. Consumers in wealthy countries now discard electrical goods at a startling rate, much of it equipment that is still repairable. Manufacturers have contributed to the problem. Many products are now built with glued casings or batteries that cannot be removed, making repair difficult and, in some cases, practically impossible. Critics call this planned obsolescence, although producers insist that slimmer, lighter designs are what customers demand. Waste experts add that repair is only part of the picture, since the metals and plastics inside discarded devices are expensive to recover and are frequently lost altogether."
+            },
+            {
+              "id": "C",
+              "text": "For the volunteers, however, the motive is as much social as environmental. Hanna Voss, who coordinates one of the largest cafés in the region, says that the repairs themselves are almost secondary. 'People arrive with a toaster and leave having talked to three strangers,' she says. 'We serve tea and the queue becomes a conversation. For many older volunteers, it is the first time since retirement that their skills have been needed.' A survey of regular helpers found that more than half had made new friends through the café. Not everyone who comes is a beginner: a few retired visitors arrive mainly to compare techniques with the volunteers, and several have ended up joining the team themselves."
+            },
+            {
+              "id": "D",
+              "text": "The economic case is less clear-cut. Visitors pay nothing, though a donation box is placed by the door, and the labour is unpaid. Professional repairers, whose businesses have been squeezed for years by cheap imports, are divided. Some fear that free repairs take away customers; others, including electrician Dev Anand, argue the reverse. 'Most people who come to a repair café would never have paid me to fix a ten-pound kettle,' he says. 'But once they have seen what can be saved, some of them start to ask me about their washing machines.' Local councils, for their part, have noticed the cafés' effect on the amount of rubbish sent to landfill, and a few now provide the venue and insurance without charge."
+            },
+            {
+              "id": "E",
+              "text": "Success rates are respectable, if not spectacular. Records kept by one network suggest that around two-thirds of items brought in are mended on the day. The most common failures are not mechanical: they are cases where a spare part is unavailable or a manufacturer refuses to share the information needed to carry out the repair. Items that cannot be mended are not wasted entirely, since volunteers usually remove useful components and keep them in a box for future jobs. Volunteers also keep a notebook of common faults, which helps newcomers to diagnose problems more quickly."
+            },
+            {
+              "id": "F",
+              "text": "This frustration has pushed repair cafés into politics. Campaigners are lobbying for right to repair laws, which would oblige manufacturers to sell spare parts and publish repair manuals for a number of years after a product is released. Some governments have already begun to act: in several countries, washing machines sold today must be designed so that key parts can be replaced using ordinary tools. Manufacturers' associations warn that such rules will raise prices, but supporters reply that a longer-lasting product repays its higher cost many times over. Not all manufacturers are hostile to the idea, however; one large appliance company has begun offering low-cost repair kits to customers who ask."
+            },
+            {
+              "id": "G",
+              "text": "Whether repair cafés can change the habits of an entire society remains to be seen. Even their most devoted supporters admit that a monthly event in a church hall cannot, on its own, reduce the mountain of waste. What the movement can do, says Voss, is change what people expect of the things they own. 'Once you have watched a stranger bring a thirty-year-old radio back to life, you start to wonder why you ever assumed it was rubbish.' Voss, for one, is not discouraged. 'We never claimed to be the solution,' she says. 'We are simply proof that a different habit is possible.'"
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "type": "mcq",
+          "title": "Questions 28–31",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "tech": "Multiple choice: อ่านคำถามแล้วขีด keyword → หาย่อหน้าที่ถูกถาม (เรียงตามลำดับบทความ) → <b>ตัดตัวเลือกที่ไม่มีหลักฐาน / สุดโต่ง (intentionally, always, impossible) / กลับด้าน</b> ตัวผิดมักหยิบคำจาก text มาใช้แต่เปลี่ยนความหมาย.",
+          "questions": [
+            {
+              "n": 28,
+              "text": "According to paragraph A, what happens at a repair café?",
+              "answer": "C",
+              "options": [
+                "Owners leave their items to be mended by volunteers later.",
+                "Volunteers refuse to repair items that need new parts.",
+                "Volunteers explain faults and help owners to mend their belongings.",
+                "Visitors must bring their own tools to the event."
+              ],
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 0,
+                  "quote": "explain what has gone wrong and, where possible, help the owner to put it right"
+                },
+                "how": "<b>explain what has gone wrong, help the owner to put it right</b> = ช่วยให้เจ้าของซ่อมเอง/เข้าใจและซ่อมได้.",
+                "think": "C ✓. A ผิด: เจ้าของอยู่ที่นั่นและมีส่วนร่วม ไม่ได้ฝากไว้. B ไม่มีข้อมูล (ไม่มีการปฏิเสธงานที่ต้องใช้อะไหล่ใน A). D ไม่มีข้อมูลเรื่องเครื่องมือที่ต้องนำมาเอง."
+              }
+            },
+            {
+              "n": 29,
+              "text": "What does the writer suggest about manufacturers in paragraph B?",
+              "answer": "B",
+              "options": [
+                "They deliberately make all their products impossible to repair.",
+                "Some of their design choices make repairs harder.",
+                "They have succeeded in reducing electronic waste.",
+                "They ignore what customers say they want."
+              ],
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 1,
+                  "quote": "Many products are now built with glued casings or batteries that cannot be removed, making repair difficult"
+                },
+                "how": "<b>glued casings, batteries that cannot be removed, making repair difficult</b> = การออกแบบบางอย่างทำให้ซ่อมยาก.",
+                "think": "B ✓. A สุดโต่ง/เป็นความเห็นของ critics ('planned obsolescence') ไม่ใช่ข้อสรุปของผู้เขียน และ text ใช้ 'in some cases'. C ไม่มีข้อมูล. D ผิด: producers บอกว่าออกแบบตามที่ลูกค้าต้องการ."
+              }
+            },
+            {
+              "n": 30,
+              "text": "What is Hanna Voss's main point in paragraph C?",
+              "answer": "A",
+              "options": [
+                "Meeting people matters more than mending things.",
+                "Older volunteers are difficult to find.",
+                "Most visitors would prefer to pay for repairs.",
+                "Visitors are usually unwilling to talk to strangers."
+              ],
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 2,
+                  "quote": "the repairs themselves are almost secondary"
+                },
+                "how": "<b>repairs ... almost secondary</b> + 'talked to three strangers' + 'queue becomes a conversation'.",
+                "think": "A ✓ เรื่องคนสำคัญกว่าการซ่อม. B ผิด: ไม่ได้พูดถึงการหาอาสาสมัครยาก. C ผิด: ไม่ได้พูดว่าคนมาเพื่อพบปะเท่านั้น. D ไม่มีข้อมูลว่าคนอยากจ่ายเงิน."
+              }
+            },
+            {
+              "n": 31,
+              "text": "What opinion does Dev Anand express in paragraph D?",
+              "answer": "B",
+              "options": [
+                "Repair cafés are taking customers away from professionals.",
+                "Visitors to repair cafés may later become paying customers.",
+                "Cheap electrical goods are not worth repairing.",
+                "Volunteers should charge a fee for their work."
+              ],
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 3,
+                  "quote": "some of them start to ask me about their washing machines"
+                },
+                "how": "<b>some of them start to ask me about their washing machines</b> = ผู้มาร้านซ่อมฟรีอาจกลายเป็นลูกค้าจ่ายเงินของเขา.",
+                "think": "B ✓. A คือความกลัวของ 'some' ไม่ใช่ Anand (เขา argue the reverse). C ผิด: เขาแค่บอกว่าคนไม่เคยจ่ายให้ซ่อมของถูก. D ไม่มีข้อมูล."
+              }
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "title": "Questions 32–36",
+          "instruction": "Do the following statements agree with the claims of the writer in the passage? Write YES, NO or NOT GIVEN.",
+          "choices": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "tech": "Yes / No / Not Given (ความเห็น/ข้อความของผู้เขียน): ใช้หลักเดียวกับ TFNG — <b>YES = ตรง, NO = ขัดตรงๆ, NOT GIVEN = ไม่พูดหรือพูดไม่พอ</b>. ข้อ 32–36 เรียงตามย่อหน้า E → G. ถ้าสงสัยว่า NO หรือ NG ให้ถามตัวเอง: 'ชี้ประโยคที่ขัดได้ไหม?' ชี้ไม่ได้ = NOT GIVEN.",
+          "questions": [
+            {
+              "n": 32,
+              "text": "The majority of items brought to repair cafés are repaired successfully.",
+              "answer": "YES",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 4,
+                  "quote": "around two-thirds of items brought in are mended on the day"
+                },
+                "how": "<b>majority</b> = two-thirds (มากกว่าครึ่ง), <b>repaired successfully</b> = mended.",
+                "think": "<b>YES</b>."
+              }
+            },
+            {
+              "n": 33,
+              "text": "Spare parts often cost more than the products they are intended to repair.",
+              "answer": "NOT GIVEN",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 4,
+                  "quote": "a spare part is unavailable"
+                },
+                "how": "text พูดเรื่องอะไหล่ <b>ไม่มีขาย</b> (unavailable) แต่<b>ไม่พูดเรื่องราคา</b>เทียบกับสินค้าเลย.",
+                "think": "<b>NOT GIVEN</b>.",
+                "trap": {
+                  "answer": "NO",
+                  "why": "NO ต้องมีประโยคที่บอกว่าอะไหล่ราคาถูก — ไม่มี. 'unavailable' ≠ 'expensive'"
+                }
+              }
+            },
+            {
+              "n": 34,
+              "text": "Items that cannot be repaired are thrown away without any use being made of them.",
+              "answer": "NO",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 4,
+                  "quote": "Items that cannot be mended are not wasted entirely"
+                },
+                "how": "<b>without any use</b> ขัดกับ <b>not wasted entirely ... remove useful components</b>.",
+                "think": "<b>NO</b>."
+              }
+            },
+            {
+              "n": 35,
+              "text": "Most consumers support right to repair laws.",
+              "answer": "NOT GIVEN",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 5,
+                  "quote": "Campaigners are lobbying for"
+                },
+                "how": "text พูดถึง campaigners, manufacturers' associations และ supporters แต่<b>ไม่ได้บอกความเห็นของผู้บริโภคส่วนใหญ่</b>.",
+                "think": "<b>NOT GIVEN</b>.",
+                "trap": {
+                  "answer": "YES",
+                  "why": "campaigners ≠ 'most consumers' — อย่าเหมาว่ากลุ่มที่รณรงค์เป็นตัวแทนของคนส่วนใหญ่"
+                }
+              }
+            },
+            {
+              "n": 36,
+              "text": "Repair cafés alone are unlikely to solve the problem of waste.",
+              "answer": "YES",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 6,
+                  "quote": "a monthly event in a church hall cannot, on its own, reduce the mountain of waste"
+                },
+                "how": "<b>alone</b> = on its own, <b>unlikely to solve</b> = cannot ... reduce the mountain of waste.",
+                "think": "<b>YES</b>."
+              }
+            }
+          ]
+        },
+        {
+          "type": "input",
+          "title": "Questions 37–40",
+          "instruction": "Complete the notes below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "tech": "Note completion: <b>ก่อนมองหาคำใน text ให้ดูช่องว่างก่อน</b> — คำที่อยู่ก่อน/หลังช่องคือตัวบอกชนิดคำ (a/the/some → นาม, is/are → adj/V3, ตัวเลข+___ → หน่วย/นาม, ___ + noun → adj). แล้วเทียบ <i>ความหมาย</i> ของทั้งประโยคกับ text ไม่ใช่แค่จับ keyword ที่อยู่ใกล้ๆ. ข้อต่างๆ เรียงตามลำดับในบทความ.",
+          "questions": [
+            {
+              "n": 37,
+              "text": "Why products are hard to repair: many are built with ___ casings, or with batteries that cannot be removed.",
+              "answer": "glued",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 1,
+                  "quote": "built with glued casings or batteries that cannot be removed"
+                },
+                "how": "<b>___ casings</b> → ช่องว่างอยู่หน้านาม ต้องเป็นคำคุณศัพท์/V3 ที่ขยาย casings.",
+                "think": "<b>glued</b>.",
+                "trap": {
+                  "answer": "slimmer",
+                  "why": "slimmer อยู่ในประโยคท้ายย่อหน้าและขยาย designs ไม่ใช่ casings"
+                }
+              }
+            },
+            {
+              "n": 38,
+              "text": "Most common reason a repair fails: a ___ is unavailable, or the manufacturer will not share information.",
+              "answer": "spare part",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 4,
+                  "quote": "a spare part is unavailable"
+                },
+                "how": "<b>a ___ is unavailable</b> → นามเอกพจน์ (มี a นำหน้า) คำตอบมี 2 คำ: <i>spare part</i> (ไม่ใช่ spare parts).",
+                "think": "<b>spare part</b>."
+              }
+            },
+            {
+              "n": 39,
+              "text": "When an item cannot be mended: volunteers remove useful ___ and store them for later repairs.",
+              "answer": "components",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 4,
+                  "quote": "volunteers usually remove useful components and keep them in a box for future jobs"
+                },
+                "how": "<b>remove useful ___</b> → นามพหูพจน์. <b>store them for later repairs</b> = keep them in a box for future jobs.",
+                "think": "<b>components</b>."
+              }
+            },
+            {
+              "n": 40,
+              "text": "Right to repair laws would require manufacturers to sell spare parts and publish ___ for a number of years.",
+              "answer": "repair manuals",
+              "teach": {
+                "evidence": {
+                  "text": 0,
+                  "paragraph": 5,
+                  "quote": "publish repair manuals for a number of years after a product is released"
+                },
+                "how": "<b>publish ___</b> → นามพหูพจน์ (ไม่มี a). เติมได้ 2 คำ: <i>repair manuals</i>.",
+                "think": "<b>repair manuals</b>."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

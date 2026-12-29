@@ -1,0 +1,837 @@
+{
+ "id": "full-5",
+ "kind": "full",
+ "title": "General Training Reading Test 123",
+ "module": "General Training",
+ "minutes": 60,
+ "parts": [
+  {
+   "id": "S1",
+   "title": "Section 1",
+   "subtitle": "Questions 1–14",
+   "intro": "Castle Road Run & Hatcliff Backpackers — Read the two texts below and answer Questions 1–14.",
+   "texts": [
+    {
+     "title": "Text 1 · Castle Road Run",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "The organising committee of the annual Castle Road Run welcomes all entrants in the event. We hope the following details will provide you with all the necessary information to make your run as enjoyable as possible."
+      },
+      {
+       "id": "",
+       "text": "Before race day you will receive a registration card containing your personal details, the race event entered and your T-shirt size. Competitors must bring this registration card with them when they collect their race number. All runners, except those who have completed the four previous Castle Road Runs, will wear white T-shirts with red numbers on the back. Runners who are taking part in their fifth race will be identified with a green number instead of a red one. Please take the time to complete the questionnaire included on the back of the registration card in order to assist us in improving upcoming Castle Road Runs."
+      },
+      {
+       "id": "",
+       "text": "Entrants may change from the Full Run to the Half Run, or vice versa, up until 28th October. Please email details of the change to us. The $20 difference in entry fee will not be refunded for those changing from the Full Run to the Half Run, and it will be payable by those changing from the Half Run to the Full Run."
+      },
+      {
+       "id": "",
+       "text": "Due to safety requirements, the Castle council has imposed a maximum number of entrants. Entries received after this number is reached will be fully refunded."
+      },
+      {
+       "id": "",
+       "text": "All competitors must collect their race pack prior to the start of the event from North Lake Hotel, 12 Skelton Street, any day between the hours of 10am and 7pm. Competitors who do not come from the Castle region, please get in touch with the Race Manager personally or by email to arrange for collection of your race number and race pack."
+      },
+      {
+       "id": "",
+       "text": "Competitors may collect the race numbers and race packs of other competitors provided they bring the registration card for each competitor they wish to collect for."
+      }
+     ]
+    },
+    {
+     "title": "Text 2 · Hatcliff Backpackers",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Hatcliff Backpackers’ Hostel is only a short stroll from Cathedral Square and the city centre. Shops, buses, supermarkets and cinemas are not far away. In fact everything you’ll want to see and do in the city is on our doorstep."
+      },
+      {
+       "id": "",
+       "text": "All beds and bunks are fully made. Every room has free heating, modern furniture and air conditioning. All singles, twins, doubles and tourist flats have a TV and most have an ensuite bathroom and electric blankets. You can usually upgrade your accommodation from a single share to a single or double (for example) and pay the difference when you arrive."
+      },
+      {
+       "id": "",
+       "text": "‘Guest only’ areas are secured by combination locks. Personal lockers can be hired for a maximum of three days, or you may use our safe for the overnight storage of valuables."
+      },
+      {
+       "id": "",
+       "text": "Our two spacious modern kitchens are both fully equipped with everything from pots and pans through to microwaves and even toasted-sandwich makers. Light meals are available from 11 am until 11 at night and you can get drinks and groceries 24 hours a day."
+      },
+      {
+       "id": "",
+       "text": "Information is available on what to do and where to go in the Castle and surrounding regions. We also have a launderette on site. Don’t forget to check out our notice board for cheap cars and travel deals."
+      },
+      {
+       "id": "",
+       "text": "You will be greeted at the airport arrival hall by a staff representative who will transport you to our door. We offer one free collection or drop-off per traveller and individuals can elect to use this either upon arrival or departure. We can advise and reserve seats for you on all national backpacker transport, coach and rail services – and every adventure activity you would like to try. We require 24 hours’ notice to arrange your transport and book your accommodation."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "input",
+     "title": "Questions 1–7",
+     "instruction": "Answer the questions below. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from the text for each answer.",
+     "tech": "Short answer: สังเกตคำถาม (What colour / What / How / Who) เพื่อคาดเดาชนิดคำตอบ แล้วสแกนหาคำสำคัญใน Text 1 (Castle Road Run). คำตอบมักเรียงตามลำดับย่อหน้า และห้ามเกิน 3 คำหรือตัวเลข.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "What colour would the number worn by a competitor taking part in their fourth run be?",
+       "answer": "red",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "All runners, except those who have completed the four previous Castle Road Runs, will wear white T-shirts with red numbers on the back. Runners who are taking part in their fifth race will be identified with a green number"
+        },
+        "how": "<b>taking part in their fourth run</b>: คนที่วิ่งครั้งที่ 5 (completed the four previous Runs) จะได้เลขสีเขียว (green) ส่วนคนอื่นทั้งหมดรวมถึงครั้งที่ 4 จะได้เลขสีแดง.",
+        "think": "<b>red</b> (กับดัก: <i>white</i> เป็นสีเสื้อ และ <i>green</i> เป็นของคนที่วิ่งครั้งที่ 5).",
+        "trap": {
+         "answer": "green",
+         "why": "green ใช้สำหรับผู้ที่ลงแข่งครั้งที่ 5 (ผ่าน 4 ครั้งก่อนหน้ามาแล้ว) ไม่ใช่ครั้งที่ 4"
+        }
+       }
+      },
+      {
+       "n": 2,
+       "text": "What can competitors do to help make future runs better?",
+       "answer": [
+        "complete the questionnaire",
+        "the questionnaire"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "complete the questionnaire included on the back of the registration card in order to assist us in improving upcoming Castle Road Runs"
+        },
+        "how": "<b>help make future runs better</b> = <i>assist us in improving upcoming Castle Road Runs</i>.",
+        "think": "<b>complete the questionnaire</b> (ไม่เกิน 3 คำ)."
+       }
+      },
+      {
+       "n": 3,
+       "text": "What is the deadline for competitors to increase the length of their run?",
+       "answer": [
+        "28th October",
+        "28 October",
+        "October 28",
+        "October 28th"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "Entrants may change from the Full Run to the Half Run, or vice versa, up until 28th October."
+        },
+        "how": "<b>increase the length of their run</b> = เปลี่ยนจาก Half Run เป็น Full Run (<i>vice versa</i>), <b>deadline</b> = <i>up until</i>.",
+        "think": "<b>28th October</b>."
+       }
+      },
+      {
+       "n": 4,
+       "text": "How should competitors communicate a request to alter the length of their run?",
+       "answer": [
+        "email",
+        "by email"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "Please email details of the change to us."
+        },
+        "how": "<b>communicate a request to alter</b> = แจ้งรายละเอียดการเปลี่ยนแปลง.",
+        "think": "<b>(by) email</b>."
+       }
+      },
+      {
+       "n": 5,
+       "text": "What is the reason given for restricting numbers?",
+       "answer": [
+        "safety requirements",
+        "council safety requirements",
+        "safety",
+        "council safety"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "Due to safety requirements, the Castle council has imposed a maximum number of entrants."
+        },
+        "how": "<b>reason given</b> = <i>Due to</i>, <b>restricting numbers</b> = <i>imposed a maximum number of entrants</i>.",
+        "think": "<b>(council) safety (requirements)</b>."
+       }
+      },
+      {
+       "n": 6,
+       "text": "What do runners need to get from North Lake Hotel before the race?",
+       "answer": [
+        "race pack",
+        "their race pack"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "All competitors must collect their race pack prior to the start of the event from North Lake Hotel"
+        },
+        "how": "<b>get ... before the race</b> = <i>collect ... prior to the start of the event</i>.",
+        "think": "<b>(their) race pack</b>."
+       }
+      },
+      {
+       "n": 7,
+       "text": "Who do runners from outside the area need to contact?",
+       "answer": [
+        "race manager",
+        "the race manager"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "Competitors who do not come from the Castle region, please get in touch with the Race Manager"
+        },
+        "how": "<b>from outside the area</b> = <i>do not come from the Castle region</i>, <b>contact</b> = <i>get in touch with</i>.",
+        "think": "<b>(the) race manager</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 8–14",
+     "instruction": "Do the following statements agree with the information given in Text 2 (Hatcliff Backpackers)? Write TRUE, FALSE, or NOT GIVEN.",
+     "tech": "True / False / Not Given: อ่านโจทย์ทีละข้อ แล้วเทียบความหมายกับ Text 2. ระวังคำจำกัดความเช่น both / long-term / 24-hour ว่าตรงหรือขัดแย้งกับบทความหรือไม่.",
+     "questions": [
+      {
+       "n": 8,
+       "text": "The accommodation is conveniently located.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "only a short stroll from Cathedral Square and the city centre. Shops, buses, supermarkets and cinemas are not far away."
+        },
+        "how": "อยู่ใกล้จัตุรัส ใจกลางเมือง ร้านค้า รถบัส ซูเปอร์มาร์เก็ต และโรงหนัง (<i>everything ... is on our doorstep</i>).",
+        "think": "ตรงกับ <b>conveniently located</b> → <b>TRUE</b>."
+       }
+      },
+      {
+       "n": 9,
+       "text": "Rooms at Hatcliff Backpackers have limited storage.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "Every room has free heating, modern furniture and air conditioning."
+        },
+        "how": "ย่อหน้า 2 พูดถึงสิ่งอำนวยความสะดวกในห้อง และย่อหน้า 3 พูดถึงล็อกเกอร์กับตู้เซฟ แต่ไม่ได้ระบุว่าห้องพักมีพื้นที่เก็บของจำกัดหรือไม่.",
+        "think": "ไม่มีข้อมูลเรื่องพื้นที่เก็บของในห้องพัก → <b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 10,
+       "text": "It is generally possible for guests to make changes to their reservation.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "You can usually upgrade your accommodation from a single share to a single or double (for example) and pay the difference when you arrive."
+        },
+        "how": "<b>generally possible</b> = <i>usually</i>, <b>make changes to their reservation</b> = <i>upgrade your accommodation</i>.",
+        "think": "<b>TRUE</b>."
+       }
+      },
+      {
+       "n": 11,
+       "text": "Long-term storage for guests’ possessions is available.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "Personal lockers can be hired for a maximum of three days, or you may use our safe for the overnight storage of valuables."
+        },
+        "how": "ล็อกเกอร์เช่าได้สูงสุด 3 วัน และตู้เซฟใช้เก็บของมีค่าแบบค้างคืน (<i>overnight</i>) เท่านั้น ไม่ใช่ระยะยาว.",
+        "think": "ขัดแย้งกับคำว่า <b>Long-term storage</b> → <b>FALSE</b>."
+       }
+      },
+      {
+       "n": 12,
+       "text": "Hatcliff Backpackers has a 24-hour reception desk.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "you can get drinks and groceries 24 hours a day."
+        },
+        "how": "บทความพูดถึงเครื่องดื่มและของชำ 24 ชั่วโมง แต่ไม่ได้กล่าวถึงเคาน์เตอร์ต้อนรับ (reception desk).",
+        "think": "<b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 13,
+       "text": "Guests are offered free transport both to and from the airport.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 5,
+         "quote": "We offer one free collection or drop-off per traveller and individuals can elect to use this either upon arrival or departure."
+        },
+        "how": "<b>both to and from</b> ขัดแย้งกับ <i>one free collection or drop-off ... either upon arrival or departure</i> (เลือกได้แค่ขาใดขาหนึ่ง).",
+        "think": "<b>FALSE</b>.",
+        "trap": {
+         "answer": "TRUE",
+         "why": "ระวังคำว่า either ... or (อย่างใดอย่างหนึ่ง) ไม่ใช่ both ... and"
+        }
+       }
+      },
+      {
+       "n": 14,
+       "text": "Hatcliff Backpackers offers guests assistance with their travel and leisure arrangements.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 5,
+         "quote": "We can advise and reserve seats for you on all national backpacker transport, coach and rail services – and every adventure activity you would like to try."
+        },
+        "how": "ช่วยแนะนำและจองตั๋วเดินทาง (travel) รวมถึงกิจกรรมผจญภัย (leisure).",
+        "think": "<b>TRUE</b>."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "Section 2",
+   "subtitle": "Questions 15–27",
+   "intro": "Job openings for sales clerks & Forklift operator course — Read the two texts below and answer Questions 15–27.",
+   "texts": [
+    {
+     "title": "Text 1 · Job openings for sales clerks",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Teatime, a leading seller of tea in North America, has immediate openings for salespeople in its two new retail stores. No previous experience is required"
+      },
+      {
+       "id": "",
+       "text": "We expect our sales clerks to maintain regular and consistent attendance. Clerks are also expected to be punctual for each shift. Note that a clean and neat appearance is required. Shift work may be necessary, depending on the location. If you are unable to work a combination of early mornings, evenings, weekends and holidays, please do not apply. Because of the nature of our business, employees whose time is flexible are wanted. Must be proficient in English. French and Spanish are an asset."
+      },
+      {
+       "id": "",
+       "text": "A good mindset at work is essential. There are so many tasks to do in a day that each should be approached with urgency in order to complete the work in a timely fashion. Being capable of juggling a variety of things simultaneously is a must. Working alongside co-workers on your shift without friction is important to the operation of the store, as is having a cheerful manner while you work. Clerks must be confident individuals who welcome coaching and see it as an opportunity to learn about how best to represent our product."
+      },
+      {
+       "id": "",
+       "text": "Responsibilities and essential job functions include, but are not limited to, the following areas:\n• contributing to sales growth at your location: delivering personal and team sales goals by upselling and suggestive selling to customers based on what they need\n• being responsible for teaching customers about our teas as they sample them; providing clients with this positive educational journey has made our company a top retail leader in tea\n• maintaining, rotating, dating and organizing stock\n• advising your team leader of any shortages you notice in quantities of inventory as you work\n• ensuring that beverage stations are kept clean according to government health standards, and that damaged and defective items are disposed of as per company best practices, which ensure safety of all partners on your shift\n• always ensuring the policy set out by Teatime is followed when dealing with cash."
+      }
+     ]
+    },
+    {
+     "title": "Text 2 · Forklift operator course",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "The Liftsure Training Academy offers a comprehensive course for individuals wishing to be certified as forklift operators. There are very few legal requirements to train for a job as a forklift operator. Those that do exist are for your safety and that of the people around you. The minimum age for operating the equipment is 17, with course completion possible at age 18."
+      },
+      {
+       "id": "",
+       "text": "Forklift operators are expected to be in good health, meaning that they cannot suffer from any condition that would interfere with the alert operation of the lift truck. Trainees should recognize that although the law makes no reference to this, screening by a future employer could involve a health test as part of the process of getting hired."
+      },
+      {
+       "id": "",
+       "text": "We offer new lift operators a five-day course. The fact that our training is conducted so quickly in no way suggests that participants are released into the workforce before they’re ready. In fact, our accelerated approach has been proven to boost knowledge retention in the workplace."
+      },
+      {
+       "id": "",
+       "text": "So, what exactly will the course cover? To begin with, students will learn how the forklift’s design is vital to its stability during operation. You will be given detailed instruction on the theory used for the various forklift models. Along with this, there will be an in-depth explanation of the parts that make up the vehicle."
+      },
+      {
+       "id": "",
+       "text": "Afternoons will be spent in our academy warehouse onboard the trucks. Driving the forklift itself may not be problematic; however, once a load of significant weight is added, operating the vehicle can be a challenge for new drivers. Instruction concentrates on this area since proper load transportation is paramount. Class sizes are kept small to allow instructors to monitor driving and correct improper actions. Driving a forklift will also involve having a working knowledge of dangerous goods. Classroom study will include how to recognize dangerous goods, their proper packaging, and the immediate action to be taken when a spill occurs with such a product. Students will also have time to work on strategies to use when driving in confined spaces and narrow aisles."
+      },
+      {
+       "id": "",
+       "text": "It should be noted that forklifts can be dangerous pieces of machinery. Therefore, we include a module emphasizing the need for an inspection by the operator before each shift. It includes such things as tire pressure and signs of wear to key parts. This simple precaution is a proven way to lessen on-the-job accidents. On completion of the course, students will sit an exam and demonstrate the correct operation of a forklift."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "input",
+     "title": "Questions 15–20",
+     "instruction": "Complete the notes below. Choose ONE WORD ONLY from Text 1 for each answer.",
+     "tech": "Summary / notes completion (ONE WORD ONLY): ดูคำนำหน้าช่องว่าง (เช่น tidy, be, with, achieve) เพื่อรู้ชนิดของคำ (noun/adj) แล้วเทียบคำพ้องความหมายใน Text 1.",
+     "questions": [
+      {
+       "n": 15,
+       "text": "Expectations of employees: be on time and have a tidy ___",
+       "answer": "appearance",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "Clerks are also expected to be punctual for each shift. Note that a clean and neat appearance is required."
+        },
+        "how": "<b>be on time</b> = <i>punctual</i>, <b>tidy</b> = <i>clean and neat</i>.",
+        "think": "<b>appearance</b>."
+       }
+      },
+      {
+       "n": 16,
+       "text": "Expectations of employees: must be ___ with work schedules",
+       "answer": "flexible",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "employees whose time is flexible are wanted."
+        },
+        "how": "ต้องการพนักงานที่เวลายืดหยุ่นได้ (เช้ามาก เย็น วันหยุด).",
+        "think": "<b>flexible</b>."
+       }
+      },
+      {
+       "n": 17,
+       "text": "Employee attitude: perform duties with ___ to finish them quickly",
+       "answer": "urgency",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "each should be approached with urgency in order to complete the work in a timely fashion."
+        },
+        "how": "<b>perform duties</b> = <i>approached</i>, <b>finish them quickly</b> = <i>complete the work in a timely fashion</i>.",
+        "think": "<b>urgency</b>."
+       }
+      },
+      {
+       "n": 18,
+       "text": "Employee attitude: avoid ___ with other staff",
+       "answer": "friction",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "Working alongside co-workers on your shift without friction is important"
+        },
+        "how": "<b>avoid</b> = <i>without</i>, <b>other staff</b> = <i>co-workers</i>.",
+        "think": "<b>friction</b>."
+       }
+      },
+      {
+       "n": 19,
+       "text": "Job duties include: meeting sales goals to achieve ___ at the store",
+       "answer": "growth",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "contributing to sales growth at your location: delivering personal and team sales goals"
+        },
+        "how": "<b>meeting sales goals</b> = <i>delivering personal and team sales goals</i>, <b>at the store</b> = <i>at your location</i>.",
+        "think": "<b>growth</b>."
+       }
+      },
+      {
+       "n": 20,
+       "text": "Job duties include: reporting ___ of supplies to management",
+       "answer": "shortages",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "advising your team leader of any shortages you notice in quantities of inventory"
+        },
+        "how": "<b>reporting ... to management</b> = <i>advising your team leader</i>, <b>supplies</b> = <i>inventory</i>.",
+        "think": "<b>shortages</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 21–27",
+     "instruction": "Complete the sentences below. Choose ONE WORD ONLY from Text 2 for each answer.",
+     "tech": "Sentence completion (ONE WORD ONLY): หา keyword ในประโยคแล้วสแกนตามลำดับย่อหน้าใน Text 2. ระวังคำว่า a/the นำหน้าช่องว่าง ต้องใช้คำนามเอกพจน์หรือพหูพจน์ให้ตรงกับบทความ.",
+     "questions": [
+      {
+       "n": 21,
+       "text": "Legal requirements for training are to ensure the ___ of the driver and others.",
+       "answer": "safety",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "Those that do exist are for your safety and that of the people around you."
+        },
+        "how": "<b>driver and others</b> = <i>your ... and that of the people around you</i>.",
+        "think": "<b>safety</b>."
+       }
+      },
+      {
+       "n": 22,
+       "text": "Training is fast-paced in order to improve the ___ of information.",
+       "answer": "retention",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "our accelerated approach has been proven to boost knowledge retention in the workplace."
+        },
+        "how": "<b>fast-paced</b> = <i>accelerated approach</i>, <b>improve</b> = <i>boost</i>, <b>information</b> = <i>knowledge</i>.",
+        "think": "<b>retention</b>."
+       }
+      },
+      {
+       "n": 23,
+       "text": "A thorough ___ of all the components of the forklift truck is provided.",
+       "answer": "explanation",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "there will be an in-depth explanation of the parts that make up the vehicle."
+        },
+        "how": "<b>thorough</b> = <i>in-depth</i>, <b>components</b> = <i>parts</i>.",
+        "think": "<b>explanation</b>."
+       }
+      },
+      {
+       "n": 24,
+       "text": "Participants practise moving heavy items as this is often a ___.",
+       "answer": "challenge",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 4,
+         "quote": "once a load of significant weight is added, operating the vehicle can be a challenge for new drivers."
+        },
+        "how": "<b>heavy items</b> = <i>a load of significant weight</i>.",
+        "think": "<b>challenge</b>."
+       }
+      },
+      {
+       "n": 25,
+       "text": "Students learn how to respond to a ___ involving a harmful product.",
+       "answer": "spill",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 4,
+         "quote": "the immediate action to be taken when a spill occurs with such a product."
+        },
+        "how": "<b>respond to</b> = <i>immediate action to be taken</i>, <b>harmful product</b> = <i>dangerous goods / such a product</i>.",
+        "think": "<b>spill</b>."
+       }
+      },
+      {
+       "n": 26,
+       "text": "Students learn about ___ for operating forklifts in tight spaces.",
+       "answer": "strategies",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 4,
+         "quote": "Students will also have time to work on strategies to use when driving in confined spaces and narrow aisles."
+        },
+        "how": "<b>tight spaces</b> = <i>confined spaces and narrow aisles</i>.",
+        "think": "<b>strategies</b>."
+       }
+      },
+      {
+       "n": 27,
+       "text": "The course stresses the importance of a regular vehicle ___.",
+       "answer": "inspection",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 5,
+         "quote": "we include a module emphasizing the need for an inspection by the operator before each shift."
+        },
+        "how": "<b>stresses the importance</b> = <i>emphasizing the need</i>, <b>regular</b> = <i>before each shift</i>.",
+        "think": "<b>inspection</b>."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "Section 3",
+   "subtitle": "Questions 28–40",
+   "intro": "The lure of diving — Read the text below and answer Questions 28–40.",
+   "texts": [
+    {
+     "title": "The lure of diving",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "Scuba diving (diving with Self-Contained Underwater Breathing Apparatus) is an activity that can be undertaken and enjoyed by practically anybody. However, you will enjoy it more if you are aware of your own limitations, learn to recognise them and stay within them. Diving can certainly offer fun and adventure, as long as you respect the safety rules and accept a degree of responsibility towards your diving buddies. Diving is not a solitary pursuit; it is safer and more enjoyable when shared with others. There is an element of risk inherent in diving as in other adventure sports, but this risk is reduced to acceptable limits by the observation of basic safety rules and the acceptance of the need for sound training."
+      },
+      {
+       "id": "B",
+       "text": "Diving will make certain demands on the body, so it is important to maintain a good level of physical fitness. This does not mean athletic prowess or superhuman physical strength. The sort of fitness most useful to the diver is the ability to expend energy in a slow, controlled way, usually keeping some in reserve for emergencies. The fit diver will also suffer less from the effects of cold or extreme weather conditions."
+      },
+      {
+       "id": "C",
+       "text": "People dive for different reasons. For some, the opportunity to enjoy a contrast to their everyday life is sufficient attraction. The undersea world is quiet; it allows movement in three dimensions; it supports a totally different range of plant and animal life and it enables the diver to enter, for a brief period, another medium. Many people are amazed at the profusion of life and colour found in the seas, not just in tropical waters but also around temperate coasts. Colours will often be muted by the filtering effect of the water but can be instantly restored by using an underwater lamp. The range of life which the diver can study underwater extends from the microscopic to the largest mammals on earth. Diving is not restricted to coastal sites or the seas either – any appropriate body of water can be explored by the inquiring diver. Inland fresh water locations have a quite different nature, and often allow valuable experience to be gained closer to home before visiting the sea. Rivers can be rich in archaeological finds, and some unique discoveries have been made in old wells."
+      },
+      {
+       "id": "D",
+       "text": "For other divers the fascination may be to search for evidence of past events in this least explored part of our planet. The remains of ancient civilisations have been discovered and brought to the surface by divers in many parts of the world, filling in gaps in our knowledge of the ancient world and opening up many new avenues of research. Shipwrecks hold a unique fascination for the exploring diver and also attract a variety of undersea life, making them perhaps the most enjoyable of dives."
+      },
+      {
+       "id": "E",
+       "text": "For many of us, the need to take a break for a while and experience new things is very strong. Diving adds purpose to your travel and can bring wonder and adventure to a holiday."
+      },
+      {
+       "id": "F",
+       "text": "However, there are some people for whom diving is more than just a pastime. The world’s increasing need to exploit the resources of the sea is involving more and more people in research under the surface in a wide range of occupations. Some will study the cycle of life and the part each organism plays within the system, while others play a role in extracting the energy and mineral resources that lie below the seabed."
+      },
+      {
+       "id": "G",
+       "text": "Human beings have been diving since primitive man was forced to forage for food in the sea. In the past, discovery of valuables from shipwrecks provided the impetus for a number of experimental diving devices, culminating in two effective forms: the diving bell, in which divers could spend periods submerged; and the diving helmet, invented by Englishmen Charles and John Deane of Whitstable in 1829."
+      },
+      {
+       "id": "H",
+       "text": "The history of sport diving can be traced more directly to the invention of the first autonomous diving apparatus, which did not require lines and air hoses to the surface. This new concept was pioneered by William James, an Englishman who, in 1825, produced a workable design in which compressed air was carried in a circular iron reservoir around the diver’s waist. We have no record of James diving, so the credit for the first independent apparatus that was actually used must go to an American, Charles Condert, who built and used a horseshoe-shaped waist-mounted reservoir, which provided a continuous flow of air to a flexible helmet. Condert dived with this equipment many times in New York’s East River."
+      },
+      {
+       "id": "I",
+       "text": "The next breakthrough was made in 1865 by two Frenchmen, Benoit Rouquayrol and Auguste Denayrouze, whose lightweight design included a metal canister charged to a pressure of 40 bar. The air supply was now carried on the diver’s back.Their most important invention was the demand regulator, which enabled the diver to valve his air at the same pressure as the surrounding water. The apparatus was marketed for sponge and wreck diving. Another important pioneer was Commandant Yves Le Prieur of the French Navy, who was the first to consider amateur sport diving in the sea. He produced a lightweight, compressed-air apparatus with a regulator that was not quite fully automatic. He initially used the equipment with goggles and later with a full face mask. In 1935 he founded the first diving club to train with his apparatus in Paris."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "input",
+     "title": "Questions 28–32",
+     "instruction": "Complete the notes below. Choose NO MORE THAN THREE WORDS from the text for each answer.",
+     "tech": "Summary / notes completion (NO MORE THAN THREE WORDS): ข้อ 28–32 สรุปมาจาก 2 ย่อหน้าแรก (A และ B). ดูโครงสร้างไวยากรณ์รอบช่องว่างเพื่อเลือกคำจากบทความให้พอดี.",
+     "questions": [
+      {
+       "n": 28,
+       "text": "How to dive with the minimum of risk: It is important to take some ___ for those diving with you.",
+       "answer": [
+        "responsibility",
+        "degree of responsibility",
+        "a degree of responsibility"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "accept a degree of responsibility towards your diving buddies."
+        },
+        "how": "<b>take some ... for those diving with you</b> = <i>accept a degree of responsibility towards your diving buddies</i>.",
+        "think": "<b>(degree of) responsibility</b>."
+       }
+      },
+      {
+       "n": 29,
+       "text": "How to dive with the minimum of risk: Make sure you get proper training and keep to the ___ – by doing this you will greatly reduce the risks involved.",
+       "answer": [
+        "safety rules",
+        "basic safety rules",
+        "the safety rules"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "this risk is reduced to acceptable limits by the observation of basic safety rules and the acceptance of the need for sound training."
+        },
+        "how": "<b>proper training</b> = <i>sound training</i>, <b>keep to</b> = <i>observation of</i>.",
+        "think": "<b>(basic) safety rules</b>."
+       }
+      },
+      {
+       "n": 30,
+       "text": "How to dive with the minimum of risk: A diver must be ___ as diving can make great physical demands on you.",
+       "answer": "fit",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "Diving will make certain demands on the body, so it is important to maintain a good level of physical fitness."
+        },
+        "how": "ต้องการคำคุณศัพท์หลัง <i>must be</i> จากคำว่า <i>physical fitness / fit diver</i>.",
+        "think": "<b>fit</b>."
+       }
+      },
+      {
+       "n": 31,
+       "text": "How to dive with the minimum of risk: You need to know how to use your ___ most effectively, so that you are able to deal with any unexpected problems.",
+       "answer": "energy",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "the ability to expend energy in a slow, controlled way, usually keeping some in reserve for emergencies."
+        },
+        "how": "<b>use your ...</b> = <i>expend energy</i>, <b>unexpected problems</b> = <i>emergencies</i>.",
+        "think": "<b>energy</b>."
+       }
+      },
+      {
+       "n": 32,
+       "text": "How to dive with the minimum of risk: You have to be able to withstand low temperatures and ___.",
+       "answer": [
+        "extreme weather conditions",
+        "extreme weather"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "The fit diver will also suffer less from the effects of cold or extreme weather conditions."
+        },
+        "how": "<b>low temperatures</b> = <i>cold</i>.",
+        "think": "<b>extreme weather (conditions)</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 33–40",
+     "instruction": "Do the following statements agree with the information given in the text? Write TRUE, FALSE, or NOT GIVEN.",
+     "tech": "True / False / Not Given: ข้อนี้มี NOT GIVEN หลายข้อ อย่าเดาจากความรู้รอบตัว (เช่น การดำน้ำเป็นการออกกำลังกายที่ดี หรือไฟใต้น้ำช่วยถ่ายรูป) ถ้าบทความไม่พูดถึงให้ตอบ NOT GIVEN.",
+     "questions": [
+      {
+       "n": 33,
+       "text": "Scuba diving is considered to be suitable for most people.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "Scuba diving (diving with Self-Contained Underwater Breathing Apparatus) is an activity that can be undertaken and enjoyed by practically anybody."
+        },
+        "how": "<b>suitable for most people</b> = <i>can be undertaken and enjoyed by practically anybody</i>.",
+        "think": "<b>TRUE</b>."
+       }
+      },
+      {
+       "n": 34,
+       "text": "Diving can be a good form of exercise.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "Diving will make certain demands on the body, so it is important to maintain a good level of physical fitness."
+        },
+        "how": "บทความบอกว่าการดำน้ำต้องใช้ความฟิตของร่างกาย แต่ไม่ได้บอกว่าตัวการดำน้ำเองเป็นการออกกำลังกายที่ดี.",
+        "think": "<b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 35,
+       "text": "An underwater lamp can help you to take good pictures underwater.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "Colours will often be muted by the filtering effect of the water but can be instantly restored by using an underwater lamp."
+        },
+        "how": "บทความพูดแค่ว่าไฟฉายใต้น้ำช่วยให้เห็นสีสันชัดเจนขึ้น ไม่ได้พูดเรื่องการถ่ายรูป (take pictures).",
+        "think": "<b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 36,
+       "text": "Diving is more enjoyable if you have done research on the area beforehand.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "Shipwrecks hold a unique fascination for the exploring diver and also attract a variety of undersea life, making them perhaps the most enjoyable of dives."
+        },
+        "how": "ย่อหน้า D พูดถึงการค้นคว้าทางโบราณคดีใต้น้ำและความสนุกของการดำน้ำชมซากเรือ ไม่ได้บอกว่าต้องหาข้อมูลพื้นที่ล่วงหน้าก่อนดำน้ำถึงจะสนุกกว่า.",
+        "think": "<b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 37,
+       "text": "There is a growing demand for people to work underwater.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "The world’s increasing need to exploit the resources of the sea is involving more and more people in research under the surface in a wide range of occupations."
+        },
+        "how": "<b>growing demand for people to work underwater</b> = <i>increasing need ... involving more and more people ... in a wide range of occupations</i>.",
+        "think": "<b>TRUE</b>."
+       }
+      },
+      {
+       "n": 38,
+       "text": "Diving equipment was developed in response to a need to investigate causes of shipwrecks.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 6,
+         "quote": "In the past, discovery of valuables from shipwrecks provided the impetus for a number of experimental diving devices"
+        },
+        "how": "แรงจูงใจในการพัฒนาอุปกรณ์ดำน้ำคือการค้นพบของมีค่า (<i>discovery of valuables</i>) จากซากเรือ ไม่ใช่เพื่อสืบหาสาเหตุของเรืออับปาง (<i>causes of shipwrecks</i>).",
+        "think": "ขัดแย้งกับบทความ → <b>FALSE</b>."
+       }
+      },
+      {
+       "n": 39,
+       "text": "People were initially very wary of using the new diving devices.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 7,
+         "quote": "We have no record of James diving, so the credit for the first independent apparatus that was actually used must go to an American, Charles Condert"
+        },
+        "how": "บทความไม่ได้กล่าวถึงความรู้สึกกังวลหรือความระมัดระวังของคนในการใช้อุปกรณ์ดำน้ำยุคแรก.",
+        "think": "<b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 40,
+       "text": "The way the air supply is carried has remained the same since 1825.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 8,
+         "quote": "The next breakthrough was made in 1865 by two Frenchmen, Benoit Rouquayrol and Auguste Denayrouze, whose lightweight design included a metal canister charged to a pressure of 40 bar. The air supply was now carried on the diver’s back."
+        },
+        "how": "ในปี 1825 ถังอากาศรัดรอบเอว (<i>around the diver’s waist</i>) แต่ในปี 1865 เปลี่ยนมาสะพายบนหลัง (<i>carried on the diver’s back</i>) จึงไม่ได้เหมือนเดิม.",
+        "think": "<b>FALSE</b>."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

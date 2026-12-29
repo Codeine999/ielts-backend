@@ -1,0 +1,81 @@
+# The whole stack: PostgreSQL 19 + pgvector, the API and the web app (../ielts-web).
+#
+#   docker compose up -d --build    everything
+#   docker compose up -d db         only the database, to run the API and web with bun on the host
+name: ielts
+
+services:
+  db:
+    image: pgvector/pgvector:pg19
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-bandwise}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-bandwise_secret}
+      POSTGRES_DB: ${POSTGRES_DB:-bandwise_db}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5434}:5432"
+    volumes:
+      # PostgreSQL 18+ keeps its data in a versioned folder below this path.
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PORT: 3001
+      DATABASE_URL: postgresql://${POSTGRES_USER:-bandwise}:${POSTGRES_PASSWORD:-bandwise_secret}@db:5432/${POSTGRES_DB:-bandwise_db}?schema=public
+      CORS_ORIGIN: ${CORS_ORIGIN:-http://localhost:3000}
+      # The browser reaches the API through the web container's rewrite; without this
+      # every visitor has the web container's address and they share one free test limit.
+      TRUSTED_PROXY_HOPS: ${TRUSTED_PROXY_HOPS:-1}
+    ports:
+      - "${API_PORT:-3001}:3001"
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "bun", "-e", "fetch('http://127.0.0.1:3001/api/tests/index.json').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 20s
+
+  web:
+    build:
+      context: ../ielts-web
+      args:
+        API_URL: http://api:3001
+    restart: unless-stopped
+    environment:
+      API_URL: http://api:3001
+    ports:
+      - "${WEB_PORT:-3000}:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    profiles: ["queue"]
+    ports:
+      - "127.0.0.1:${REDIS_PORT:-6379}:6379"
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+volumes:
+  pgdata:
+  redisdata:

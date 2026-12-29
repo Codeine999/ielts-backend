@@ -1,0 +1,843 @@
+{
+ "id": "full-8",
+ "kind": "full",
+ "title": "General Training Reading Test 125",
+ "module": "General Training",
+ "minutes": 60,
+ "parts": [
+  {
+   "id": "S1",
+   "title": "Section 1",
+   "subtitle": "Questions 1–14",
+   "intro": "Supermarket reviews & Getting a credit card — Read the two texts below and answer Questions 1–14.",
+   "texts": [
+    {
+     "title": "Text 1 · Supermarket reviews",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "Sharpsavers\nCustomers are impressed with this supermarket’s environmentally-friendly packaging as well as the attractive in-store cafes for customers. A wider range of goods has recently been introduced and there are also plans for online shopping facilities in the near future."
+      },
+      {
+       "id": "B",
+       "text": "Carltons\nThis is generally accepted as the best of all the supermarkets for value for money. Stock range isn’t as wide as in some other supermarkets, but this doesn’t appear to put customers off – in fact they say they’re happy that they don’t have to spend time making decisions on what brand to buy."
+      },
+      {
+       "id": "C",
+       "text": "TruCost\nCustomers like the regular discounts at this supermarket although the fruit and vegetables on sale are sometimes a bit past their best. A new app now allows customers to shop from any location, but a few setbacks have been reported when using this."
+      },
+      {
+       "id": "D",
+       "text": "Fressons\nThis supermarket is known for its local produce and customers also like the layout of its stores and the easy availability of parking, but checkout queuing times are a problem. Products also tend to be more expensive than in some other supermarkets, and some customers say they can’t afford to shop there regularly."
+      },
+      {
+       "id": "E",
+       "text": "ValuMart\nThis supermarket has relatively poor ratings for its in-store shopping, with complaints about inconvenient opening hours and many items being out of stock. However, customers are impressed with how straightforward the website is to use, and the availability of delivery slots."
+      },
+      {
+       "id": "F",
+       "text": "Greenbaums\nThis is overall the most popular supermarket with shoppers, who appreciate the wide range of products available and their excellent quality. The staff here are also extremely helpful, although other supermarkets may be more competitive in their pricing."
+      }
+     ]
+    },
+    {
+     "title": "Text 2 · Getting a credit card",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "To qualify for a credit card you will need to give information about where you live and how much you earn. Before offering you a card, the card provider will do a credit check to investigate whether you have any history of outstanding debts. The amount it allows you to spend – your credit limit – will be based on this and your other circumstances. Credit limits tend to be modest to begin with but are often increased by banks over time. The card provider will also stipulate a minimum monthly repayment you need to make. You should avoid only paying the minimum your provider asks for each month, as interest has to be paid on outstanding balances."
+      },
+      {
+       "id": "",
+       "text": "Many cards have some form of insurance built into them, covering damage to goods purchased with the card or cancellation of a flight or holiday. This is free, but there are usually conditions attached so read the small print if you intend to rely on the cover. Bear in mind that you don’t have to pay the full amount on your card to get protection – the key thing is the price of the product you are buying. For example, if you’re buying a £500 flight, and pay £100 on your card and £400 in cash, your credit card will protect you for the full amount."
+      },
+      {
+       "id": "",
+       "text": "When choosing a card the easiest option is to go to your bank, but it may not offer the best deal for your circumstances. Instead you should consider how you will use the card and look for one that suits your needs. Store cards are usually available at the point of sale and can be used to make a purchase once a credit check and application form have been completed, which can take as little as 10 minutes. Retailers often offer incentives to sign up for their cards, which may include an introductory discount on goods. However, interest rates on these cards tend to be high. Affinity cards are credit cards with the logo of a charitable organisation on them. The charity will receive donations based on your spending. These don’t tend to add up to much, and if the card has an uncompetitive interest rate you may be better off choosing a cheaper card and making donations separately."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 1–8",
+     "instruction": "Look at the six supermarket reviews, A–F, in Text 1. Which supermarket matches each statement? You may use any letter more than once.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "tech": "Matching information: สแกนหาคำพ้องความหมายในรีวิว A–F เช่น high standard = excellent quality, wait a long time = queuing times, worth the price = value for money.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "The items on sale are of a high standard.",
+       "answer": "F",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "appreciate the wide range of products available and their excellent quality."
+        },
+        "how": "<b>high standard</b> = <i>excellent quality</i>.",
+        "think": "<b>F</b> (Greenbaums)."
+       }
+      },
+      {
+       "n": 2,
+       "text": "Customers have to wait a long time before they can pay.",
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "checkout queuing times are a problem."
+        },
+        "how": "<b>wait a long time before they can pay</b> = <i>checkout queuing times are a problem</i>.",
+        "think": "<b>D</b> (Fressons)."
+       }
+      },
+      {
+       "n": 3,
+       "text": "Some of the food is not always very fresh.",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "the fruit and vegetables on sale are sometimes a bit past their best."
+        },
+        "how": "<b>not always very fresh</b> = <i>sometimes a bit past their best</i>.",
+        "think": "<b>C</b> (TruCost)."
+       }
+      },
+      {
+       "n": 4,
+       "text": "The products bought are well worth the price.",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "the best of all the supermarkets for value for money."
+        },
+        "how": "<b>well worth the price</b> = <i>value for money</i>.",
+        "think": "<b>B</b> (Carltons)."
+       }
+      },
+      {
+       "n": 5,
+       "text": "There is now a greater variety of products available.",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "A wider range of goods has recently been introduced"
+        },
+        "how": "<b>now a greater variety of products</b> = <i>A wider range of goods has recently been introduced</i>.",
+        "think": "<b>A</b> (Sharpsavers)."
+       }
+      },
+      {
+       "n": 6,
+       "text": "The limited choice available can be an advantage.",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "Stock range isn’t as wide as in some other supermarkets, but this doesn’t appear to put customers off – in fact they say they’re happy that they don’t have to spend time making decisions on what brand to buy."
+        },
+        "how": "ตัวเลือกน้อยกว่าที่อื่น แต่ลูกค้ากลับชอบเพราะไม่ต้องเสียเวลาตัดสินใจเลือกยี่ห้อ.",
+        "think": "<b>B</b>."
+       }
+      },
+      {
+       "n": 7,
+       "text": "It is easy to order goods online.",
+       "answer": "E",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "customers are impressed with how straightforward the website is to use, and the availability of delivery slots."
+        },
+        "how": "<b>easy to order goods online</b> = <i>straightforward the website is to use</i>.",
+        "think": "<b>E</b> (ValuMart)."
+       }
+      },
+      {
+       "n": 8,
+       "text": "Customers praise the service provided by employees.",
+       "answer": "F",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "The staff here are also extremely helpful"
+        },
+        "how": "<b>service provided by employees</b> = <i>The staff here are also extremely helpful</i>.",
+        "think": "<b>F</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 9–14",
+     "instruction": "Do the following statements agree with the information given in Text 2? Write TRUE, FALSE, or NOT GIVEN.",
+     "tech": "True / False / Not Given: อ่านรายละเอียดเรื่องดอกเบี้ย ประกัน และ store card ใน Text 2 อย่างรอบคอบ.",
+     "questions": [
+      {
+       "n": 9,
+       "text": "It may be a good idea to repay only the minimum amount required each month.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "You should avoid only paying the minimum your provider asks for each month, as interest has to be paid on outstanding balances."
+        },
+        "how": "บทความแนะนำให้หลีกเลี่ยง (<i>avoid</i>) การจ่ายแค่ขั้นต่ำ เพราะจะเสียดอกเบี้ย.",
+        "think": "<b>FALSE</b>."
+       }
+      },
+      {
+       "n": 10,
+       "text": "You should take out insurance in case you lose your card.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "Many cards have some form of insurance built into them, covering damage to goods purchased with the card or cancellation of a flight or holiday."
+        },
+        "how": "บทความพูดถึงประกันที่คุ้มครองสินค้าเสียหายหรือยกเลิกเที่ยวบิน แต่ไม่ได้พูดถึงการทำประกันกรณีทำบัตรหาย.",
+        "think": "<b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 11,
+       "text": "You should make yourself aware of any restrictions on insurance claims you make using your card.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "there are usually conditions attached so read the small print if you intend to rely on the cover."
+        },
+        "how": "<b>make yourself aware of any restrictions</b> = <i>there are usually conditions attached so read the small print</i>.",
+        "think": "<b>TRUE</b>."
+       }
+      },
+      {
+       "n": 12,
+       "text": "You can only claim insurance for the full cost of a product or service if you paid for it all on your credit card.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "you don’t have to pay the full amount on your card to get protection"
+        },
+        "how": "ไม่ต้องจ่ายเต็มจำนวนด้วยบัตรเครดิตก็ได้รับความคุ้มครองเต็มราคาสินค้าได้ (เช่น จ่ายด้วยบัตร £100 จาก £500).",
+        "think": "<b>FALSE</b>."
+       }
+      },
+      {
+       "n": 13,
+       "text": "A card provided by your bank may offer more security than one from another provider.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "When choosing a card the easiest option is to go to your bank, but it may not offer the best deal for your circumstances."
+        },
+        "how": "บทความพูดถึงความง่ายและข้อเสนอของธนาคาร แต่ไม่ได้กล่าวถึงความปลอดภัย (<i>security</i>).",
+        "think": "<b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 14,
+       "text": "You can generally get a store card quite quickly while you are in the store.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "Store cards are usually available at the point of sale and can be used to make a purchase once a credit check and application form have been completed, which can take as little as 10 minutes."
+        },
+        "how": "ทำบัตรที่จุดขายในร้านได้และใช้เวลาเพียงประมาณ 10 นาที.",
+        "think": "<b>TRUE</b>."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "Section 2",
+   "subtitle": "Questions 15–27",
+   "intro": "First day orientation for university staff members & Information for theatre staff managers — Read the two texts below and answer Questions 15–27.",
+   "texts": [
+    {
+     "title": "Text 1 · First day orientation for university staff members",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Transport and Parking\nThere are various bus and train links to the university and discounted tickets are available for staff. We also offer bike storage on campus and a cycle-to-work scheme. Further information on transport options is available from the Environment Team or can be found in the Travel Options leaflet. If you intend to travel to work by car, you should check whether parking facilities are available at your location and apply for a permit where applicable."
+      },
+      {
+       "id": "",
+       "text": "Your IT Account\nPlease liaise with your departmental IT contact to set up your university IT account, password and username. IT Services will be able to do this once the Recruitment Team have generated an employee number for you. You will then be able to log in to a university PC, as well as use Blackboard, Wi-Fi and many other IT systems and services. If you require further assistance, contact the IT Service Desk."
+      },
+      {
+       "id": "",
+       "text": "Your University Card\nYou need your University Card for proof of ID to enter buildings and areas where you work, and to gain access to smart printers and other resources. To obtain a card you will need to be registered with the Human Resource database and have your university IT account. Before you place a request for a card, please ensure that your details are correct by checking and updating your record using Employee Self Service. To obtain your card, please go to the Security Lodge, where a photo will be taken and the card produced immediately. Alternatively, if you upload a passport-style photo, your department can request the card via an email to Security. Please note that this email will need to include your name and payroll number."
+      },
+      {
+       "id": "",
+       "text": "Employee Self Service\nEmployee Self Service (ESS) allows staff to validate and update their staff record. This facility is particularly useful for checking your payslips, but you may wish to opt out of ESS correspondence."
+      },
+      {
+       "id": "",
+       "text": "Induction\nInductions are typically arranged by each department and you should get in touch with your departmental contact for more information. In addition to this, you can also use the Employee Portal to sign up for the yearly university-wide Information Day."
+      }
+     ]
+    },
+    {
+     "title": "Text 2 · Information for theatre staff managers",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "INTRODUCTION\nThis is the information required by those responsible for the theatre staff who have contact with the audience during any production at The Place Theatre. It is important that the designated manager, and ideally also their deputy, be familiar with the contents."
+      },
+      {
+       "id": "",
+       "text": "PERSONNEL\nCommon practice shows it is most appropriate to have at least six, and no more than eight, theatre staff available to ensure sufficient coverage of all public areas. These staff should be committed to their role and arrive within good time to be briefed and positioned before the audience starts to arrive. One or two members of staff should remain in the foyer to prepare for the interval. One of these should be the manager."
+      },
+      {
+       "id": "",
+       "text": "BOX OFFICE\nBefore the audience arrives, the box office will need to be opened and the lights switched on, which is done by a switch located on the left, directly outside the box office. The power for the box office will also need to be turned on, using the switch labelled Terminal. The computer then needs to be turned on; this can be done by pressing the power button located underneath the counter on the top of a small black unit."
+      },
+      {
+       "id": "",
+       "text": "NOTICEBOARDS\nThere are two small boards: one next to the box office, and the other on the wall by the main auditorium door. These are for notices to audiences, such as requests for mobiles to be switched off while the show is on, or warnings about lighting special effects. It is essential that notices such as these are put up for the sake of audience safety. There are two large boards on the wall opposite the bar – these are for publicity for forthcoming productions. There are also numerous display boards behind the bar listing the current bar prices for the staff and audience to refer to."
+      },
+      {
+       "id": "",
+       "text": "AUDITORIUM\nThere are two wheelchair bays, each wide enough to accommodate one wheelchair plus a chair for a companion. The three seats by the main foyer door should be left vacant for latecomers. The staff member who is sitting by the main doors into the foyer is responsible for seating these people. Items of food may be taken into the auditorium at the discretion of the manager. Drinks are allowed into the auditorium; however, these might result in spills which should be dealt with as soon as they are noticed."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "input",
+     "title": "Questions 15–21",
+     "instruction": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from Text 1 for each answer.",
+     "tech": "Sentence completion (NO MORE THAN TWO WORDS): ข้อ 15–21 เรียงตามหัวข้อย่อยใน Text 1 ตั้งแต่ Transport and Parking จนถึง Employee Self Service.",
+     "questions": [
+      {
+       "n": 15,
+       "text": "You qualify for ___ for public transport if you work for the university.",
+       "answer": "discounted tickets",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "There are various bus and train links to the university and discounted tickets are available for staff."
+        },
+        "how": "<b>public transport</b> = <i>bus and train links</i>.",
+        "think": "<b>discounted tickets</b>."
+       }
+      },
+      {
+       "n": 16,
+       "text": "For more details about the different ways to get to the university, you should contact the ___.",
+       "answer": "Environment Team",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "Further information on transport options is available from the Environment Team"
+        },
+        "how": "<b>more details about the different ways to get to the university</b> = <i>Further information on transport options</i>.",
+        "think": "<b>Environment Team</b>."
+       }
+      },
+      {
+       "n": 17,
+       "text": "If you are using your own vehicle, you may need to obtain a ___.",
+       "answer": [
+        "permit",
+        "parking permit"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "If you intend to travel to work by car, you should check whether parking facilities are available at your location and apply for a permit where applicable."
+        },
+        "how": "<b>obtain a ...</b> = <i>apply for a permit</i>.",
+        "think": "<b>(parking) permit</b>."
+       }
+      },
+      {
+       "n": 18,
+       "text": "You need to be given your ___ before you can create your university IT account.",
+       "answer": "employee number",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "IT Services will be able to do this once the Recruitment Team have generated an employee number for you."
+        },
+        "how": "ต้องมีรหัสพนักงานก่อนจึงจะตั้งค่าบัญชี IT ได้.",
+        "think": "<b>employee number</b>."
+       }
+      },
+      {
+       "n": 19,
+       "text": "A University Card is necessary for the use of equipment such as ___.",
+       "answer": [
+        "smart printers",
+        "printers"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "to gain access to smart printers and other resources."
+        },
+        "how": "<b>use of equipment</b> = <i>gain access to smart printers and other resources</i>.",
+        "think": "<b>(smart) printers</b>."
+       }
+      },
+      {
+       "n": 20,
+       "text": "You can collect your University Card from the ___.",
+       "answer": "Security Lodge",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "To obtain your card, please go to the Security Lodge"
+        },
+        "how": "<b>collect</b> = <i>obtain</i>.",
+        "think": "<b>Security Lodge</b>."
+       }
+      },
+      {
+       "n": 21,
+       "text": "The Employee Self Service feature is recommended for viewing ___.",
+       "answer": [
+        "payslips",
+        "your payslips"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "This facility is particularly useful for checking your payslips"
+        },
+        "how": "<b>recommended for viewing</b> = <i>particularly useful for checking</i>.",
+        "think": "<b>(your) payslips</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 22–27",
+     "instruction": "Complete the notes below. Choose ONE WORD ONLY from Text 2 for each answer.",
+     "tech": "Summary / notes completion (ONE WORD ONLY): ข้อ 22–27 เรียงตามหัวข้อ Box office, Noticeboards และ Auditorium ใน Text 2.",
+     "questions": [
+      {
+       "n": 22,
+       "text": "Box office: turn on the lights (using the switch to the ___ of the office)",
+       "answer": "left",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "a switch located on the left, directly outside the box office."
+        },
+        "how": "สวิตช์อยู่ทางด้านซ้ายด้านนอกห้องขายตั๋ว.",
+        "think": "<b>left</b>."
+       }
+      },
+      {
+       "n": 23,
+       "text": "Box office: turn on the computer (switch found below the ___)",
+       "answer": "counter",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "pressing the power button located underneath the counter on the top of a small black unit."
+        },
+        "how": "<b>below</b> = <i>underneath</i>.",
+        "think": "<b>counter</b>."
+       }
+      },
+      {
+       "n": 24,
+       "text": "Noticeboards: display posters about future ___",
+       "answer": "productions",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "these are for publicity for forthcoming productions."
+        },
+        "how": "<b>future</b> = <i>forthcoming</i>.",
+        "think": "<b>productions</b>."
+       }
+      },
+      {
+       "n": 25,
+       "text": "Auditorium: remember to keep some places available for ___",
+       "answer": "latecomers",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 4,
+         "quote": "The three seats by the main foyer door should be left vacant for latecomers."
+        },
+        "how": "<b>keep some places available</b> = <i>should be left vacant</i>.",
+        "think": "<b>latecomers</b>."
+       }
+      },
+      {
+       "n": 26,
+       "text": "Auditorium: decide if ___ is permitted inside",
+       "answer": "food",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 4,
+         "quote": "Items of food may be taken into the auditorium at the discretion of the manager."
+        },
+        "how": "<b>decide if ... is permitted</b> = <i>at the discretion of the manager</i>.",
+        "think": "<b>food</b>."
+       }
+      },
+      {
+       "n": 27,
+       "text": "Auditorium: make sure ___ are cleaned up",
+       "answer": "spills",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 4,
+         "quote": "these might result in spills which should be dealt with as soon as they are noticed."
+        },
+        "how": "<b>are cleaned up</b> = <i>should be dealt with as soon as they are noticed</i>.",
+        "think": "<b>spills</b>."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "Section 3",
+   "subtitle": "Questions 28–40",
+   "intro": "Algonquin Provincial Park — Read the text below and answer Questions 28–40.",
+   "texts": [
+    {
+     "title": "Algonquin Provincial Park",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "Algonquin Provincial Park is located in south-central Ontario, Canada, and covers 7,653 square kilometres. Its size, combined with its nearness to the major cities of Toronto and Ottawa, make Algonquin one of the most popular parks in the province. Access to the park is by way of Highway 60, the most common route, as it travels through the southern portion of the park connecting the East Gate to the West Gate. The East Gate is located just west of the town of Whitney, while the West Gate is located just east of the town of Dwight, which is 45 kilometres from the town of Huntsville. The Trans-Canada highway bypasses it to the north."
+      },
+      {
+       "id": "B",
+       "text": "In 1893 it was established as a national park under the Federal government. Its name was later changed to Algonquin Provincial Park when it fell under the jurisdiction of the provincial government. In the 19th century, large white pine and red pine trees were cut down to produce lumber for domestic and American markets, as well as some square timber for export to Great Britain. This activity was closely followed by the establishment of small numbers of homesteaders and farmers in the area. Even at that time, however, the region’s beauty was recognized by nature preservationists. It is here that the types of trees change from the coniferous forests of Southern Ontario to the deciduous forests of Northern Ontario. It was acknowledged in 1992 for its several heritage values including: its role in the development of park resource management; the pioneering of visitor interpretation programs; its role in inspiring artists; and its development of historic structures such as cottages, camps, a railway station and museum buildings."
+      },
+      {
+       "id": "C",
+       "text": "The Ottawa, Arnprior and Parry Sound Railway was constructed through the park in 1896, and provided the first easy access to the area. In an attempt to make the park more attractive to vacationers, Hotel Algonquin was opened at Joe Lake where fishing was the main attraction. Then the Grand Trunk Railway opened its first hotel, the Highland Inn, near Park Headquarters. Built on a hill behind Algonquin Park Station and focusing on winter activities, the two-storey year-round resort was an immediate success. Soon after, a number of business people built other guest lodges in the park. Nominigan Camp, consisting of a main lodge with six cabins of log construction, a favourite of canoers, was established on Smoke Lake. Camp Minnesing on Burnt Island Lake was created as a wilderness lodge. Later, Highland Inn was enlarged and new camps were added."
+      },
+      {
+       "id": "D",
+       "text": "The beauty of Algonquin Park attracted painters such as Tom Thomson, who along with other members of the Canadian elite painters known as the Group of Seven, found the environment inspiring. Thomson served as a guide in the park, often working from Mowat Lodge. He did much of his painting at Canoe Lake, a favourite site overlooking the central portion of the lake. A cairn and totem pole memorial, erected by friends of the painter, stands on Hayhurst Point, near the north end of the lake where he died. Another noted Canadian painter who died in the park was Ken Danby, a celebrated painter of highly realistic portrayals of everyday life. Contemporary painters continue to display a love of nature and a profound appreciation of the natural world through their awe-inspiring works of the park’s landscapes."
+      },
+      {
+       "id": "E",
+       "text": "Algonquin became popular during the 1950s and 60s for year-round open-air pastimes. Visitors eager to see the diversity of wildlife and explore the 2400 lakes and 1200km of streams and rivers contributed to the establishment of canoeing routes, fishing, horseback riding and cross-country skiing. To preserve wildlife and wilderness areas, and to minimize contact with people, many ideal locations could only be accessed by canoe or on foot. More than 53 species of mammals, 272 species of birds, 31 species of reptiles and amphibians, and 54 species of fish consider Algonquin home. Also, the park developed a visitor centre which now features exhibits about the natural and cultural history of the park. There are nineteen interpretive trails, ranging in length from 0.8km to 13km, and each trail provides a self-guided pamphlet which is meant to introduce visitors to a different aspect of the park’s ecology or history."
+      },
+      {
+       "id": "F",
+       "text": "As recreational use of the park increased, it became clear that a long-term plan to manage the park was required. Six years of consultation with park guests resulted in the Algonquin Master Plan. It was an organizational plan that sought to ensure that the park could continue indefinitely to serve all the competing park interests. Three major changes have come about as a result of this plan. First, the park is now divided into regions with different specified purposes and uses: Nature Reserve and Historic; Wilderness; Development, Recreation-Utilization. The second change was to segregate logging, as much as possible, from recreational users of the park. This would help to maintain the park’s natural environment and integrity. Thirdly, rules were put in place to limit the impact of recreational use of the park. For example, recyclables are banned in the interior. Also there are restrictions on the number of people who can enter per day and there are limits to the number of people occupying a campsite. Finally, the use of motor boats is limited to a few of the larger and more accessible lakes. The master plan continues to be reviewed and updated on a regular basis."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 28–33",
+     "instruction": "The text has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",
+     "list": [
+      "i  Redefining Policies",
+      "ii  Geographic Setting",
+      "iii  Encouraging Tourism",
+      "iv  Tree Harvesting",
+      "v  Outdoor Activities",
+      "vi  Funding Shortages",
+      "vii  A Favourite Subject for Artists",
+      "viii  Camping Locations",
+      "ix  Gaining Official Status"
+     ],
+     "options": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii",
+      "viii",
+      "ix"
+     ],
+     "tech": "Matching headings: อ่านใจความหลักของแต่ละย่อหน้า A–F แล้วจับคู่กับ List of Headings.",
+     "questions": [
+      {
+       "n": 28,
+       "text": "Paragraph A",
+       "answer": "ii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "Algonquin Provincial Park is located in south-central Ontario, Canada, and covers 7,653 square kilometres."
+        },
+        "how": "อธิบายที่ตั้ง ขนาดพื้นที่ และเส้นทางเข้าถึงอุทยาน.",
+        "think": "<b>ii</b> (Geographic Setting)."
+       }
+      },
+      {
+       "n": 29,
+       "text": "Paragraph B",
+       "answer": "ix",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "In 1893 it was established as a national park under the Federal government."
+        },
+        "how": "เล่าการก่อตั้งเป็นอุทยานแห่งชาติ การเปลี่ยนสถานะเป็นระดับจังหวัด และการได้รับการยอมรับคุณค่ามรดกในปี 1992.",
+        "think": "<b>ix</b> (Gaining Official Status)."
+       }
+      },
+      {
+       "n": 30,
+       "text": "Paragraph C",
+       "answer": "iii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "In an attempt to make the park more attractive to vacationers, Hotel Algonquin was opened"
+        },
+        "how": "สร้างทางรถไฟ โรงแรม และที่พักเพื่อดึงดูดนักท่องเที่ยว.",
+        "think": "<b>iii</b> (Encouraging Tourism)."
+       }
+      },
+      {
+       "n": 31,
+       "text": "Paragraph D",
+       "answer": "vii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "The beauty of Algonquin Park attracted painters such as Tom Thomson"
+        },
+        "how": "ทิวทัศน์ของอุทยานเป็นแรงบันดาลใจให้จิตรกรทั้งในอดีตและปัจจุบัน.",
+        "think": "<b>vii</b> (A Favourite Subject for Artists)."
+       }
+      },
+      {
+       "n": 32,
+       "text": "Paragraph E",
+       "answer": "v",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "Algonquin became popular during the 1950s and 60s for year-round open-air pastimes."
+        },
+        "how": "<b>Outdoor Activities</b> = <i>open-air pastimes</i> (พายเรือแคนู ตกปลา ขี่ม้า สกี เส้นทางเดินป่า).",
+        "think": "<b>v</b>."
+       }
+      },
+      {
+       "n": 33,
+       "text": "Paragraph F",
+       "answer": "i",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "Three major changes have come about as a result of this plan."
+        },
+        "how": "จัดทำ Algonquin Master Plan เพื่อกำหนดนโยบายและกฎระเบียบใหม่ๆ ในการจัดการอุทยาน.",
+        "think": "<b>i</b> (Redefining Policies)."
+       }
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "title": "Questions 34–36",
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "tech": "Multiple choice: หาคำสำคัญในย่อหน้าที่เกี่ยวข้อง (A, C, D) แล้วเทียบกับตัวเลือก A–D.",
+     "questions": [
+      {
+       "n": 34,
+       "text": "Which of the following factors makes the park so popular?",
+       "options": [
+        "The park provides the most direct route between Whitney and Dwight.",
+        "The park is between two southern routes.",
+        "The park is easily accessed by highways.",
+        "The park is easily reached from two urban centres."
+       ],
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "Its size, combined with its nearness to the major cities of Toronto and Ottawa, make Algonquin one of the most popular parks in the province."
+        },
+        "how": "<b>two urban centres</b> = <i>major cities of Toronto and Ottawa</i>.",
+        "think": "<b>D</b>."
+       }
+      },
+      {
+       "n": 35,
+       "text": "The writer suggests the holiday facilities were",
+       "options": [
+        "developed simultaneously.",
+        "owned by the railway companies.",
+        "positioned around park lakes.",
+        "built to appeal to a variety of people."
+       ],
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "where fishing was the main attraction. Then the Grand Trunk Railway opened its first hotel, the Highland Inn, near Park Headquarters. Built on a hill behind Algonquin Park Station and focusing on winter activities"
+        },
+        "how": "มีทั้งที่พักสำหรับคนชอบตกปลา กิจกรรมฤดูหนาว คนพายเรือแคนู และคนชอบธรรมชาติ จึงสร้างขึ้นเพื่อรองรับผู้คนหลากหลายกลุ่ม.",
+        "think": "<b>D</b>."
+       }
+      },
+      {
+       "n": 36,
+       "text": "What does the writer suggest about Algonquin Park in paragraph D?",
+       "options": [
+        "Only artistic people appreciated it.",
+        "Famous Canadians are buried there.",
+        "The environment is stimulating to creative people.",
+        "The most popular place in Algonquin Park is Canoe Lake."
+       ],
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "found the environment inspiring."
+        },
+        "how": "<b>stimulating to creative people</b> = จิตรกรและศิลปินร่วมสมัยได้รับแรงบันดาลใจจากสภาพแวดล้อมของอุทยาน.",
+        "think": "<b>C</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 37–40",
+     "instruction": "Complete the summary below. Choose ONE WORD ONLY from the text for each answer.",
+     "tech": "Summary completion (ONE WORD ONLY): ข้อ 37–40 สรุปมาจาก Paragraph F (Algonquin Master Plan).",
+     "questions": [
+      {
+       "n": 37,
+       "text": "A master plan was developed after ___ with Algonquin visitors in order to benefit all concerned.",
+       "answer": [
+        "consultation",
+        "consultations"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "Six years of consultation with park guests resulted in the Algonquin Master Plan."
+        },
+        "how": "<b>Algonquin visitors</b> = <i>park guests</i>.",
+        "think": "<b>consultation(s)</b>."
+       }
+      },
+      {
+       "n": 38,
+       "text": "One consequence of the master plan was the separation into distinct ___.",
+       "answer": [
+        "regions",
+        "areas"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "the park is now divided into regions with different specified purposes and uses"
+        },
+        "how": "<b>separation into distinct</b> = <i>divided into regions with different specified purposes</i>.",
+        "think": "<b>regions</b>."
+       }
+      },
+      {
+       "n": 39,
+       "text": "In addition, in an effort to minimise any negative impact on the park, regulations were made prohibiting guests from bringing ___ into the park.",
+       "answer": "recyclables",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "For example, recyclables are banned in the interior."
+        },
+        "how": "<b>prohibiting guests from bringing</b> = <i>banned</i>.",
+        "think": "<b>recyclables</b>."
+       }
+      },
+      {
+       "n": 40,
+       "text": "Further, limits were placed on the number of individuals who could stay at each ___.",
+       "answer": "campsite",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "there are limits to the number of people occupying a campsite."
+        },
+        "how": "<b>stay at each</b> = <i>occupying a campsite</i>.",
+        "think": "<b>campsite</b>."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

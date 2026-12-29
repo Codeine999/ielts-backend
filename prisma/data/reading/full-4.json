@@ -1,0 +1,865 @@
+{
+ "id": "full-4",
+ "kind": "full",
+ "title": "General Training Reading Test 4",
+ "module": "General Training",
+ "minutes": 60,
+ "parts": [
+  {
+   "id": "S1",
+   "title": "Section 1",
+   "subtitle": "Questions 1–14",
+   "intro": "Harbour Bay — Visitor Information. Read the three texts below and answer Questions 1–14.",
+   "texts": [
+    {
+     "title": "Text A · Harbour Bay Ferries",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Ferries to Gull Island depart from Pier 2 every hour between 9 a.m. and 5 p.m. from April to October. In winter the service is reduced to four sailings a day, with no service on Mondays. The crossing takes about 25 minutes. Adult return tickets cost £14, and children under 16 travel for half price, while those under four go free. Tickets can be bought on the quayside or online, but online bookings must be made at least 24 hours in advance and carry a £1 booking fee. Dogs are welcome on the outer deck only. Passengers wishing to take a bicycle must pay an extra £3, and space is limited to ten bicycles per sailing. In strong winds, services may be cancelled without notice, in which case tickets are refundable in full or may be exchanged for another date."
+      }
+     ]
+    },
+    {
+     "title": "Text B · Gull Island Wildlife Centre",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Set in a converted lighthouse keeper's cottage, the centre is open daily from 10 a.m. until two hours before the last ferry returns. Entry is free, although visitors are encouraged to make a donation to support seabird research. Volunteers lead guided walks along the cliff path at 11 a.m. and 2 p.m.; these last about 90 minutes and are not suitable for pushchairs. Between May and July, when the puffins are nesting, visitors must keep to the marked paths and may not approach the burrows. A small shop sells books, postcards and locally made gifts, with all profits used to maintain the island's footpaths. The only café on the island is next to the centre, but it closes at 3 p.m. in winter, so walkers are advised to bring their own food and drink."
+      }
+     ]
+    },
+    {
+     "title": "Text C · Island Kayak Tours",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Explore the coastline of Gull Island from the water with our experienced guides. No previous experience is required, and a short training session takes place before every trip. Half-day tours (three hours) cost £35 per person; full-day tours (six hours, lunch included) cost £60. Participants must be at least 12 years old, and anyone under 16 must be accompanied by an adult. All equipment, including buoyancy aids and waterproof jackets, is provided, but you should bring a change of clothes and sun protection. Groups are limited to eight people, so early booking is recommended, particularly in July and August. A full refund is given if we cancel because of poor weather; otherwise, cancellations made less than 48 hours before departure are not refunded."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 1–5",
+     "instruction": "Which text (A–C) contains the following information? Write the correct letter, A–C. You may use any letter more than once.",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "tech": "Matching information (ข้อความสั้น 3 text): ขีด keyword ของทุกข้อก่อน แล้วสแกนทีละ text. โจทย์ paraphrase หนัก (เช่น pets = dogs, vessel = ferry) ให้คิดคำที่เป็นไปได้ก่อนค้นหา. ตัวอักษรเดียวกันตอบซ้ำได้.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "a restriction on which part of a vessel animals may use",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "Dogs are welcome on the outer deck only"
+        },
+        "how": "<b>animals</b> = dogs, <b>part of a vessel</b> = deck (เรือ = ferry). ต้องคิดว่า \"สัตว์บนเรือ\" น่าจะเป็นเรื่องของ Text A.",
+        "think": "Text A: <i>Dogs are welcome on the outer deck only</i> → <b>A</b>."
+       }
+      },
+      {
+       "n": 2,
+       "text": "a type of activity that is unsuitable for people with very young children",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "are not suitable for pushchairs"
+        },
+        "how": "<b>very young children</b> = คนที่ใช้ pushchairs (รถเข็นเด็ก). คำนี้ไม่ได้อยู่ในโจทย์ ต้องเชื่อมเอง.",
+        "think": "Text B: guided walks <i>are not suitable for pushchairs</i> → <b>B</b>."
+       }
+      },
+      {
+       "n": 3,
+       "text": "a statement that beginners are able to take part",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "No previous experience is required"
+        },
+        "how": "<b>beginners</b> = no previous experience.",
+        "think": "Text C: <i>No previous experience is required</i> → <b>C</b>."
+       }
+      },
+      {
+       "n": 4,
+       "text": "an extra payment for bringing personal transport",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "must pay an extra £3"
+        },
+        "how": "<b>extra payment</b> = pay an extra £3, <b>personal transport</b> = bicycle.",
+        "think": "Text A: <i>Passengers wishing to take a bicycle must pay an extra £3</i> → <b>A</b>."
+       }
+      },
+      {
+       "n": 5,
+       "text": "what the income from sales is used for",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "all profits used to maintain the island's footpaths"
+        },
+        "how": "<b>sales</b> = a small shop sells…, <b>income</b> = profits.",
+        "think": "Text B: <i>all profits used to maintain the island's footpaths</i> → <b>B</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 6–10",
+     "instruction": "Do the following statements agree with the information given in Texts A, B and C? Write TRUE / FALSE / NOT GIVEN.",
+     "tech": "TFNG: TRUE = ตรงกับ text, FALSE = ขัดกับ text, NOT GIVEN = text ไม่พูดถึงเลย. อย่าใช้ความรู้นอก text. ระวังคำ always/never/only/every.",
+     "questions": [
+      {
+       "n": 6,
+       "text": "Ferries to Gull Island operate seven days a week all year round.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "with no service on Mondays"
+        },
+        "how": "<b>seven days a week all year</b> vs ใน Text A: ช่วงหน้าหนาว <i>no service on Mondays</i>.",
+        "think": "มีวันที่ไม่มีเรือ (วันจันทร์ช่วงหน้าหนาว) → ขัดกับโจทย์ → <b>FALSE</b>."
+       }
+      },
+      {
+       "n": 7,
+       "text": "A three-year-old child can travel on the ferry without paying.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "those under four go free"
+        },
+        "how": "<b>three-year-old</b> = under four, <b>without paying</b> = go free.",
+        "think": "อายุ 3 ขวบ < 4 ขวบ → ฟรี → <b>TRUE</b>."
+       }
+      },
+      {
+       "n": 8,
+       "text": "A ferry ticket costs the same whether it is bought online or on the quayside.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "carry a £1 booking fee"
+        },
+        "how": "<b>the same</b> vs online <i>carry a £1 booking fee</i>.",
+        "think": "ซื้อออนไลน์มีค่าธรรมเนียมเพิ่ม £1 → ราคาไม่เท่ากัน → <b>FALSE</b>."
+       }
+      },
+      {
+       "n": 9,
+       "text": "Visitors can see puffins on Gull Island at any time of the year.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "when the puffins are nesting"
+        },
+        "how": "<b>puffins</b> เจอใน Text B แต่พูดแค่ช่วง May–July ที่มันทำรัง ไม่ได้บอกว่าเห็นได้ช่วงอื่นหรือไม่.",
+        "think": "ไม่มีข้อมูลว่าเห็นนกพัฟฟินได้ตลอดปีหรือไม่ (ไม่ยืนยันและไม่ปฏิเสธ) → <b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 10,
+       "text": "A customer who cancels a kayak tour the day before it begins will not get their money back.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "cancellations made less than 48 hours before departure are not refunded"
+        },
+        "how": "<b>the day before</b> = less than 48 hours before; <b>not get money back</b> = not refunded.",
+        "think": "ยกเลิกก่อนออกเดินทาง 1 วัน (< 48 ชม.) → ไม่คืนเงิน (ยกเว้นบริษัทยกเลิกเอง) → <b>TRUE</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 11–14",
+     "instruction": "Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the texts for each answer.",
+     "tech": "Sentence completion: ดูชนิดคำของช่องว่าง (ตัวเลข/นาม) แล้วคัดคำจาก text ตรงตัว ห้ามเกินจำนวนคำที่กำหนด. คำตอบเรียงตามลำดับ Text A → B → C.",
+     "questions": [
+      {
+       "n": 11,
+       "text": "Passengers who book a ferry ticket online must do so at least ___ before the sailing.",
+       "answer": [
+        "24 hours",
+        "twenty-four hours",
+        "twenty four hours",
+        "24 hrs"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "at least 24 hours in advance"
+        },
+        "how": "<b>online</b>, <b>at least … before</b> → <i>at least 24 hours in advance</i> (Text A).",
+        "think": "ช่องว่างต้องเป็นระยะเวลา → <b>24 hours</b> (2 คำ/ตัวเลขนับว่าไม่เกิน)."
+       }
+      },
+      {
+       "n": 12,
+       "text": "The wildlife centre closes ___ before the last ferry returns.",
+       "answer": [
+        "two hours",
+        "2 hours"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "until two hours before the last ferry returns"
+        },
+        "how": "<b>closes … before the last ferry returns</b> ← ใน Text B: <i>open … until two hours before the last ferry returns</i>.",
+        "think": "open until = ปิดเวลานั้น → <b>two hours</b>."
+       }
+      },
+      {
+       "n": 13,
+       "text": "In winter, the ___ next to the wildlife centre shuts at 3 p.m.",
+       "answer": [
+        "café",
+        "cafe"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "The only café on the island is next to the centre"
+        },
+        "how": "Keyword: <b>next to the wildlife centre</b>, <b>3 p.m.</b> → <i>The only café on the island is next to the centre, but it closes at 3 p.m. in winter</i>.",
+        "think": "ช่องว่างเป็นคำนามสถานที่ → <b>café</b> (ยอมรับ cafe)."
+       }
+      },
+      {
+       "n": 14,
+       "text": "The price of a full-day kayak tour includes ___.",
+       "answer": [
+        "lunch"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "full-day tours (six hours, lunch included)"
+        },
+        "how": "Keyword: <b>full-day</b>, <b>includes</b> = included.",
+        "think": "full-day tours … <i>lunch included</i> → <b>lunch</b>."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "Section 2",
+   "subtitle": "Questions 15–27",
+   "intro": "Read the two texts below and answer Questions 15–27.",
+   "texts": [
+    {
+     "title": "Text 1 · Business Travel and Expenses Policy",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "Calder & Finch expects employees who travel on company business to spend money sensibly and to keep clear records of what they spend. This policy applies to all staff, including those on temporary contracts, and replaces all previous guidance on the subject."
+      },
+      {
+       "id": "B",
+       "text": "Before arranging any trip, employees must obtain written approval from their line manager. Requests should state the purpose of the journey, the dates and an estimate of the total cost. Trips costing more than £500 in total need the additional signature of a department director, and no bookings should be made until both approvals have been received. Approval cannot be given retrospectively except in a genuine emergency."
+      },
+      {
+       "id": "C",
+       "text": "Rail and air tickets must be booked through the company's travel desk, which negotiates discounts with a small number of preferred suppliers. Standard-class travel is expected for all journeys under four hours; staff may travel in a higher class only when a flight lasts longer than that, or when a medical certificate shows that it is necessary. Those who book independently without good reason will be reimbursed only up to the price the travel desk would have paid."
+      },
+      {
+       "id": "D",
+       "text": "Employees using their own cars are paid 45 pence for each mile, a rate that is reviewed every April. Mileage should be recorded in the logbook available on the intranet, and claims must include the start and end points of each journey. Parking fines and penalties for traffic offences will not be reimbursed under any circumstances."
+      },
+      {
+       "id": "E",
+       "text": "Meals and accommodation are covered up to a daily limit that depends on the destination; a table of rates is available from the finance team. Receipts must be kept for every item, since claims without them cannot be processed. Alcohol is never reimbursed. Employees who stay with friends or relatives rather than in a hotel may claim a fixed allowance of £25 per night."
+      },
+      {
+       "id": "F",
+       "text": "Expense claims should be submitted within 30 days of returning, using the online form. Late claims will be paid only if the finance director agrees that there was a good reason for the delay. Once a claim is approved, payment is made with the next monthly salary rather than separately. Queries should be addressed to the finance team, not to the line manager."
+      }
+     ]
+    },
+    {
+     "title": "Text 2 · Training and Career Development at Calder & Finch",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "Every employee at Calder & Finch is entitled to five days of paid training a year, which can be used either on courses organised by the company or on external programmes that the employee has chosen. Unused days cannot be carried over into the following year, although in exceptional cases the head of Human Resources may agree to an extension of up to three months. New starters receive their allowance on a pro rata basis, depending on the month in which they join."
+      },
+      {
+       "id": "B",
+       "text": "Applications for external courses are considered four times a year, in March, June, September and December. A panel consisting of a manager, a Human Resources adviser and a representative chosen by the staff reviews each request, giving priority to those that clearly relate to the applicant's current role. Courses that help staff prepare for a different post within the company are also viewed favourably, while hobbies and general-interest subjects are unlikely to be supported. Applicants are normally told the panel's decision within ten working days."
+      },
+      {
+       "id": "C",
+       "text": "The company pays course fees in full for programmes lasting less than six months. For longer courses, such as degree-level qualifications, it contributes up to 70 per cent of the cost, and the employee is expected to pay the remainder. Anyone who receives funding of more than £2,000 must sign an agreement to remain with the company for at least two years after finishing; leaving earlier means repaying part of the money on a sliding scale. Travel and accommodation costs are not covered, except where the course is held abroad."
+      },
+      {
+       "id": "D",
+       "text": "To help colleagues learn from one another, anyone who attends an external course is asked to give a short presentation to their team within a month of completing it. Employees are also encouraged to volunteer as mentors; those who do so receive one extra training day a year in recognition of the time involved. The mentoring scheme was introduced three years ago after a staff survey showed that many employees felt they had no one to ask for advice, and satisfaction scores have risen steadily since."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 15–19",
+     "instruction": "Text 1 has six paragraphs, A–F. Choose the correct heading for paragraphs B–F from the list of headings below. Write the correct number, i–viii.",
+     "list": [
+      "i  Penalties for employees who ignore the policy",
+      "ii  Obtaining agreement before a journey is booked",
+      "iii  Why the company is reducing its travel budget",
+      "iv  Limits on spending and the need for receipts",
+      "v  Payment for those who use their own cars",
+      "vi  Deadlines and the way refunds are paid",
+      "vii  Arranging tickets through an approved route",
+      "viii  Special arrangements for overseas staff"
+     ],
+     "options": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii",
+      "viii"
+     ],
+     "tech": "Matching headings: อ่านประโยคแรกของแต่ละย่อหน้า แล้วสรุปใจความหลัก 1 บรรทัดก่อนดู list. มี heading เกิน 3 อัน (i, iii, viii) — มักหยิบคำที่โผล่ในย่อหน้าแต่ไม่ใช่ใจความหลัก. ใช้แล้วขีดทิ้ง.",
+     "questions": [
+      {
+       "n": 15,
+       "text": "Paragraph B",
+       "answer": "ii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "Before arranging any trip, employees must obtain written approval"
+        },
+        "how": "ใจความ B = ต้องขออนุมัติเป็นลายลักษณ์อักษร <i>ก่อน</i> จัดการเดินทาง (Before arranging any trip, … no bookings … until both approvals).",
+        "think": "<b>ii</b> (agreement before a journey is booked). อย่าเลือก i: ไม่มีเรื่องบทลงโทษ."
+       }
+      },
+      {
+       "n": 16,
+       "text": "Paragraph C",
+       "answer": "vii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "must be booked through the company's travel desk"
+        },
+        "how": "ใจความ C = ต้องจองตั๋วผ่าน travel desk (ผู้ให้บริการที่บริษัทอนุมัติ) + ชั้นโดยสาร.",
+        "think": "<b>vii</b> (tickets through an approved route). ประโยคท้ายที่พูดถึงการเบิกจ่ายน้อยกว่าเป็นแค่รายละเอียด จึงไม่ใช่ i."
+       }
+      },
+      {
+       "n": 17,
+       "text": "Paragraph D",
+       "answer": "v",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "Employees using their own cars are paid 45 pence for each mile"
+        },
+        "how": "ใจความ D = ใช้รถส่วนตัว → จ่าย 45 pence ต่อไมล์.",
+        "think": "<b>v</b> (payment for those who use their own cars). Parking fines ไม่ใช่ \"penalties for ignoring the policy\" จึงไม่ใช่ i."
+       }
+      },
+      {
+       "n": 18,
+       "text": "Paragraph E",
+       "answer": "iv",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "Receipts must be kept for every item"
+        },
+        "how": "ใจความ E = วงเงินต่อวัน (daily limit) + ต้องเก็บใบเสร็จ.",
+        "think": "<b>iv</b> (limits on spending and the need for receipts)."
+       }
+      },
+      {
+       "n": 19,
+       "text": "Paragraph F",
+       "answer": "vi",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "Expense claims should be submitted within 30 days of returning"
+        },
+        "how": "ใจความ F = ส่งเบิกภายใน 30 วัน + จ่ายพร้อมเงินเดือนเดือนถัดไป.",
+        "think": "<b>vi</b> (deadlines and the way refunds are paid). refunds = reimbursement/payment."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 20–23",
+     "instruction": "Do the following statements agree with the information given in Text 2? Write TRUE / FALSE / NOT GIVEN.",
+     "tech": "TFNG: ข้อเรียงตามลำดับย่อหน้า (A → D). ขีดคำสำคัญ (never, always, only, in full) เพราะเป็นจุดที่ผู้ออกข้อสอบใช้ทำให้ FALSE.",
+     "questions": [
+      {
+       "n": 20,
+       "text": "Training days that an employee has not used can never be used after the end of the year.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "in exceptional cases the head of Human Resources may agree to an extension of up to three months"
+        },
+        "how": "<b>never</b> เป็นคำสุดโต่ง. ใน A: ปกติเอาไปใช้ปีหน้าไม่ได้ <i>แต่</i> กรณีพิเศษขยายได้ถึง 3 เดือน.",
+        "think": "มีข้อยกเว้น → \"never\" ผิด → <b>FALSE</b>."
+       }
+      },
+      {
+       "n": 21,
+       "text": "The panel that reviews course applications includes someone chosen by the employees.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "a representative chosen by the staff"
+        },
+        "how": "<b>someone chosen by the employees</b> = a representative chosen by the staff.",
+        "think": "ตรงกับ B → <b>TRUE</b>."
+       }
+      },
+      {
+       "n": 22,
+       "text": "Employees must get their manager's permission before they apply for an external course.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "Applications for external courses are considered four times a year"
+        },
+        "how": "B พูดเรื่องกรรมการพิจารณาและเวลา แต่ไม่ได้บอกว่าต้องขอผู้จัดการก่อนสมัคร.",
+        "think": "ไม่มีข้อมูลเรื่องการขออนุญาตผู้จัดการ → <b>NOT GIVEN</b> (อย่าเดาจากความรู้ทั่วไป)."
+       }
+      },
+      {
+       "n": 23,
+       "text": "The company pays the full cost of a degree-level course.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "it contributes up to 70 per cent of the cost"
+        },
+        "how": "<b>full cost</b> vs <i>up to 70 per cent</i>; ส่วนที่เหลือพนักงานจ่ายเอง.",
+        "think": "จ่ายเต็มเฉพาะหลักสูตรที่ < 6 เดือน; ระดับปริญญาจ่าย ≤ 70% → <b>FALSE</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "title": "Questions 24–27",
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "tech": "MCQ: อ่านคำถามก่อน ขีด keyword แล้วไปหาใน text. ตัวเลือกผิดมักใช้คำจาก text แต่เปลี่ยนความหมาย — ตัดทิ้งทีละตัวพร้อมเหตุผล.",
+     "questions": [
+      {
+       "n": 24,
+       "text": "What must an employee do if the company contributes more than £2,000 towards a course?",
+       "answer": "B",
+       "options": [
+        "Repay the money in monthly instalments.",
+        "Promise to stay with the firm for a period of time.",
+        "Obtain the signature of a director.",
+        "Finish the course within six months."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "must sign an agreement to remain with the company for at least two years"
+        },
+        "how": "Keyword: <b>more than £2,000</b> (ตัวเลข ค้นง่าย) → ย่อหน้า C.",
+        "think": "B ✓ (stay with the company). A ผิด: ต้องจ่ายคืนเฉพาะถ้าลาออกก่อนกำหนด. C, D ไม่มีใน text."
+       }
+      },
+      {
+       "n": 25,
+       "text": "According to paragraph D, what are employees expected to do after an external course?",
+       "answer": "B",
+       "options": [
+        "Write a report for Human Resources.",
+        "Pass on what they have learned to colleagues.",
+        "Help to organise the next course.",
+        "Become a mentor in the company."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "give a short presentation to their team within a month of completing it"
+        },
+        "how": "<b>expected to</b> = is asked to; <b>after an external course</b> = within a month of completing it.",
+        "think": "B ✓ (share what they learned = presentation to team). A, C ไม่มี. D: เป็นแค่การสนับสนุน ไม่ใช่ข้อบังคับ."
+       }
+      },
+      {
+       "n": 26,
+       "text": "Why was the mentoring scheme introduced?",
+       "answer": "C",
+       "options": [
+        "To reduce the number of staff leaving.",
+        "To cut the cost of external training.",
+        "To address employees' lack of guidance.",
+        "To replace courses run outside the company."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "many employees felt they had no one to ask for advice"
+        },
+        "how": "<b>Why … introduced</b> → หาคำเหตุผล: <i>after a staff survey showed…</i>.",
+        "think": "C ✓ (lack of someone to give advice = lack of guidance). A: ไม่มีเรื่องลาออก. B: ไม่มีเรื่องค่าใช้จ่าย. D: ไม่ใช่การแทนที่การฝึกอบรมภายนอก."
+       }
+      },
+      {
+       "n": 27,
+       "text": "What is the main purpose of Text 2?",
+       "answer": "D",
+       "options": [
+        "To encourage staff to apply for promotion.",
+        "To compare the company with its competitors.",
+        "To announce changes to training fees.",
+        "To explain the training opportunities available and the rules for using them."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "Every employee at Calder & Finch is entitled to five days of paid training a year"
+        },
+        "how": "ข้อ main purpose: มองภาพรวมทุกย่อหน้า — สิทธิ์วันอบรม, การสมัคร, การเงิน, การแบ่งปันความรู้.",
+        "think": "D ✓ (explain how employees can develop their skills and what rules apply). A, B, C แคบเกินไปหรือผิดประเด็น."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "Section 3",
+   "subtitle": "Questions 28–40",
+   "intro": "You should spend about 20 minutes on Questions 28–40, which are based on Reading Passage 3 below.",
+   "texts": [
+    {
+     "title": "The School Day and the Teenage Body Clock",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "For generations, parents have despaired of teenagers who seem unable to get out of bed before midday at weekends and who stare glassily at their breakfast on school mornings. The traditional explanation was laziness, or a taste for late-night screens. In recent decades, however, sleep researchers have offered a different account: the adolescent body clock genuinely shifts. Around the start of puberty, the brain begins to release the sleep-inducing hormone melatonin about two hours later in the evening than it does in children or adults, so a typical fifteen-year-old does not feel sleepy until close to midnight."
+      },
+      {
+       "id": "B",
+       "text": "This delay is not a matter of choice, and it sits uneasily with the timetables of most secondary schools, many of which begin lessons before half past eight. A teenager who falls asleep at midnight and must wake at six to catch a bus has, by simple arithmetic, little chance of obtaining the eight to ten hours that medical bodies recommend for that age group. Surveys in several countries suggest that a majority of adolescents regularly get less than this, and that the shortfall accumulates across the week like a debt, which many then try to repay by sleeping late on Saturdays and Sundays. Researchers call the mismatch between the body's rhythm and the social timetable 'social jet lag'."
+      },
+      {
+       "id": "C",
+       "text": "The consequences are not confined to yawning in lessons. Sleep-deprived students tend to concentrate less effectively, and some studies link insufficient sleep with lower examination results, although it is difficult to prove that tiredness alone is responsible. More worrying are the associations with low mood and anxiety, and with road accidents among newly qualified young drivers. Dr Imogen Hartley, who has monitored sleep patterns in several schools, cautions that such evidence shows correlation rather than cause: a teenager who is anxious may sleep badly, just as a teenager who sleeps badly may become anxious. 'Untangling the two is the central difficulty of this field,' she says."
+      },
+      {
+       "id": "D",
+       "text": "Despite these uncertainties, a number of schools have been persuaded to experiment. In one well-publicised trial, a group of secondary schools postponed the start of the day from 8.00 a.m. to 10.00 a.m. for a full school year. Teachers reported that pupils arrived more alert, and attendance improved, particularly among older students. Interestingly, the largest gains in examination results were recorded not among the most able pupils but among those from poorer families, who tended to live furthest from school and had previously faced the earliest starts. Critics noted, however, that the schools involved were not chosen at random, which makes it hard to generalise from them."
+      },
+      {
+       "id": "E",
+       "text": "Not everyone is persuaded that later starts are practical. Head teachers point out that a school day finishing at 5 p.m. leaves less time for sport, music and part-time work, and may clash with the timetables of the buses that carry pupils from rural villages. Many parents who work conventional hours depend on schools opening early so that children are supervised while they leave for their jobs; for such families, a later start could mean paying for childcare. Some teachers also fear that the problem would simply move later, with teenagers, given an extra hour in the morning, going to bed an hour later in the evening."
+      },
+      {
+       "id": "F",
+       "text": "Others argue that the answer lies less in altering school hours than in changing how young people spend their evenings. Bright screens emit blue light, which can suppress melatonin, and the constant stream of messages encourages teenagers to stay online long after they would otherwise have fallen asleep. Some families have introduced a rule that phones are charged overnight in the kitchen rather than the bedroom, and report that arguments soon give way to better rest. Professor Daniel Okoro, a sleep specialist, believes that both approaches are needed. 'Later starts address the biology; sensible habits address the behaviour,' he says. 'Neither works fully alone.'"
+      },
+      {
+       "id": "G",
+       "text": "What seems clear is that the debate has moved beyond blaming teenagers. Several education authorities have begun to collect data on pupils' sleep alongside attendance and grades, so that future decisions can rest on stronger evidence than the occasional pilot study. In the meantime, advice for families is modest but practical: keep regular bedtimes, avoid heavy meals and caffeine late in the day, and treat sleep as part of a student's preparation for examinations rather than a reward for finishing revision."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 28–32",
+     "instruction": "Reading Passage 3 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "tech": "Matching information (ไม่เรียงลำดับ): ข้อมูลเฉพาะเจาะจง ไม่ใช่ใจความหลัก. ขีด keyword (ตัวเลข ชื่อ ตัวอย่าง) แล้วไล่หาทีละย่อหน้า ข้อที่เจอยากข้ามไปก่อน.",
+     "questions": [
+      {
+       "n": 28,
+       "text": "a description of how students try to make up for lost sleep",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "which many then try to repay by sleeping late on Saturdays and Sundays"
+        },
+        "how": "<b>make up for</b> = repay (debt), <b>lost sleep</b> = shortfall, <b>students</b> = adolescents.",
+        "think": "B: <i>shortfall accumulates … like a debt, which many then try to repay by sleeping late</i> → <b>B</b>."
+       }
+      },
+      {
+       "n": 29,
+       "text": "an explanation of why it is hard to be sure what causes a link between tiredness and other problems",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "such evidence shows correlation rather than cause"
+        },
+        "how": "<b>hard to be sure what causes</b> = correlation rather than cause; <b>link</b> = associations.",
+        "think": "C: ตัวอย่าง anxious ↔ sleeping badly วนกลับไปมา → <b>C</b>."
+       }
+      },
+      {
+       "n": 30,
+       "text": "a reference to the group that gained most from a change in school hours",
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "the largest gains in examination results were recorded not among the most able pupils but among those from poorer families"
+        },
+        "how": "<b>gained most</b> = the largest gains, <b>group</b> = pupils from poorer families.",
+        "think": "D → <b>D</b>."
+       }
+      },
+      {
+       "n": 31,
+       "text": "a concern that a change might create extra costs for parents",
+       "answer": "E",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "for such families, a later start could mean paying for childcare"
+        },
+        "how": "<b>extra costs for parents</b> = paying for childcare.",
+        "think": "E → <b>E</b>."
+       }
+      },
+      {
+       "n": 32,
+       "text": "an example of a rule adopted by some families at home",
+       "answer": "F",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "phones are charged overnight in the kitchen rather than the bedroom"
+        },
+        "how": "<b>rule adopted by some families</b> = Some families have introduced a rule that…",
+        "think": "F → <b>F</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "choices": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "title": "Questions 33–36",
+     "instruction": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES / NO / NOT GIVEN.",
+     "tech": "Yes/No/NG: ตัดสินจากความเห็น/ข้อเรียกร้องของ \"ผู้เขียน\" ไม่ใช่ความรู้ของเรา. ข้อเรียงตามลำดับ: 33 อยู่ A, 34 อยู่ C, 35 อยู่ B–D, 36 อยู่ G.",
+     "questions": [
+      {
+       "n": 33,
+       "text": "A change in the timing of melatonin release helps to explain why teenagers go to sleep later.",
+       "answer": "YES",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "the brain begins to release the sleep-inducing hormone melatonin about two hours later in the evening"
+        },
+        "how": "<b>change in timing of melatonin release</b> = begins to release melatonin about two hours later.",
+        "think": "ผู้เขียนนำเสนอเป็นคำอธิบายของนักวิจัยและเห็นด้วย (a different account) → <b>YES</b>."
+       }
+      },
+      {
+       "n": 34,
+       "text": "It has been proved that tiredness alone is the cause of poor examination results.",
+       "answer": "NO",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "it is difficult to prove that tiredness alone is responsible"
+        },
+        "how": "<b>proved</b> vs <i>difficult to prove</i>; <b>tiredness alone</b> ตรงกัน.",
+        "think": "ขัดกับ text → <b>NO</b>."
+       }
+      },
+      {
+       "n": 35,
+       "text": "Teenagers feel more comfortable when they sleep late at weekends.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "many then try to repay by sleeping late on Saturdays and Sundays"
+        },
+        "how": "B พูดว่าวัยรุ่นนอนตื่นสายเพื่อ \"ชดเชย\" แต่ไม่ได้บอกว่าพวกเขารู้สึกสบายขึ้นหรือไม่.",
+        "think": "ไม่มีข้อมูลเรื่องความรู้สึก → <b>NOT GIVEN</b>."
+       }
+      },
+      {
+       "n": 36,
+       "text": "The writer suggests that stronger evidence is needed before decisions about school hours are made.",
+       "answer": "YES",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 6,
+         "quote": "future decisions can rest on stronger evidence than the occasional pilot study"
+        },
+        "how": "<b>stronger evidence</b> ตรงตัว; <b>decisions</b> = future decisions.",
+        "think": "ผู้เขียนสนับสนุนการเก็บข้อมูลเพิ่ม → <b>YES</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 37–40",
+     "instruction": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "tech": "Summary completion: ประโยคเรียงตามลำดับของ passage (A → F). เดาชนิดคำของช่องว่างก่อน แล้วคัดคำจาก passage ตรงตัว.",
+     "questions": [
+      {
+       "n": 37,
+       "text": "Researchers believe that teenagers go to bed late because of a change in the timing of ___ release in the brain.",
+       "answer": [
+        "melatonin"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "the sleep-inducing hormone melatonin"
+        },
+        "how": "Keyword: <b>release in the brain</b>, <b>timing</b> → ย่อหน้า A.",
+        "think": "ช่องว่างเป็นนาม (hormone) → <b>melatonin</b>."
+       }
+      },
+      {
+       "n": 38,
+       "text": "Because many schools start early, students build up a sleep ___ which they try to repay at weekends.",
+       "answer": [
+        "debt"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "like a debt"
+        },
+        "how": "Keyword: <b>build up</b> = accumulates, <b>repay</b>.",
+        "think": "accumulates … <i>like a debt</i> → <b>debt</b>."
+       }
+      },
+      {
+       "n": 39,
+       "text": "Critics say the results of the later-start trial are hard to generalise because the schools were not chosen ___.",
+       "answer": [
+        "at random"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "were not chosen at random"
+        },
+        "how": "Keyword: <b>critics</b>, <b>not chosen</b> → D.",
+        "think": "ช่องว่างต้องเป็นวลี → <b>at random</b> (2 คำ ไม่เกินกำหนด)."
+       }
+      },
+      {
+       "n": 40,
+       "text": "One suggestion is that phones should be charged overnight in the ___ instead of the bedroom.",
+       "answer": [
+        "kitchen"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "phones are charged overnight in the kitchen rather than the bedroom"
+        },
+        "how": "ประโยคโจทย์ใกล้เคียง passage มาก: <b>charged overnight … instead of the bedroom</b>.",
+        "think": "ช่องว่างเป็นสถานที่ → <b>kitchen</b>."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

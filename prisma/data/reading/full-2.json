@@ -1,0 +1,871 @@
+{
+ "id": "full-2",
+ "kind": "full",
+ "title": "General Training Reading Test 2",
+ "module": "General Training",
+ "minutes": 60,
+ "parts": [
+  {
+   "id": "S1",
+   "title": "Section 1",
+   "subtitle": "Questions 1–14",
+   "intro": "Whitfield Community College — Autumn Evening Programme. Read the three texts below and answer Questions 1–14.",
+   "texts": [
+    {
+     "title": "Text A · Evening Courses, Autumn Term",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "Beginners' Spanish. Ten Monday evenings, 7–9 p.m. No previous knowledge of the language is assumed. Sessions concentrate on practical conversation, such as ordering a meal or asking the way, and the final class is held in a local Spanish restaurant, although attendance there is optional. Workbooks are provided free of charge."
+      },
+      {
+       "id": "B",
+       "text": "Introduction to Bookkeeping. Eight Tuesday evenings, 6.30–8.30 p.m. Designed for those who already run a small business or intend to set one up. Participants practise recording income and expenses and are introduced to accounting software, so each student needs to bring a laptop. Those who attend every session are given a letter confirming their attendance, but there is no formal assessment."
+      },
+      {
+       "id": "C",
+       "text": "Digital Photography. Six Wednesday evenings, 7–9 p.m., and a Saturday excursion to the countryside. Students are expected to bring a camera, though the college has a few to lend. The syllabus covers composition, lighting and simple editing. No prior experience is needed, but participants must be able to travel to the excursion location by their own means."
+      },
+      {
+       "id": "D",
+       "text": "First Aid at Work. One intensive weekend, Saturday and Sunday, 9 a.m.–5 p.m. Successful candidates gain a nationally recognised qualification, valid for three years. Suitable for employees whom their employers have asked to serve as the workplace first aider. Refreshments are available but lunch is not included."
+      },
+      {
+       "id": "E",
+       "text": "Furniture Restoration. Twelve Thursday evenings, 6–9 p.m. Learners work on their own pieces, so each student should bring a small item of furniture to the first session. Tools and materials are supplied, but specialist varnishes cost an extra £30. The course is very popular and places usually run out by the end of August."
+      }
+     ]
+    },
+    {
+     "title": "Text B · Fees and Enrolment",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Enrolment opens on 1 August; applications can be submitted online, by post or at the college office. Fees range from £45 to £140 according to the number of sessions. Half-price places are available to full-time students under 25 and to adults who receive unemployment benefit. Anyone who books two or more courses in a single transaction is entitled to a 10 per cent reduction. The full fee must be paid on enrolment: staged payments are not offered. The college reserves the right to cancel any course attracting fewer than eight students, in which case a full refund is given. Withdrawals made less than seven days before the first session are not refunded unless the student can provide a doctor's note confirming illness. Receipts are sent by email within two working days."
+      }
+     ]
+    },
+    {
+     "title": "Text C · Getting to the College",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "The college stands on Park Road, roughly ten minutes on foot from Whitfield station. Buses 14 and 22 stop outside the main entrance until 10.30 p.m. The small student car park requires a £5 permit per term, and spaces are limited; evening visitors can instead use the public car park on Mill Street, which is free from 6 p.m. The café closes at 8 p.m. and the library at 9.30 p.m. on weekdays. Wheelchair users should use the side entrance, where a ramp leads to the lift."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 1–5",
+     "instruction": "Look at the five courses, A–E, in Text A. For which course is each of the following statements true? Write the correct letter, A–E. You may use any letter more than once.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "tech": "ข้อนี้ถามว่า \"คนแบบไหนเหมาะกับคอร์สไหน\": ขีด keyword ที่เป็น \"ความต้องการของคน\" (employer, no knowledge, small business, own camera) แล้วจับกับคอร์สที่เขียนรายละเอียดตรงกัน. ระวังคอร์สที่มีคำคล้ายแต่ไม่ตอบเงื่อนไขหลัก.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "a worker whose employer expects them to hold a formal qualification",
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "Successful candidates gain a nationally recognised qualification"
+        },
+        "how": "<b>formal qualification</b> = nationally recognised qualification, <b>employer expects</b> = employers have asked. คอร์ส B ให้แค่จดหมายยืนยันการเข้าเรียน ไม่ใช่คุณวุฒิ.",
+        "think": "<b>D</b>."
+       }
+      },
+      {
+       "n": 2,
+       "text": "a beginner who wants to be able to hold simple conversations while abroad",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "Sessions concentrate on practical conversation"
+        },
+        "how": "<b>beginner</b> = no previous knowledge, <b>simple conversations</b> = practical conversation (ordering a meal, asking the way).",
+        "think": "<b>A</b>."
+       }
+      },
+      {
+       "n": 3,
+       "text": "someone with a self-employed venture who needs to keep clear financial records",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "Designed for those who already run a small business or intend to set one up"
+        },
+        "how": "<b>self-employed venture</b> = small business, <b>financial records</b> = recording income and expenses.",
+        "think": "<b>B</b>."
+       }
+      },
+      {
+       "n": 4,
+       "text": "someone wanting to bring a damaged family heirloom back to its original state",
+       "answer": "E",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "Learners work on their own pieces"
+        },
+        "how": "<b>bring back to original state</b> = restoration, <b>heirloom</b> = own piece of furniture.",
+        "think": "<b>E</b>."
+       }
+      },
+      {
+       "n": 5,
+       "text": "someone who enjoys the outdoors but cannot afford to buy specialist equipment",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "Students are expected to bring a camera, though the college has a few to lend"
+        },
+        "how": "<b>outdoors</b> = excursion to the countryside, <b>cannot afford equipment</b> = college has some to lend. ต้องจับสองส่วนนี้พร้อมกัน.",
+        "think": "<b>C</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 6–10",
+     "instruction": "Do the following statements agree with the information given in Text B? Write TRUE / FALSE / NOT GIVEN.",
+     "tech": "T/F/NG เรียงตามลำดับในข้อความ. ข้อมูลที่เป็นตัวเลข/เงื่อนไข (under 25, two or more, fewer than eight) ต้องอ่านละเอียด เพราะโจทย์มักเปลี่ยนคำ quantifier (all, anyone, most).",
+     "questions": [
+      {
+       "n": 6,
+       "text": "It is possible to register for a course without visiting the college.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "applications can be submitted online, by post or at the college office"
+        },
+        "how": "<b>register</b> = enrolment, <b>without visiting</b> = online/by post.",
+        "think": "<b>TRUE</b>."
+       }
+      },
+      {
+       "n": 7,
+       "text": "Every student on a full-time course is eligible for reduced fees.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "Half-price places are available to full-time students under 25"
+        },
+        "how": "<b>Every</b> (extreme) vs. <b>under 25</b>.",
+        "think": "ส่วนลดเฉพาะอายุต่ำกว่า 25 → <b>FALSE</b>."
+       }
+      },
+      {
+       "n": 8,
+       "text": "The reduction for booking several courses is greater when the courses have more sessions.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "Anyone who books two or more courses in a single transaction is entitled to a 10 per cent reduction"
+        },
+        "how": "<b>reduction for several courses</b> = 10 per cent, <b>greater when more sessions</b>.",
+        "think": "ส่วนลดเป็น 10% คงที่ ไม่มีข้อมูลว่าเปลี่ยนตามจำนวน session → <b>NOT GIVEN</b>. (กับดัก: fees ขึ้นกับจำนวน session แต่ไม่เกี่ยวกับส่วนลด)"
+       }
+      },
+      {
+       "n": 9,
+       "text": "Students may spread the cost of a course across several payments.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "staged payments are not offered"
+        },
+        "how": "<b>spread the cost across payments</b> = staged payments.",
+        "think": "<b>FALSE</b>."
+       }
+      },
+      {
+       "n": 10,
+       "text": "A student who pulls out five days before a course starts may still be refunded in some circumstances.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "unless the student can provide a doctor's note confirming illness"
+        },
+        "how": "<b>five days</b> = less than seven days; <b>some circumstances</b> = unless … doctor's note.",
+        "think": "กฎปกติคือไม่คืนเงิน แต่มีข้อยกเว้น → <b>TRUE</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 11–14",
+     "instruction": "Answer the questions below. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from Text C for each answer.",
+     "tech": "Short answer: ดูคำถาม (How far / How much / Where / How) เพื่อเดาประเภทคำตอบ (ระยะ / จำนวนเงิน / สถานที่ / วิธี) แล้วค้นคำนั้นใน text. คัดตรงตัว ไม่เกินจำนวนคำ.",
+     "questions": [
+      {
+       "n": 11,
+       "text": "How long does it take to walk from the railway station to the college?",
+       "answer": [
+        "ten minutes",
+        "10 minutes",
+        "ten minutes on foot"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "roughly ten minutes on foot from Whitfield station"
+        },
+        "how": "<b>How long … walk</b> = ten minutes on foot.",
+        "think": "<b>ten minutes</b>."
+       }
+      },
+      {
+       "n": 12,
+       "text": "What does a student pay each term to use the college car park?",
+       "answer": [
+        "£5",
+        "5",
+        "5 pounds"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "The small student car park requires a £5 permit per term"
+        },
+        "how": "<b>pay each term</b>, <b>student car park</b>.",
+        "think": "<b>£5</b>."
+       }
+      },
+      {
+       "n": 13,
+       "text": "Where can people visiting in the evening leave their cars without paying after 6 p.m.?",
+       "answer": [
+        "mill street",
+        "the public car park on mill street",
+        "public car park"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "evening visitors can instead use the public car park on Mill Street, which is free from 6 p.m."
+        },
+        "how": "<b>leave their cars</b> = car park, <b>without paying</b> = free.",
+        "think": "<b>Mill Street</b>."
+       }
+      },
+      {
+       "n": 14,
+       "text": "Which entrance should wheelchair users use?",
+       "answer": [
+        "side entrance",
+        "the side entrance"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "Wheelchair users should use the side entrance"
+        },
+        "how": "<b>wheelchair users</b> ตรงตัว.",
+        "think": "<b>side entrance</b>."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "Section 2",
+   "subtitle": "Questions 15–27",
+   "texts": [
+    {
+     "title": "Text 1 · A Guide to Hybrid Working at Corvin Insurance",
+     "note": "Questions 15–20 refer to this text.",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "Corvin Insurance introduced hybrid working three years ago, allowing most employees to divide their time between the office and their homes. The change was originally a temporary response to a building renovation, but staff responded so positively that the company decided to make it permanent. Today, about two-thirds of the company's 900 employees spend three days a week in the office and two at home."
+      },
+      {
+       "id": "B",
+       "text": "Teams are responsible for deciding which days they attend, as long as at least half of the team is present on any given day. Managers have found that the most effective arrangements are those that bring colleagues together for planning and creative work while keeping days at home for tasks requiring concentration. Customer service staff are the exception: because the phone lines must be covered from eight until six, they work to a rota drawn up by their supervisor, and some choose to work from home only on a part-time basis. Team leaders are asked to review each arrangement every six months to make sure that it still meets the needs of both the business and its staff."
+      },
+      {
+       "id": "C",
+       "text": "The company supplies a laptop and a headset to all staff and contributes £200 towards the cost of a suitable desk and chair. Employees are not required to have a separate room, but they must work in a space where confidential documents cannot be seen by other members of the household. Internet costs are not reimbursed, although the company has negotiated discounted rates with two broadband providers, which staff can use if they wish."
+      },
+      {
+       "id": "D",
+       "text": "An internal survey showed that 82 per cent of employees were satisfied with hybrid working, and the company estimates that it has reduced its annual spending on office space by almost a fifth. However, some managers reported difficulties in supporting new recruits, who have fewer opportunities to learn informally from colleagues. As a result, new employees are now expected to work in the office full time for their first month."
+      }
+     ]
+    },
+    {
+     "title": "Text 2 · Applying for an Apprenticeship",
+     "note": "Questions 21–27 refer to this text.",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "An apprenticeship allows people to earn a wage while working towards a recognised qualification. Most apprentices spend four days a week working for an employer and one day at a college or training centre. Programmes last between one and four years, depending on the level of the qualification and the industry, and are available in fields ranging from engineering and construction to accountancy and digital marketing. Some larger employers recruit several hundred apprentices each year, while others take on only one or two."
+      },
+      {
+       "id": "B",
+       "text": "Applicants must be at least sixteen years old and not in full-time education. There are no fixed requirements for previous qualifications, although some employers ask for good grades in English and mathematics. Those who have not reached this standard may be required to study for it alongside their apprenticeship. Vacancies are advertised on a government website and on employers' own pages, and many close within a few weeks, so applicants are advised to check regularly."
+      },
+      {
+       "id": "C",
+       "text": "A typical application consists of an online form and a short personal statement describing the applicant's interests and reasons for choosing the career. Employers usually shortlist candidates within two weeks. Shortlisted applicants may be asked to complete a written test, followed by an interview or a practical assessment such as assembling a simple device. Interviewers are generally less interested in exam results than in evidence of enthusiasm and reliability. Unsuccessful applicants are normally given feedback on request, which can help them to prepare for future applications."
+      },
+      {
+       "id": "D",
+       "text": "Apprentices must be paid at least the national minimum wage for their age group, and during the first year this applies even to those aged over nineteen. After that, rates are linked to age. Many employers pay more, particularly in sectors where skilled workers are scarce. Training costs are met by the employer and the government, so apprentices do not pay tuition fees. Most are offered a permanent position on completing the programme."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "mcq",
+     "title": "Questions 15–17",
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "tech": "MCQ: อ่านคำถามก่อน ทำ keyword แล้วหาใน text (ข้อเรียงตามลำดับย่อหน้า). ตัดตัวเลือกที่ไม่ได้พูดถึง ตรงข้าม หรือพูดเกินจริงด้วยปุ่ม ✗.",
+     "questions": [
+      {
+       "n": 15,
+       "text": "What prompted the company to keep hybrid working on a lasting basis?",
+       "answer": "B",
+       "options": [
+        "A fall in the number of office staff.",
+        "The favourable reaction to an arrangement introduced for another reason.",
+        "Pressure from customers.",
+        "The closure of its main office."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "staff responded so positively that the company decided to make it permanent"
+        },
+        "how": "<b>lasting</b> = permanent, <b>prompted</b> = decided … because.",
+        "think": "B ✓ (reaction favourable to an arrangement introduced for another reason). D ผิด: อาคารแค่ปรับปรุง. A, C ไม่มีข้อมูล."
+       }
+      },
+      {
+       "n": 16,
+       "text": "Which employees organise their attendance differently from the rest?",
+       "answer": "D",
+       "options": [
+        "Those who work in planning.",
+        "Team leaders.",
+        "New recruits.",
+        "Those who answer customer calls."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "they work to a rota drawn up by their supervisor"
+        },
+        "how": "<b>organise attendance differently</b> = exception … rota. <b>answer customer calls</b> = customer service (phone lines).",
+        "think": "D ✓ (customer service staff = answer phones; rota drawn up by supervisor). A: ทีมต่างๆ เลือกวันเอง. B, C ไม่มีข้อมูล."
+       }
+      },
+      {
+       "n": 17,
+       "text": "What financial help does the company give to staff working at home?",
+       "answer": "C",
+       "options": [
+        "A refund of broadband bills.",
+        "Payment for a separate room.",
+        "A contribution towards furniture.",
+        "Discounted laptops."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "contributes £200 towards the cost of a suitable desk and chair"
+        },
+        "how": "<b>financial help</b> = contributes £200, <b>desk and chair</b> = furniture.",
+        "think": "C ✓ (£200 towards desk and chair). A ผิด: Internet costs are not reimbursed. B ผิด: ไม่ต้องมีห้องแยก. D ไม่มีข้อมูล (บริษัทให้ laptop ไม่ใช่ลดราคา)."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 18–20",
+     "instruction": "Do the following statements agree with the information given in Text 1? Write TRUE / FALSE / NOT GIVEN.",
+     "tech": "T/F/NG ข้อ 18 อยู่ย่อหน้า A, ข้อ 19–20 อยู่ D. ระวังตัวเลข/สัดส่วน (two-thirds, three days) ที่โจทย์สลับกัน.",
+     "questions": [
+      {
+       "n": 18,
+       "text": "The majority of staff attend the office for more days than they work remotely.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "about two-thirds of the company's 900 employees spend three days a week in the office and two at home"
+        },
+        "how": "<b>majority</b> = about two-thirds, <b>more days in office</b> = three days vs two.",
+        "think": "<b>TRUE</b>. ต้องคิดเปรียบเทียบเอง (3 > 2)."
+       }
+      },
+      {
+       "n": 19,
+       "text": "The company has reduced its annual spending on office space by more than a quarter.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "reduced its annual spending on office space by almost a fifth"
+        },
+        "how": "<b>more than a quarter</b> vs. <b>almost a fifth</b>.",
+        "think": "a fifth < a quarter → <b>FALSE</b>."
+       }
+      },
+      {
+       "n": 20,
+       "text": "Recently recruited staff requested the rule that they must work full time in the office at first.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "some managers reported difficulties in supporting new recruits"
+        },
+        "how": "<b>requested</b>, <b>recently recruited</b>. ผู้เสนอปัญหาคือ managers.",
+        "think": "ไม่ระบุว่าใครเสนอกฎ และ recruits ไม่ได้ขอ → <b>NOT GIVEN</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 21–27",
+     "instruction": "Complete the notes below. Choose ONE WORD OR A NUMBER OR NO MORE THAN TWO WORDS from Text 2 for each answer.",
+     "tech": "Notes completion: โน้ตเรียงตาม text (21–22 อยู่ย่อหน้า A, 23–24 B, 25–27 C). ดูชนิดคำรอบช่องว่าง คัดคำตรงตัว.",
+     "questions": [
+      {
+       "n": 21,
+       "text": "Apprentices devote one day of each week to study at a ___ or training centre.",
+       "answer": "college",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "one day at a college or training centre"
+        },
+        "how": "<b>devote one day of each week</b>.",
+        "think": "<b>college</b>."
+       }
+      },
+      {
+       "n": 22,
+       "text": "How long a programme lasts is determined by the qualification level and by the ___ concerned.",
+       "answer": "industry",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "depending on the level of the qualification and the industry"
+        },
+        "how": "<b>is determined by</b> = depending on.",
+        "think": "<b>industry</b>."
+       }
+      },
+      {
+       "n": 23,
+       "text": "Employers sometimes want applicants to have achieved good grades in ___ as well as mathematics.",
+       "answer": "English",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "some employers ask for good grades in English and mathematics"
+        },
+        "how": "<b>sometimes</b> = some employers.",
+        "think": "<b>English</b>."
+       }
+      },
+      {
+       "n": 24,
+       "text": "Openings are posted on an official ___ website as well as on companies' own sites.",
+       "answer": "government",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "Vacancies are advertised on a government website"
+        },
+        "how": "<b>openings</b> = vacancies, <b>posted</b> = advertised.",
+        "think": "<b>government</b>."
+       }
+      },
+      {
+       "n": 25,
+       "text": "Applicants usually submit an online form together with a brief ___ explaining their interests.",
+       "answer": "personal statement",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "an online form and a short personal statement"
+        },
+        "how": "<b>brief</b> = short.",
+        "think": "<b>personal statement</b>."
+       }
+      },
+      {
+       "n": 26,
+       "text": "Those shortlisted may face a written test, an interview or a hands-on ___.",
+       "answer": "assessment",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "a practical assessment such as assembling a simple device"
+        },
+        "how": "<b>hands-on</b> = practical.",
+        "think": "<b>assessment</b>."
+       }
+      },
+      {
+       "n": 27,
+       "text": "Interviewers care more about enthusiasm and ___ than about exam results.",
+       "answer": "reliability",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "evidence of enthusiasm and reliability"
+        },
+        "how": "<b>care more about … than</b> = less interested in … than in.",
+        "think": "<b>reliability</b>."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "Section 3",
+   "subtitle": "Questions 28–40",
+   "texts": [
+    {
+     "title": "Keeping Cool: How Cities Are Learning to Live with Heat",
+     "note": "You should spend about 20 minutes on Questions 28–40, which are based on the reading passage below.",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "Cities have always been warmer than the countryside around them. Buildings, roads and car parks absorb heat during the day and release it slowly at night, while the lack of vegetation reduces the cooling effect of evaporating water. In large cities the difference can reach several degrees, a phenomenon known as the urban heat island. As global temperatures rise and more of the world's population moves to urban areas, planners are paying increasing attention to the problem. The danger is not merely discomfort: in severe heatwaves, deaths among older people and those with existing illnesses rise sharply, and hospital admissions increase. Measurements taken from aircraft and satellites have confirmed that the effect is strongest on calm summer evenings, when heat stored by buildings is released and little wind is available to disperse it."
+      },
+      {
+       "id": "B",
+       "text": "One of the simplest and cheapest responses is to change the colour of surfaces. Dark roofs can reach temperatures of more than 70 degrees on a sunny day, whereas white or reflective coatings can lower the temperature of a roof by as much as thirty degrees. Several cities have launched programmes offering free or subsidised roof paint to residents. However, researchers have noted that reflective surfaces are less beneficial in cold climates, where the same roofs may increase heating costs in winter, and that the glare from reflective pavements can make life uncomfortable for pedestrians. Painting a roof can be done in a day and needs no specialist equipment, though the coating must be renewed every few years."
+      },
+      {
+       "id": "C",
+       "text": "Trees offer a more attractive solution. A mature tree can reduce the temperature of the surrounding air by several degrees by providing shade and releasing moisture, and rows of trees along streets are particularly effective. Planting them, however, is not straightforward. Trees take years to reach full size, they require regular watering in their early life, and their roots can damage pipes and pavements. In some districts of one southern European city, a third of the saplings planted in a recent scheme died within two years because they had been placed in unsuitable soil. Planners are therefore starting to choose species according to local conditions rather than appearance. Where space is limited, some cities have turned to climbing plants on walls and shrubs on rooftops, although these offer far less shade than a mature tree."
+      },
+      {
+       "id": "D",
+       "text": "Water is another tool. Fountains, ponds and restored streams cool their surroundings, and some cities have begun uncovering rivers that were buried in pipes during the nineteenth century. Misting systems, which spray a fine vapour in public squares, are increasingly common, although they use large amounts of water and are therefore controversial in regions affected by drought. Engineers are experimenting with systems that collect rainwater in winter for use in summer, which would reduce the pressure on supplies. The cooling effect of such features is usually local, extending only a few dozen metres, so they work best when spread across a district rather than concentrated in a single square."
+      },
+      {
+       "id": "E",
+       "text": "Building design has also come under scrutiny. Traditional architecture in hot regions often included thick walls, narrow shaded streets and courtyards, features which kept interiors cool without the need for machinery. Modern glass-fronted buildings, by contrast, can trap heat and rely heavily on air conditioning, which in turn expels hot air into the street and consumes large quantities of electricity. A growing number of architects are therefore reviving older principles, for example by positioning windows to encourage natural ventilation, and by adding external shutters and overhanging roofs. Even simple changes, such as planting a tree beside a west-facing wall, can reduce the need for cooling inside a building."
+      },
+      {
+       "id": "F",
+       "text": "Finally, some researchers argue that technical solutions will never be enough unless the social dimension is also addressed. The residents most at risk during heatwaves, they point out, are often those who live in poorly insulated housing in districts with few trees and who cannot afford to run air conditioning. Programmes that offer cooling centres, check on isolated neighbours and provide early warnings have been shown to save lives, and they cost far less than large construction projects. Outdoor workers are also at higher risk, yet regulations on rest breaks and access to shade are often poorly enforced."
+      },
+      {
+       "id": "G",
+       "text": "Few experts believe that a single measure will solve the problem. The most successful cities, they say, are those that combine several approaches and adapt them to local needs. What seems certain is that planning for heat will become as normal for city authorities as planning for floods has long been. Funding remains an uncertainty, since many of the most promising measures benefit the whole community while the costs fall on individual owners or on cash-strapped councils."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 28–32",
+     "instruction": "Reading Passage 3 has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below. Write the correct number, i–viii.",
+     "list": [
+      "i  Coping with heat by addressing inequality among residents",
+      "ii  An inexpensive measure whose benefits are not universal",
+      "iii  Lessons from how buildings were once designed",
+      "iv  Greenery that demands careful management",
+      "v  Water-based approaches and their drawbacks",
+      "vi  The consequences of population growth in cities",
+      "vii  Reducing electricity use in modern offices",
+      "viii  Why governments must take responsibility"
+     ],
+     "options": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii",
+      "viii"
+     ],
+     "tech": "Matching headings: อ่านประโยคแรกและท้ายของแต่ละย่อหน้า สรุปใจความหลักแล้วเทียบ heading. Heading ที่เกิน (vi, vii) มักใช้คำที่โผล่ในย่อหน้า A หรือ E แต่ไม่ครอบคลุมใจความหลัก.",
+     "questions": [
+      {
+       "n": 28,
+       "text": "Paragraph B",
+       "answer": "ii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "One of the simplest and cheapest responses is to change the colour of surfaces"
+        },
+        "how": "B: เปลี่ยนสีพื้นผิว ถูกและง่าย แต่ However … cold climates, glare.",
+        "think": "<b>ii</b> (inexpensive measure + benefits not universal)."
+       }
+      },
+      {
+       "n": 29,
+       "text": "Paragraph C",
+       "answer": "iv",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "Planting them, however, is not straightforward"
+        },
+        "how": "C: ต้นไม้ช่วยลดความร้อน แต่ต้องรดน้ำ รากทำลายท่อ ต้นกล้าตาย → ต้องเลือกพันธุ์.",
+        "think": "<b>iv</b> (greenery = trees; demands careful management)."
+       }
+      },
+      {
+       "n": 30,
+       "text": "Paragraph D",
+       "answer": "v",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "Fountains, ponds and restored streams cool their surroundings"
+        },
+        "how": "D: น้ำ + ข้อเสีย (misting ใช้น้ำมาก, ผลเฉพาะที่).",
+        "think": "<b>v</b> (water-based + drawbacks)."
+       }
+      },
+      {
+       "n": 31,
+       "text": "Paragraph E",
+       "answer": "iii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "Traditional architecture in hot regions often included thick walls, narrow shaded streets and courtyards"
+        },
+        "how": "E: เปรียบสถาปัตยกรรมดั้งเดิมกับกระจกสมัยใหม่ และการนำหลักการเก่ากลับมา.",
+        "think": "<b>iii</b>. กับดัก vii: E เอ่ยเรื่องไฟฟ้า/แอร์ แต่ประเด็นหลักคือการออกแบบ ไม่ใช่การลดการใช้ไฟ."
+       }
+      },
+      {
+       "n": 32,
+       "text": "Paragraph F",
+       "answer": "i",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "some researchers argue that technical solutions will never be enough unless the social dimension is also addressed"
+        },
+        "how": "F: กลุ่มเสี่ยง, cooling centres, check on neighbours = มิติทางสังคม.",
+        "think": "<b>i</b>. กับดัก viii: ย่อหน้า F-G ไม่ได้ว่ารัฐบาลต้องรับผิดชอบ."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 33–36",
+     "instruction": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES / NO / NOT GIVEN.",
+     "choices": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "tech": "Yes/No/NG: ตัดสินจากข้อความ/ความเห็นของผู้เขียนเท่านั้น ไม่ใช้ความรู้ส่วนตัว. ข้อเรียงตามลำดับ: 33 อยู่ A, 34 อยู่ B, 35 อยู่ C, 36 อยู่ D.",
+     "questions": [
+      {
+       "n": 33,
+       "text": "Heatwaves lead to higher mortality among the elderly and the chronically ill.",
+       "answer": "YES",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "deaths among older people and those with existing illnesses rise sharply"
+        },
+        "how": "<b>mortality</b> = deaths, <b>elderly and chronically ill</b> = older people and those with existing illnesses.",
+        "think": "<b>YES</b>."
+       }
+      },
+      {
+       "n": 34,
+       "text": "Reflective roof coatings bring the same advantages wherever they are used.",
+       "answer": "NO",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "reflective surfaces are less beneficial in cold climates"
+        },
+        "how": "<b>the same advantages wherever</b> (extreme) vs. less beneficial in cold climates.",
+        "think": "<b>NO</b>."
+       }
+      },
+      {
+       "n": 35,
+       "text": "Saplings must be watered frequently during their early years.",
+       "answer": "YES",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "they require regular watering in their early life"
+        },
+        "how": "<b>frequently</b> = regular, <b>early years</b> = early life.",
+        "think": "<b>YES</b>."
+       }
+      },
+      {
+       "n": 36,
+       "text": "Misting systems are a more water-efficient option than fountains.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "although they use large amounts of water"
+        },
+        "how": "<b>more water-efficient than fountains</b>. D บอกว่า misting ใช้น้ำมาก แต่ไม่ได้เทียบกับน้ำพุ.",
+        "think": "ไม่มีการเปรียบเทียบ → <b>NOT GIVEN</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "title": "Questions 37–40",
+     "instruction": "Complete each sentence with the correct ending, A–F, below. Write the correct letter, A–F.",
+     "list": [
+      "A  they are controversial where water is scarce.",
+      "B  they can retain heat and depend on air conditioning.",
+      "C  the work could be carried out by residents themselves.",
+      "D  their cost is usually met by national governments.",
+      "E  they were able to stay cool without mechanical help.",
+      "F  it would ease demands on existing water supplies."
+     ],
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "tech": "Sentence endings: อ่านครึ่งประโยคแรก หาในบทความ แล้วเลือก ending ที่ทำให้ประโยคเต็ม \"ตรงความหมายกับ passage และถูกไวยากรณ์\". ending ที่เกิน (C, D) ไม่มีใน passage.",
+     "questions": [
+      {
+       "n": 37,
+       "text": "Because misting systems use large quantities of water,",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "they use large amounts of water and are therefore controversial in regions affected by drought"
+        },
+        "how": "<b>large quantities of water</b>.",
+        "think": "controversial in regions affected by drought = controversial where water is scarce → <b>A</b>."
+       }
+      },
+      {
+       "n": 38,
+       "text": "If engineers can store winter rainwater for summer use,",
+       "answer": "F",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "which would reduce the pressure on supplies"
+        },
+        "how": "<b>store winter rainwater</b> = collect rainwater in winter.",
+        "think": "reduce the pressure on supplies = ease demands on existing water supplies → <b>F</b>."
+       }
+      },
+      {
+       "n": 39,
+       "text": "Because of their thick walls and courtyards, traditional buildings in hot regions",
+       "answer": "E",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "features which kept interiors cool without the need for machinery"
+        },
+        "how": "<b>thick walls and courtyards</b> ตรงตัว.",
+        "think": "kept interiors cool without machinery = stay cool without mechanical help → <b>E</b>."
+       }
+      },
+      {
+       "n": 40,
+       "text": "Many modern buildings with glass fronts",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "Modern glass-fronted buildings, by contrast, can trap heat and rely heavily on air conditioning"
+        },
+        "how": "<b>glass fronts</b> = glass-fronted.",
+        "think": "can trap heat and rely on air conditioning → <b>B</b>."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "id": "urban-allotment",
+ "kind": "passage",
+ "title": "The Return of the Urban Allotment",
+ "module": "Passage practice",
+ "minutes": 20,
+ "parts": [
+  {
+   "id": "P1",
+   "title": "Passage",
+   "subtitle": "Questions 1–8",
+   "texts": [
+    {
+     "title": "The Return of the Urban Allotment",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "In many cities across Europe and North America, a growing number of residents are applying for small plots of land on which to grow their own fruit and vegetables. Known as allotments, these patches were once regarded as the preserve of retired men in flat caps. Today, waiting lists in some cities stretch beyond five years, and local councils have struggled to keep pace with demand."
+      },
+      {
+       "id": "B",
+       "text": "The modern allotment movement has its roots in the nineteenth century, when industrialisation drew workers into overcrowded towns. Landowners and charitable organisations began renting small strips of ground to labourers so that their families could supplement a meagre diet. The practice reached its peak during the two world wars, when governments actively encouraged citizens to cultivate every available space. After 1945, however, cheaper supermarket produce and changing leisure habits led to a steady decline, and many sites were sold for housing."
+      },
+      {
+       "id": "C",
+       "text": "The recent revival is attributed to several factors. Rising food prices have made home-grown produce attractive, while heightened concern about pesticide use has persuaded some consumers to take control of what they eat. Yet financial motives alone cannot explain the trend. Surveys suggest that most plot-holders cite mental wellbeing as their primary reason for joining. Researchers at one university found that people who gardened for just thirty minutes after a stressful task reported a greater recovery in mood than those who read indoors."
+      },
+      {
+       "id": "D",
+       "text": "The popularity of allotments has nonetheless created tensions. Experienced growers complain that newcomers often abandon their plots after a single season, once they discover how much effort is required. Weeds quickly overrun neglected ground and spread to neighbouring plots, causing disputes. In response, several councils have introduced probationary tenancies, under which new applicants must demonstrate that they are cultivating at least half of their plot within six months or forfeit it."
+      },
+      {
+       "id": "E",
+       "text": "Meanwhile, planners are exploring alternatives for those who remain on waiting lists. Community gardens, where residents share the workload and the harvest, require less individual commitment and take up less space. Rooftop schemes and the temporary use of vacant building sites have also been trialled. Critics warn, however, that such initiatives may distract from the underlying problem, which is that cities continue to sell off green space faster than they create it."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "tfng",
+     "title": "Questions 1–4",
+     "instruction": "Do the following statements agree with the information in the passage? เลือก TRUE / FALSE / NOT GIVEN",
+     "questions": [
+      {
+       "n": 1,
+       "text": "Allotments were originally intended mainly for wealthy landowners.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "began renting small strips of ground to labourers"
+        },
+        "how": "Keyword ในประโยค: <b>originally</b> (แรกเริ่ม → ต้องไปดูประวัติ), <b>intended mainly for</b>, <b>wealthy landowners</b>. คำว่า \"แรกเริ่ม/ประวัติศาสตร์\" ชี้ไปที่ย่อหน้า B (nineteenth century) ไม่ใช่ A ซึ่งพูดถึงปัจจุบัน. ใน B มีประโยค <i>Landowners and charitable organisations began renting small strips of ground to <u>labourers</u></i>",
+        "think": "ถามว่า \"ที่ดินแปลงเล็กนี้ตั้งใจให้ใคร\" → passage ตอบตรงๆ ว่าให้ <b>labourers</b> (คนงานยากจน) เช่า ส่วน landowners เป็นฝ่ายปล่อยเช่า ไม่ใช่ผู้ใช้. ข้อความในโจทย์บอกว่าให้ wealthy landowners → <b>ขัดแย้งกับ passage โดยตรง = FALSE</b>.",
+        "tech": "T/F/NG: ถ้า passage \"ตอบเรื่องที่โจทย์ถาม\" ได้ (ไม่ว่าจะตรงหรือตรงข้าม) ห้ามตอบ NG. NG ใช้เมื่อ passage ไม่พูดถึงประเด็นนั้นเลยเท่านั้น. ระวังกับดัก: เห็นคำว่า landowners ในทั้งสองที่ แต่ role ตรงข้ามกัน.",
+        "trap": {
+         "answer": "NOT GIVEN",
+         "why": "น่าจะคิดว่า \"wealthy\" ไม่ได้ถูกเขียนไว้ใน passage เลยตอบ NG. แต่ประเด็นของประโยคคือ <i>allotments สร้างมาเพื่อใคร</i> ซึ่ง passage ตอบไว้แล้วว่าเพื่อ labourers. คำว่า wealthy ไม่ต้องมีในบทความก็ได้ เพราะเนื้อความรวม (landowners = ผู้ให้เช่า) ขัดกับโจทย์อยู่ดี. ก่อนตอบ NG ถามตัวเองเสมอว่า \"passage พูดเรื่องนี้ไหม?\" ถ้าพูด → T หรือ F."
+        }
+       }
+      },
+      {
+       "n": 2,
+       "text": "Allotment use was at its highest during wartime.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "The practice reached its peak during the two world wars"
+        },
+        "how": "Keyword: <b>highest</b>, <b>wartime</b>. เดา synonym ก่อน: highest → peak / maximum / greatest; wartime → world wars / the war. ข้อ 2 อยู่ต่อจากข้อ 1 ในบทความ (T/F/NG เรียงตามลำดับ) จึงอ่านต่อจากย่อหน้า B ได้เลย → เจอ <i>reached its peak during the two world wars</i>",
+        "think": "highest = peak, wartime = the two world wars. ความหมายเดียวกันทุกส่วน → <b>TRUE</b>. ไม่ต้องกังวลที่ passage พูดเยอะกว่า (รัฐบาลสนับสนุน) เพราะแค่ไม่ขัดและตรงใจความหลักก็พอ.",
+        "tech": "Paraphrase: IELTS แทบไม่ใช้คำเดิมในโจทย์. ฝึกเดา synonym ก่อนอ่าน แล้ว \"ไล่หาความหมาย\" ไม่ใช่ \"ไล่หาตัวอักษร\"."
+       }
+      },
+      {
+       "n": 3,
+       "text": "Most plot-holders say saving money is their main reason for gardening.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "most plot-holders cite mental wellbeing as their primary reason for joining"
+        },
+        "how": "Keyword: <b>Most plot-holders</b> (ตรงๆ ใน passage!), <b>saving money</b> (= financial motives / food prices), <b>main reason</b> (= primary reason). คำว่า plot-holders โผล่ในย่อหน้า C และอยู่ต่อจากข้อ 2 ลำดับ B → C ถูกต้อง",
+        "think": "C บอกว่า Rising food prices เป็นปัจจัยหนึ่ง แต่ต่อด้วย <i>Yet financial motives alone cannot explain the trend</i> และ <i>most plot-holders cite <u>mental wellbeing</u> as their primary reason</i>. เหตุผลหลักคือสุขภาพจิต ไม่ใช่เงิน → ขัดกับโจทย์ = <b>FALSE</b>.",
+        "tech": "สังเกตคำเชื่อม <b>Yet / However / But</b> — ข้อมูลสำคัญของ T/F มักอยู่หลังคำเหล่านี้. และอย่าหยุดอ่านเมื่อเจอส่วนที่ \"ตรง\" (food prices) ให้อ่านต่อทั้งประโยคและประโยคถัดไป."
+       }
+      },
+      {
+       "n": 4,
+       "text": "Councils have built new allotment sites in every city with a waiting list.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "local councils have struggled to keep pace with demand"
+        },
+        "how": "Keyword: <b>Councils</b>, <b>built new sites</b>, <b>every city</b> (extreme word!), <b>waiting list</b>. ค้นคำว่า councils → เจอ A (struggled to keep pace with demand), D (introduced probationary tenancies), และ E (planners explore alternatives).",
+        "think": "ถามว่า \"สภาเมืองสร้างพื้นที่ใหม่ในทุกเมืองหรือไม่\" → ไม่มีประโยคไหนบอกว่ามีการสร้างพื้นที่ใหม่เลย มีแค่ออกกฎ (D) และ \"ศึกษาทางเลือก\" (E). \"struggled to keep pace with demand\" ก็ไม่ได้แปลว่าไม่ได้สร้าง จึง <b>ไม่ขัด</b> และ <b>ไม่ยืนยัน</b> = <b>NOT GIVEN</b>.",
+        "tech": "คำ extreme (every, all, only, never, always) ทำให้ประโยคยืนยันยากมาก. ถ้า passage ไม่พูดถึงการ \"สร้าง\" และไม่ได้พูดว่า \"ไม่สร้าง\" → NG. ทดสอบ: ชี้ประโยคหลักฐานไม่ได้ทั้งฝั่งจริงและฝั่งเท็จ = NG."
+       }
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "title": "Questions 5–8",
+     "instruction": "Which paragraph contains the following information? เลือกย่อหน้า A–E (ย่อหน้าเดียวกันอาจถูกใช้ซ้ำได้ ถ้าโจทย์ไม่ห้าม)",
+     "questions": [
+      {
+       "n": 5,
+       "text": "A description of a rule intended to prevent plots going unused",
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "several councils have introduced probationary tenancies, under which new applicants must demonstrate that they are cultivating at least half of their plot within six months or forfeit it"
+        },
+        "how": "ข้อ Matching <b>ไม่เรียงลำดับ</b>. Keyword คือ <b>rule</b> (= regulation / policy / must / requirement) + <b>plots going unused</b> (= abandon / neglected / vacant). ใน D มีทั้ง abandon their plots, neglected ground และ <i>probationary tenancies … must demonstrate … or forfeit it</i>",
+        "think": "ต้องเจอ \"กฎ\" + \"เพื่อกันที่ว่างเปล่า\". D คือ rule ชัดเจน (ต้องทำอย่างน้อยครึ่งแปลงใน 6 เดือน ไม่งั้นเสียสิทธิ์) และเป้าหมายคือไม่ให้ plot ถูกทิ้ง → <b>D</b>.",
+        "tech": "Matching: จับ \"ชนิดของข้อมูล\" (rule / reason / warning / description) ไปพร้อมกับหัวข้อ. หนึ่งย่อหน้าอาจมีคำคล้ายหลายที่ ให้ตรวจว่า <b>ทั้งสองส่วนของโจทย์</b> ครบ.",
+        "trap": {
+         "answer": "E",
+         "why": "E มีคำว่า <i>vacant</i> building sites ซึ่งคล้าย \"unused\" มาก เป็นกับดัก (same-word trap). แต่ E พูดถึงทางเลือกให้คนที่อยู่ใน waiting list ไม่ใช่ \"กฎ\" ที่ป้องกันที่ถูกทิ้ง. เช็กเสมอว่า <b>ชนิดข้อมูล</b> ตรงไหม: โจทย์ขอ \"a rule\" → ต้องมีกฎ/ข้อบังคับ ซึ่งมีแค่ใน D."
+        }
+       }
+      },
+      {
+       "n": 6,
+       "text": "A reason why some people avoid chemicals in their food",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "heightened concern about pesticide use has persuaded some consumers to take control of what they eat"
+        },
+        "how": "Keyword: <b>chemicals</b> → synonym ที่เจาะจงกว่า: pesticide(s). <b>avoid … in their food</b> → take control of what they eat. ค้นหา pesticide ก็เจอใน C ทันที",
+        "think": "ชนิดข้อมูลคือ \"เหตุผล\" (a reason why) และ C เขียนเหตุผลว่า concern about pesticide use ทำให้ผู้บริโภคเลือกกินเอง → <b>C</b>.",
+        "tech": "โจทย์มักใช้คำ \"กว้าง\" (chemicals) แทนคำ \"เจาะจง\" ใน passage (pesticide). ฝึกเดาทั้งสองทิศทาง: กว้าง ⇄ เจาะจง."
+       }
+      },
+      {
+       "n": 7,
+       "text": "A warning that other solutions might not address the real issue",
+       "answer": "E",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "Critics warn, however, that such initiatives may distract from the underlying problem"
+        },
+        "how": "Keyword: <b>warning</b> (= warn / caution / critics say), <b>other solutions</b> (= alternatives / initiatives / schemes), <b>real issue</b> (= underlying problem). ค้นคำ warn/critics → E: <i>Critics warn, however, that such initiatives may distract from the underlying problem</i>",
+        "think": "ทุกส่วนตรง: ผู้วิจารณ์เตือนว่าทางเลือกอื่น (community gardens, rooftop) อาจเบี่ยงเบนจากปัญหาแท้จริง (เมืองขายพื้นที่สีเขียวเร็วกว่าสร้าง) → <b>E</b>.",
+        "tech": "ระวังคำเชื่อมที่ทำให้ตาลาย: <i>however</i> ใน B ไม่เกี่ยวกับ warning. อย่าเลือกเพียงเพราะเห็น however; ให้ดู <b>เนื้อหา</b> ว่าเป็นการ \"เตือน\" จริงไหม.",
+        "trap": {
+         "answer": "B",
+         "why": "B มี <i>After 1945, however, …</i> ที่ใช้ however เหมือนกัน แต่เนื้อหาเป็นประวัติการลดลง ไม่ใช่การเตือนเรื่องทางออกอื่น และไม่มีคำว่า solutions/alternatives เลย. กับดักนี้คือ \"เห็นคำเชื่อมคุ้นๆ แล้วเดา\" ให้เปลี่ยนเป็นหาคำที่เทียบเท่า warning (critics warn) แทน."
+        }
+       }
+      },
+      {
+       "n": 8,
+       "text": "A reference to the decline in popularity after 1945",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "After 1945, however, cheaper supermarket produce and changing leisure habits led to a steady decline"
+        },
+        "how": "ข้อนี้ง่ายสุด: ตัวเลข/ปี <b>1945</b> เป็น keyword ที่ค้นเจอทันที (ตัวเลข ชื่อเฉพาะ เป็นจุดเริ่มที่เร็วที่สุด). เจอใน B: <i>After 1945 … led to a steady decline</i>",
+        "think": "decline in popularity = steady decline of allotments, after 1945 ตรงทั้งคู่ → <b>B</b>.",
+        "tech": "เจอ keyword ที่เป็นตัวเลข/ปี/ชื่อเฉพาะ ให้ทำก่อนในชุด Matching เพราะประหยัดเวลา แล้วค่อยกลับไปทำข้อที่เป็นแนวคิดนามธรรม."
+       }
+      }
+     ],
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "writing-1",
+  "title": "Academic Writing Test 1",
+  "module": "Academic",
+  "topics": [
+    "Bar chart: travelling to work",
+    "Essay: remote working and city centres"
+  ],
+  "tasks": [
+    {
+      "title": "Task 1",
+      "minutes": 20,
+      "minWords": 150,
+      "prompt": [
+        "The chart below shows the percentage of workers in one city who used four types of transport to travel to work in 2004, 2014 and 2024."
+      ],
+      "instruction": "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "chart": {
+        "kind": "bar",
+        "title": "Main form of transport to work",
+        "unit": "% of workers",
+        "max": 60,
+        "series": [
+          "2004",
+          "2014",
+          "2024"
+        ],
+        "groups": [
+          {
+            "label": "Car",
+            "values": [
+              54,
+              47,
+              35
+            ]
+          },
+          {
+            "label": "Bus",
+            "values": [
+              24,
+              21,
+              18
+            ]
+          },
+          {
+            "label": "Train",
+            "values": [
+              15,
+              20,
+              26
+            ]
+          },
+          {
+            "label": "Bicycle",
+            "values": [
+              7,
+              12,
+              21
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Task 2",
+      "minutes": 40,
+      "minWords": 250,
+      "prompt": [
+        "In many countries, more people now work from home, and offices in city centres stand empty. Some people think these buildings should be turned into housing. Others believe they should be kept for business.",
+        "Discuss both these views and give your own opinion."
+      ],
+      "instruction": "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+    }
+  ]
+}

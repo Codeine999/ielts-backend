@@ -1,0 +1,21 @@
+# โหมดพัฒนาของเว็บ: next dev ใน container และ mount ซอร์ส ../ielts-web เข้าไป แก้ไฟล์แล้วหน้าเว็บรีโหลดเอง
+#
+#   docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build web
+#
+# พอร์ตยังเป็น WEB_PORT (ค่าเริ่มต้น 3000) เหมือนเดิม
+# ถ้าเปลี่ยน dependencies (package.json / bun.lock) ให้รันด้วย --build -V เพื่อสร้าง node_modules ใหม่ใน volume
+# บน Docker Desktop (macOS/Windows) ถ้า hot reload ไม่ทำงาน ให้เพิ่ม WATCHPACK_POLLING: "true" ใต้ environment ของ web
+name: ielts
+
+services:
+  web:
+    # ชื่อ image แยกจาก production กัน `docker compose up` แบบไม่ใส่ไฟล์ dev หยิบ image dev ไปรัน
+    image: ielts-web:dev
+    build:
+      context: ../ielts-web
+      dockerfile: Dockerfile.dev
+    volumes:
+      - ../ielts-web:/app
+      # ใช้ node_modules และ .next ของ container เอง ไม่ใช้ของ host (ไบนารี native คนละแพลตฟอร์ม)
+      - /app/node_modules
+      - /app/.next

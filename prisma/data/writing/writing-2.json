@@ -1,0 +1,36 @@
+{
+  "id": "writing-2",
+  "title": "General Training Writing Test 1",
+  "module": "General Training",
+  "topics": [
+    "Letter: a course that was cancelled",
+    "Essay: learning practical skills at school"
+  ],
+  "tasks": [
+    {
+      "title": "Task 1",
+      "minutes": 20,
+      "minWords": 150,
+      "prompt": [
+        "You paid for a weekend photography course at a local college. Two days before it started, the course was cancelled.",
+        "Write a letter to the college manager. In your letter"
+      ],
+      "bullets": [
+        "explain which course you had booked",
+        "describe the problems the cancellation caused",
+        "say what you would like the college to do"
+      ],
+      "instruction": "You do NOT need to write any addresses. Begin your letter as follows: Dear Sir or Madam,"
+    },
+    {
+      "title": "Task 2",
+      "minutes": 40,
+      "minWords": 250,
+      "prompt": [
+        "Some people believe that schools should spend more time teaching practical skills, such as cooking and managing money, and less time on academic subjects.",
+        "To what extent do you agree or disagree?"
+      ],
+      "instruction": "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+    }
+  ]
+}

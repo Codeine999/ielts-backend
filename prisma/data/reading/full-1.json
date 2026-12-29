@@ -1,0 +1,869 @@
+{
+ "id": "full-1",
+ "kind": "full",
+ "title": "General Training Reading Test 1",
+ "module": "General Training",
+ "minutes": 60,
+ "parts": [
+  {
+   "id": "S1",
+   "title": "Section 1",
+   "subtitle": "Questions 1–14",
+   "intro": "Riverside Leisure Centre — Information Sheet. Read the four texts below and answer Questions 1–14.",
+   "texts": [
+    {
+     "title": "Text A · Swim School for Children",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Lessons run in 10-week blocks beginning in January, April and September, with a one-week break at half term in the autumn block only. Classes last 30 minutes and are capped at eight pupils; children in Stages 1 and 2 use the shallow teaching pool, while those at Stage 3 or above are moved to the main pool once the teacher is satisfied that they can cover 10 metres unaided. Places are reserved online or at reception only. Should the centre cancel a session, an additional class is scheduled after the final week of the block. Absences by pupils are not compensated, whether by refund or rescheduling, although families who produce a medical certificate may keep the same place for the next block. Children who finish Stage 6 may apply to the junior squad, which trains twice a week; selection depends on a trial held in the first week of each block, not on the stage alone."
+      }
+     ]
+    },
+    {
+     "title": "Text B · Adult Memberships",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Standard membership (£34 per month) covers unlimited use of the pools and gym in off-peak hours: 9 a.m. to 4 p.m. on weekdays and throughout the weekend. Premium membership (£49) extends this to peak hours and adds group fitness classes and one complimentary guest pass a month. People aged 65 or over, and students able to show a valid card, pay 20 per cent less on either option. All new members pay a £25 joining fee, which is not charged to anyone who signs up in January or September. Membership can be suspended for up to three months on medical grounds, but holiday absences do not qualify. Ending a membership requires one calendar month's notice in writing. A member who pays for twelve months in advance is given two months free."
+      }
+     ]
+    },
+    {
+     "title": "Text C · Hiring a Room",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Three rooms may be hired when no classes are running: the Garden Room (40 seats), the Studio (25) and the Committee Room (12). Registered charities pay half the usual rate. A booking is confirmed only when a deposit of a quarter of the hire fee has been paid, and requests must reach the office at least a fortnight before the event. Hirers may provide their own refreshments, although no alcohol may be brought onto the premises. The cost of repairing any damaged equipment is passed on to the hirer. Rooms must be vacated by the agreed time; every extra quarter of an hour incurs a late charge. Hot drinks can be ordered from the café provided 48 hours' notice is given."
+      }
+     ]
+    },
+    {
+     "title": "Text D · Café and Facilities",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "The café opens at 8 a.m. and closes thirty minutes before the centre itself, offering hot meals, sandwiches and snacks, with vegetarian and allergy-friendly options. Lockers are free, but customers must supply their own padlock (a limited number are on sale at reception). The 60-space car park behind the building is free of charge for up to three hours; beyond that, a fee applies. Cyclists may use the secure store by the main entrance, and showers are available in the changing rooms and in the accessible facilities. Items left behind are held at reception for 28 days and then passed to a charity. Payment in the café is by card only."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 1–6",
+     "instruction": "Which text (A–D) contains the following information? Write the correct letter, A–D. You may use any letter more than once.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "tech": "Matching information ไม่เรียงลำดับ: ขีด keyword ทุกข้อก่อน แล้วสแกนแต่ละ text ทีละ text (มี 4 text สั้นๆ) เจอแล้วจดไว้เลย. ตรวจให้ครบ \"ทุกส่วน\" ของโจทย์ เพราะหลาย text มีเรื่องใกล้เคียง (เช่น B และ C ต่างมีเรื่องลดราคา/คิดเงิน) ต้องดูว่าเรื่องไหนตรงจริง.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "a requirement that visitors provide something to keep their belongings safe",
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 3,
+         "paragraph": 0,
+         "quote": "customers must supply their own padlock"
+        },
+        "how": "ข้อความโจทย์ paraphrase หนัก: <b>something to keep belongings safe</b> = padlock/locker (ไม่มีคำเดียวกับ text). ต้องคิดว่า “ของที่ใช้ล็อกของ” น่าจะเป็นอะไร แล้วค้น locker.",
+        "think": "Text D: lockers ฟรีแต่ <i>customers must supply their own padlock</i> = ต้องนำมาเอง → <b>D</b>."
+       }
+      },
+      {
+       "n": 2,
+       "text": "a reduction in price linked to the age of the customer",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "People aged 65 or over, and students able to show a valid card, pay 20 per cent less"
+        },
+        "how": "<b>reduction in price</b> = pay … less / discount, <b>linked to age</b> = aged 65 or over. Text C มีส่วนลดสำหรับ charities แต่ผูกกับประเภทองค์กร ไม่ใช่อายุ.",
+        "think": "<b>B</b>. (นักเรียนก็ได้ส่วนลด แต่ข้อมูลเรื่อง “อายุ” ครบใน B)"
+       }
+      },
+      {
+       "n": 3,
+       "text": "a restriction on how many children can be taught together",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "Classes last 30 minutes and are capped at eight pupils"
+        },
+        "how": "<b>restriction</b> = capped, <b>children taught together</b> = pupils in a class. Text C มีจำนวนที่นั่งของห้อง แต่เป็นความจุห้อง ไม่ใช่การสอน.",
+        "think": "<b>A</b>."
+       }
+      },
+      {
+       "n": 4,
+       "text": "a period when an initial charge does not have to be paid",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "a £25 joining fee, which is not charged to anyone who signs up in January or September"
+        },
+        "how": "<b>initial charge</b> = joining fee, <b>period</b> = months, <b>does not have to be paid</b> = not charged. Text D: free parking 3 hours เป็นเวลาในหนึ่งวันและไม่ใช่ค่าแรกเข้า.",
+        "think": "<b>B</b>."
+       }
+      },
+      {
+       "n": 5,
+       "text": "a prohibition affecting something visitors might bring with them",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "no alcohol may be brought onto the premises"
+        },
+        "how": "<b>prohibition</b> = no … may; <b>something visitors might bring</b> = brought onto the premises. ไม่มีคำว่า alcohol ในโจทย์เลย ต้องหาประโยคห้าม แล้วดูว่าห้าม “นำเข้า” อะไร.",
+        "think": "<b>C</b> (Text D มี “must supply their own padlock” แต่เป็นข้อบังคับให้นำมา ไม่ใช่ข้อห้าม)"
+       }
+      },
+      {
+       "n": 6,
+       "text": "the length of time before unclaimed property is passed on to someone else",
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 3,
+         "paragraph": 0,
+         "quote": "Items left behind are held at reception for 28 days and then passed to a charity"
+        },
+        "how": "<b>unclaimed property</b> = items left behind, <b>passed on</b> = passed to a charity, <b>length of time</b> = 28 days.",
+        "think": "<b>D</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 7–10",
+     "instruction": "Do the following statements agree with the information given in Texts A and B? Write TRUE / FALSE / NOT GIVEN.",
+     "tech": "T/F/NG: เรียงตามลำดับ (ข้อ 7–8 อยู่ Text A, ข้อ 9–10 อยู่ Text B). ถามตัวเองก่อนว่า \"passage พูดเรื่องนี้ไหม\" ถ้าพูดแล้วเหมือน = TRUE ขัด = FALSE ถ้าไม่พูด = NOT GIVEN.",
+     "questions": [
+      {
+       "n": 7,
+       "text": "Families can secure a lesson place by contacting the centre by telephone.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "Places are reserved online or at reception only"
+        },
+        "how": "<b>secure a place</b> = reserved, <b>by telephone</b>. ใน A: <i>online or at reception only</i>.",
+        "think": "ไม่มีโทรศัพท์ในรายการ และ “only” ปิดตัวเลือกอื่น → <b>FALSE</b>."
+       }
+      },
+      {
+       "n": 8,
+       "text": "A child's place in the junior squad depends solely on completing Stage 6.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "selection depends on a trial held in the first week of each block, not on the stage alone"
+        },
+        "how": "<b>junior squad</b>, <b>depends solely on</b> (extreme). ใน A ท้ายย่อหน้า: finish Stage 6 แค่ “may apply” และมี trial.",
+        "think": "จบ Stage 6 เป็นเงื่อนไขสมัคร ไม่ใช่เงื่อนไขเดียว → ขัดกับ “solely” → <b>FALSE</b>. (กับดัก: ประโยคแรกพูดถึง Stage 6 ตรงกับโจทย์)"
+       }
+      },
+      {
+       "n": 9,
+       "text": "Premium members can bring a guest to the centre once a month at no extra cost.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "adds group fitness classes and one complimentary guest pass a month"
+        },
+        "how": "<b>bring a guest</b> = guest pass, <b>once a month</b>, <b>no extra cost</b> = complimentary.",
+        "think": "complimentary = no extra cost; a month = once a month → <b>TRUE</b>."
+       }
+      },
+      {
+       "n": 10,
+       "text": "Members who suspend their membership pay a reduced fee during the suspension.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 0,
+         "quote": "Membership can be suspended for up to three months on medical grounds"
+        },
+        "how": "<b>suspend</b>, <b>reduced fee</b>. ใน B มีเรื่อง suspended แต่พูดแค่เหตุผล (medical) และระยะเวลา.",
+        "think": "ไม่มีข้อมูลว่าระหว่างพักสมาชิกต้องจ่ายเท่าไร → <b>NOT GIVEN</b>. (กับดัก: “two months free” และ “20 per cent less” เป็นส่วนลดคนละเรื่อง)"
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 11–14",
+     "instruction": "Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the texts for each answer.",
+     "tech": "เติมคำ: ดูไวยากรณ์รอบช่องว่าง คัดคำจาก text ตรงตัว ไม่เกินที่กำหนด. คำตอบเรียงตามลำดับ (11–12 อยู่ Text C, 13–14 อยู่ Text D).",
+     "questions": [
+      {
+       "n": 11,
+       "text": "A booking is only secured once ___ of the hire fee has been paid in advance.",
+       "answer": [
+        "a quarter",
+        "quarter",
+        "25%",
+        "25 per cent"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "a deposit of a quarter of the hire fee"
+        },
+        "how": "ใน C ตัวเลขถูกเขียนเป็นคำ ไม่ใช่ 25%. <b>secured</b> = confirmed, <b>paid in advance</b> = deposit.",
+        "think": "<b>a quarter</b> (หรือ 25%) — ต้องแปลงสัดส่วนที่เป็นคำให้เป็นคำตอบ"
+       }
+      },
+      {
+       "n": 12,
+       "text": "Hirers are charged for the repair of any ___ they damage.",
+       "answer": "equipment",
+       "teach": {
+        "evidence": {
+         "text": 2,
+         "paragraph": 0,
+         "quote": "The cost of repairing any damaged equipment is passed on to the hirer"
+        },
+        "how": "<b>charged for the repair</b> = cost of repairing … passed on, <b>damage</b>.",
+        "think": "<b>equipment</b>."
+       }
+      },
+      {
+       "n": 13,
+       "text": "Parking behind the centre costs nothing for up to ___.",
+       "answer": [
+        "three hours",
+        "3 hours"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 3,
+         "paragraph": 0,
+         "quote": "free of charge for up to three hours"
+        },
+        "how": "<b>costs nothing</b> = free of charge, <b>parking behind the centre</b> = car park behind the building.",
+        "think": "<b>three hours</b> (ไม่ใช่ 60 spaces หรือ thirty minutes ในตอนปิดคาเฟ่)"
+       }
+      },
+      {
+       "n": 14,
+       "text": "Items left behind at the centre are kept at reception for ___ before being donated.",
+       "answer": [
+        "28 days",
+        "28"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 3,
+         "paragraph": 0,
+         "quote": "held at reception for 28 days"
+        },
+        "how": "<b>kept</b> = held, <b>donated</b> = passed to a charity.",
+        "think": "<b>28 days</b>."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "title": "Section 2",
+   "subtitle": "Questions 15–27",
+   "texts": [
+    {
+     "title": "Text 1 · Induction at Brightway Logistics",
+     "note": "Questions 15–20 refer to this text.",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "New employees at Brightway Logistics begin their first week with a structured induction programme rather than going straight onto the warehouse floor. The programme is designed to ensure that every recruit, whatever their previous experience, understands the company's procedures and feels confident about asking for help. On the first morning, recruits meet their line manager and are shown around the site, including the loading bays, the staff canteen and the designated areas for breaks. Recruits are also given a printed handbook, which summarises the main rules and lists the names of key contacts in each department."
+      },
+      {
+       "id": "B",
+       "text": "Health and safety training takes up most of the first two days. Recruits learn how to lift heavy items correctly, how to operate hand-held scanners and how to move safely around forklift trucks, which are responsible for the majority of accidents in the industry. A short written test follows, and those who do not pass it must repeat the session before they are allowed to work unsupervised. Protective footwear is supplied free of charge, but employees are expected to replace it at their own cost if it is lost. Staff who work with chilled or frozen goods also receive instruction on the correct use of thermal clothing."
+      },
+      {
+       "id": "C",
+       "text": "From the third day, each recruit is paired with a mentor, an experienced colleague who works the same shift. Mentors are not supervisors; their role is to answer practical questions, demonstrate the best ways of completing routine tasks and offer informal feedback. Most mentors volunteer for the role, and the company recognises their contribution through additional paid leave rather than a pay rise."
+      },
+      {
+       "id": "D",
+       "text": "Recruits are assessed after four weeks, when their line manager reviews attendance, accuracy and teamwork. A small number of employees are found to need extra support, which may take the form of further training or a temporary move to a less demanding area of the warehouse. Dismissal at this stage is rare and is considered only if serious problems continue after support has been provided."
+      },
+      {
+       "id": "E",
+       "text": "Pay is calculated hourly, with a higher rate for evening and weekend shifts. Staff who complete the probation period of three months receive a modest increase and become eligible for the company pension scheme. Overtime is offered when demand is high, but it is always voluntary, and no employee may work more than 48 hours in a week unless they have signed a written agreement. Wages are paid on the last Friday of each month."
+      },
+      {
+       "id": "F",
+       "text": "Brightway encourages employees to develop their careers within the company. Those who wish to become team leaders can apply for a supervisor's course after six months, and the company will fund evening classes in subjects such as accounting and computing. In a recent survey, more than a third of the company's managers said that they had begun their careers as warehouse operatives."
+      }
+     ]
+    },
+    {
+     "title": "Text 2 · Staff Wellbeing and Absence Policy",
+     "note": "Questions 21–27 refer to this text.",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "Brightway Logistics recognises that the health of its workforce is essential to the safe and efficient running of its depots. This policy sets out the support available to employees and the responsibilities of both staff and managers when illness or personal difficulties affect attendance. Copies of the policy are also available from the human resources office and on the staff intranet."
+      },
+      {
+       "id": "B",
+       "text": "Employees who are unable to attend work must telephone their line manager at least one hour before the start of their shift, unless the illness is severe enough to make this impossible. Messages sent by text or email are not accepted for the first day of absence. After three days, a medical certificate must be provided, although the company may waive this requirement in exceptional circumstances."
+      },
+      {
+       "id": "C",
+       "text": "Following any absence of five days or more, employees will be invited to a return-to-work meeting, which is not a disciplinary procedure. Its purpose is to establish whether the employee is fit to resume normal duties and whether any adjustments, such as reduced lifting or a gradual increase in hours, would assist recovery. Such adjustments are normally reviewed after two weeks. Employees whose absences become frequent may be referred to an occupational health adviser, whose recommendations are confidential and are shared with managers only with the employee's consent."
+      },
+      {
+       "id": "D",
+       "text": "The company also offers a free and confidential counselling service, available by phone around the clock, for employees experiencing stress, debt or family problems. Use of this service is not recorded in personnel files. In addition, each depot has a trained mental health first aider on every shift, who can listen to colleagues and direct them to further help. Staff are reminded that asking for help early is regarded as a sign of responsibility rather than weakness."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 15–20",
+     "instruction": "Text 1 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix. There are more headings than paragraphs, so you will not use them all.",
+     "list": [
+      "i  Opportunities that extend beyond the warehouse floor",
+      "ii  Guidance from a colleague who is not a manager",
+      "iii  An evaluation designed to help rather than to penalise",
+      "iv  Payment arrangements and limits on working time",
+      "v  A structured introduction instead of immediate duties",
+      "vi  Procedures for dealing with employee complaints",
+      "vii  Instruction in avoiding dangerous situations",
+      "viii  Equipment and clothing supplied by the employer",
+      "ix  Recruiting people with no relevant background"
+     ],
+     "options": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii",
+      "viii",
+      "ix"
+     ],
+     "tech": "Matching headings: อ่านประโยคแรก-ท้ายของแต่ละย่อหน้า สรุปเป็นคำสั้นๆ แล้วเลือก heading ที่ครอบคลุม \"ใจความหลักทั้งย่อหน้า\". Heading ที่เกิน (vi, viii, ix) มักใช้คำคุ้นๆ จากย่อหน้า (footwear, ...) แต่ขอบเขตแคบหรือไม่มีเนื้อหารองรับ.",
+     "questions": [
+      {
+       "n": 15,
+       "text": "Paragraph A",
+       "answer": "v",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "begin their first week with a structured induction programme rather than going straight onto the warehouse floor"
+        },
+        "how": "ประโยคแรกของ A: <i>structured induction programme rather than going straight onto the warehouse floor</i> = โครงสร้างปฐมนิเทศ แทนที่จะทำงานทันที.",
+        "think": "<b>v</b>. กับดัก ix: A มี “whatever their previous experience” แต่ไม่ได้พูดเรื่องการรับสมัครคนไม่มีประสบการณ์เป็นหัวข้อหลัก."
+       }
+      },
+      {
+       "n": 16,
+       "text": "Paragraph B",
+       "answer": "vii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "how to move safely around forklift trucks, which are responsible for the majority of accidents in the industry"
+        },
+        "how": "B: lifting, scanners, forklift, safe movement, written test. ใจความ = ฝึกให้หลีกเลี่ยงอันตราย.",
+        "think": "<b>vii</b>. กับดัก viii: B มีประโยค “Protective footwear is supplied” แต่เป็นรายละเอียดเดียว ไม่ใช่ใจความหลัก."
+       }
+      },
+      {
+       "n": 17,
+       "text": "Paragraph C",
+       "answer": "ii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "Mentors are not supervisors"
+        },
+        "how": "C: mentor, experienced colleague, <i>not supervisors</i>.",
+        "think": "<b>ii</b> (a colleague who is not a manager = mentors are not supervisors)."
+       }
+      },
+      {
+       "n": 18,
+       "text": "Paragraph D",
+       "answer": "iii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "A small number of employees are found to need extra support"
+        },
+        "how": "D: review after four weeks, ถ้าพบปัญหาจะให้ extra support ไม่ใช่ไล่ออก.",
+        "think": "<b>iii</b> (help rather than penalise = support first, dismissal rare)."
+       }
+      },
+      {
+       "n": 19,
+       "text": "Paragraph E",
+       "answer": "iv",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "Pay is calculated hourly, with a higher rate for evening and weekend shifts"
+        },
+        "how": "E: hourly pay, shift rates, probation increase, overtime, 48-hour limit.",
+        "think": "<b>iv</b> (payment arrangements + limits on working time = 48 hours)."
+       }
+      },
+      {
+       "n": 20,
+       "text": "Paragraph F",
+       "answer": "i",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "Those who wish to become team leaders can apply for a supervisor's course after six months"
+        },
+        "how": "F: team leaders, funded evening classes, managers started as operatives.",
+        "think": "<b>i</b> (beyond the warehouse floor = progression to supervisor/manager)."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 21–23",
+     "instruction": "Do the following statements agree with the information given in Text 2? Write TRUE / FALSE / NOT GIVEN.",
+     "tech": "ข้อ T/F/NG เรียงลำดับตามย่อหน้า: 21 อยู่ B, 22–23 อยู่ C. ระวังคำ extreme และ quantifier (most, always, any).",
+     "questions": [
+      {
+       "n": 21,
+       "text": "An employee whose illness prevents them making a call is still required to contact their manager an hour before the shift.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "unless the illness is severe enough to make this impossible"
+        },
+        "how": "<b>prevents them making a call</b> = illness severe enough to make this impossible. ดู “unless” ใน B.",
+        "think": "ข้อยกเว้นตรงกันข้ามกับโจทย์ → <b>FALSE</b>."
+       }
+      },
+      {
+       "n": 22,
+       "text": "The company may sometimes dispense with the requirement for a medical certificate.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 1,
+         "quote": "although the company may waive this requirement in exceptional circumstances"
+        },
+        "how": "<b>dispense with</b> = waive, <b>sometimes</b> = in exceptional circumstances.",
+        "think": "<b>TRUE</b>."
+       }
+      },
+      {
+       "n": 23,
+       "text": "Employees returning after a long absence are normally moved to a different department.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "whether any adjustments, such as reduced lifting or a gradual increase in hours, would assist recovery"
+        },
+        "how": "<b>moved to a different department</b>. C พูดถึง adjustments (ลดการยก เพิ่มชั่วโมงทีละน้อย) แต่ไม่ใช่การย้ายแผนก.",
+        "think": "ไม่มีข้อมูลเรื่องย้ายแผนกใน Text 2 (การย้ายไปส่วนที่เบากว่าอยู่ใน Text 1 และเป็นเรื่องหลัง 4 สัปดาห์แรก) → <b>NOT GIVEN</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 24–27",
+     "instruction": "Complete the summary below. Choose NO MORE THAN TWO WORDS from Text 2 for each answer.",
+     "tech": "Summary completion: ประโยคสรุปเรียงตามลำดับของข้อความ. เดาชนิดคำจากไวยากรณ์ แล้วค้นด้วย keyword รอบช่องว่าง.",
+     "questions": [
+      {
+       "n": 24,
+       "text": "Staff returning after a long illness may be given temporary ___, for instance a phased increase in hours, which are generally reassessed after a fortnight.",
+       "answer": "adjustments",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 2,
+         "quote": "whether any adjustments, such as reduced lifting or a gradual increase in hours"
+        },
+        "how": "<b>phased increase in hours</b> = gradual increase in hours; <b>fortnight</b> = two weeks.",
+        "think": "<b>adjustments</b>."
+       }
+      },
+      {
+       "n": 25,
+       "text": "Employees under pressure from stress or money worries can use a confidential ___ service by phone at any hour.",
+       "answer": [
+        "counselling",
+        "counseling"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "a free and confidential counselling service, available by phone around the clock"
+        },
+        "how": "<b>any hour</b> = around the clock, <b>money worries</b> = debt.",
+        "think": "<b>counselling</b> (สะกดแบบ US ก็ยอมรับ)."
+       }
+      },
+      {
+       "n": 26,
+       "text": "Contacting this service leaves no trace in employees' ___.",
+       "answer": "personnel files",
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "Use of this service is not recorded in personnel files"
+        },
+        "how": "<b>leaves no trace in</b> = not recorded in.",
+        "think": "<b>personnel files</b>."
+       }
+      },
+      {
+       "n": 27,
+       "text": "A trained mental health ___ is on duty during every shift at each depot.",
+       "answer": [
+        "first aider",
+        "first-aider"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 1,
+         "paragraph": 3,
+         "quote": "each depot has a trained mental health first aider on every shift"
+        },
+        "how": "<b>on duty</b> = has … on every shift.",
+        "think": "<b>first aider</b>."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "title": "Section 3",
+   "subtitle": "Questions 28–40",
+   "texts": [
+    {
+     "title": "Rethinking the High Street",
+     "note": "You should spend about 20 minutes on Questions 28–40, which are based on the reading passage below.",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "For much of the twentieth century, the high street was the commercial heart of almost every British town. Butchers, bakers and drapers lined the pavements, and a trip to the shops was both a chore and a social occasion. From the 1980s, however, large out-of-town shopping centres began to draw customers away, and a generation later the growth of online retail dealt a second blow. By the late 2010s, one in seven shops in some regions stood empty, and commentators were routinely predicting the death of the traditional town centre. Closures were not confined to small independent traders: several well-known department stores and national chains collapsed within a few years of one another, leaving large gaps in the centres of otherwise prosperous towns."
+      },
+      {
+       "id": "B",
+       "text": "Yet the decline has not been uniform. Research by a retail consultancy found that towns with a distinctive identity, such as historic market towns or those with a strong independent food scene, lost far fewer shops than others. What mattered, the researchers concluded, was not the size of the town but the extent to which it offered something that could not be bought on a screen: a sense of place, face-to-face service and a reason to linger. Towns that relied on identical chain stores offering the same goods at the same prices proved the most vulnerable. The study also noted that the towns which fared best tended to have many residents living within walking distance of the centre, so that shops and cafés could count on regular custom throughout the week."
+      },
+      {
+       "id": "C",
+       "text": "Local authorities have responded in varied ways. Some have bought empty buildings and converted them into workspaces, libraries or health centres, reasoning that such uses bring people into the area at times when shops are closed. Others have reduced parking charges or banned traffic from key streets, although the evidence for these measures is mixed. A study of twelve pedestrianised centres found that footfall rose in seven, but fell in the remaining five, where residents without cars found it harder to reach the shops. Council leaders now stress that there is no single remedy, and that each town must work out what it is for. Many councils have also found that such projects are expensive and that their benefits may take years to become visible, which makes it difficult to persuade residents that public money is being well spent."
+      },
+      {
+       "id": "D",
+       "text": "One approach that has attracted attention is the \"meanwhile use\" of vacant premises. Rather than leaving a shop empty for years while a landlord awaits a better offer, the property is lent for a short period to a start-up business, an artist or a community group, often for a minimal rent. Supporters claim that this keeps streets lively and gives new enterprises a chance to prove themselves at low risk. Some landlords, though, are reluctant, fearing that temporary tenants will be hard to remove or will lower the perceived value of the building. In several towns the scheme has led to permanent arrangements, with a number of temporary shops eventually signing long leases of their own."
+      },
+      {
+       "id": "E",
+       "text": "Another feature of successful centres is the growth of what planners call the \"experience economy\". Cafés, climbing walls, cooking classes and repair workshops all draw visitors who might otherwise stay at home, and these businesses are far less easy to replicate online. Several towns have also revived traditional markets, adding evening events and street food stalls. A retail analyst has pointed out that this shift involves a change in the very purpose of shopping, which is increasingly regarded as a leisure activity rather than a way of acquiring necessities. Developers have taken note, and a growing number of new shopping developments now devote more floor space to restaurants and leisure facilities than to traditional retail."
+      },
+      {
+       "id": "F",
+       "text": "Critics warn that the picture is less hopeful than it appears. Many of the new businesses are small, with few employees and low profit margins, and a significant proportion close within three years. There is also concern that the focus on leisure favours those with disposable income and leaves out older residents and families on low incomes, for whom the loss of affordable everyday shops remains a real hardship. Others argue that public money would be better spent on improving public transport and housing than on subsidising shopfronts. Even where new ventures survive, the jobs they create are often part-time and poorly paid, which limits the contribution they can make to the local economy."
+      },
+      {
+       "id": "G",
+       "text": "Whatever the answer, it seems unlikely that the high street will return to its former role. Retail experts suggest that the number of shops needed will continue to shrink, and that the most successful centres will be those that combine shopping with housing, work, services and culture. The question for planners is how to manage the transition so that the places which emerge belong to the people who live there, rather than to the few investors who can afford to buy them. Some planners go further and suggest that the very idea of a single central high street may need to give way to a network of smaller neighbourhood centres."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 28–31",
+     "instruction": "Reading Passage 3 has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "tech": "Matching information: ไม่เรียงลำดับ ทำข้อที่ keyword ชัดก่อน. จับ \"ชนิดข้อมูล\" (an example, a reason, a comparison, a statement about) ให้ตรง และต้องครบทุกส่วนของโจทย์.",
+     "questions": [
+      {
+       "n": 28,
+       "text": "an instance of a policy producing inconsistent outcomes in different places",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "footfall rose in seven, but fell in the remaining five"
+        },
+        "how": "<b>policy</b> = measures (parking, traffic bans), <b>inconsistent outcomes</b> = rose in seven but fell in five.",
+        "think": "<b>C</b>."
+       }
+      },
+      {
+       "n": 29,
+       "text": "an explanation of why people who own buildings may resist a proposed solution",
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "Some landlords, though, are reluctant, fearing that temporary tenants will be hard to remove"
+        },
+        "how": "<b>people who own buildings</b> = landlords, <b>resist</b> = reluctant, <b>explanation</b> = fearing.",
+        "think": "<b>D</b>."
+       }
+      },
+      {
+       "n": 30,
+       "text": "a contrast between the fortunes of two categories of town",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "Towns that relied on identical chain stores"
+        },
+        "how": "<b>fortunes</b> = lost fewer/most vulnerable, <b>two categories</b> = distinctive identity vs chain-store towns.",
+        "think": "<b>B</b>."
+       }
+      },
+      {
+       "n": 31,
+       "text": "a claim about how long recently established enterprises tend to last",
+       "answer": "F",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "a significant proportion close within three years"
+        },
+        "how": "<b>how long … last</b> = close within three years, <b>recently established enterprises</b> = new businesses.",
+        "think": "<b>F</b>."
+       }
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "title": "Questions 32–35",
+     "instruction": "Choose the correct letter, A, B, C or D.",
+     "tech": "MCQ: อ่านคำถามก่อน ทำ keyword แล้วหาในย่อหน้าที่ระบุ ตัดตัวเลือกที่ \"ตรงข้าม / เกินจริง / ไม่ได้พูดถึง\" ด้วยปุ่ม ✗. ตัวเลือกผิดมักหยิบคำจาก passage มาใช้แต่ความหมายเปลี่ยน.",
+     "questions": [
+      {
+       "n": 32,
+       "text": "What does the writer suggest about the effect of online retail on town centres?",
+       "answer": "C",
+       "options": [
+        "It caused more closures than any other factor.",
+        "It was the first major challenge that they faced.",
+        "It added to difficulties that already existed.",
+        "It affected only towns with out-of-town centres."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "the growth of online retail dealt a second blow"
+        },
+        "how": "<b>online retail</b> → A. สำคัญคือคำว่า “second blow”.",
+        "think": "C ✓ (เป็นการซ้ำเติมปัญหาที่มีอยู่แล้ว = second blow). A ไม่มีข้อมูลว่าเป็นสาเหตุอันดับหนึ่ง. B ผิด: ผลกระทบแรกคือ out-of-town centres. D ไม่มีข้อมูล."
+       }
+      },
+      {
+       "n": 33,
+       "text": "What conclusion did the consultancy draw about towns that suffered fewer closures?",
+       "answer": "D",
+       "options": [
+        "They had received more public funding.",
+        "They contained more independent shops than chain stores.",
+        "They were generally larger than other towns.",
+        "They offered experiences that could not be obtained online."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "something that could not be bought on a screen"
+        },
+        "how": "<b>consultancy</b>, <b>concluded</b> → B: ไม่ใช่ขนาดเมือง แต่คือสิ่งที่ซื้อบนหน้าจอไม่ได้.",
+        "think": "D ✓. A ไม่มีข้อมูลเรื่องเงินสนับสนุน. B เป็นกับดัก: มีพูดถึง independent food scene แต่ข้อสรุปคือ \"something that could not be bought on a screen\". C ผิด: ขนาดเมืองไม่ใช่ปัจจัยสำคัญ."
+       }
+      },
+      {
+       "n": 34,
+       "text": "What problem with traffic bans does paragraph C identify?",
+       "answer": "A",
+       "options": [
+        "They discouraged shoppers who depended on cars.",
+        "They were too expensive to introduce.",
+        "They reduced the amount of parking available.",
+        "They were opposed by local traders."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "where residents without cars found it harder to reach the shops"
+        },
+        "how": "<b>traffic bans</b> = banned traffic from key streets, <b>problem</b> → ผลที่ footfall ลดลงใน 5 แห่ง.",
+        "think": "A ✓. B ไม่มีเรื่องค่าใช้จ่าย. C ผิด: ลดค่าจอดเป็นอีกมาตรการ ไม่ใช่ผลของการห้ามรถ. D ไม่มีข้อมูลเรื่องพ่อค้า."
+       }
+      },
+      {
+       "n": 35,
+       "text": "According to the retail analyst, what has changed about shopping?",
+       "answer": "B",
+       "options": [
+        "The range of goods that are sold.",
+        "The reason people go shopping.",
+        "The hours during which shops open.",
+        "The price of everyday necessities."
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "increasingly regarded as a leisure activity rather than a way of acquiring necessities"
+        },
+        "how": "<b>retail analyst</b> → E. จุดเปลี่ยนคือ “the very purpose of shopping”.",
+        "think": "B ✓ (เหตุผลที่คนไปช้อป). A/C/D ไม่ได้พูดถึงสินค้า เวลาเปิด หรือราคา."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 36–40",
+     "instruction": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "tech": "Summary completion จากย่อหน้า F–G: เรียงตามลำดับ. เดาชนิดคำก่อน (36 คำคุณศัพท์ / 37–38 วลีนาม / 39 นาม / 40 กริยา) แล้วคัดตรงตัว.",
+     "questions": [
+      {
+       "n": 36,
+       "text": "Sceptics note that many of the newer enterprises are ___ in scale, and that a considerable proportion do not last three years.",
+       "answer": "small",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "Many of the new businesses are small, with few employees and low profit margins"
+        },
+        "how": "<b>newer enterprises</b> = new businesses, <b>in scale</b>.",
+        "think": "<b>small</b>."
+       }
+      },
+      {
+       "n": 37,
+       "text": "They also fear that the emphasis on leisure mainly benefits residents with ___.",
+       "answer": "disposable income",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "favours those with disposable income"
+        },
+        "how": "<b>benefits</b> = favours.",
+        "think": "<b>disposable income</b>."
+       }
+      },
+      {
+       "n": 38,
+       "text": "Older residents and families with ___ lose access to inexpensive everyday shopping.",
+       "answer": "low incomes",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "families on low incomes, for whom the loss of affordable everyday shops remains a real hardship"
+        },
+        "how": "<b>inexpensive</b> = affordable.",
+        "think": "<b>low incomes</b> (พหูพจน์ตาม passage)."
+       }
+      },
+      {
+       "n": 39,
+       "text": "Alternative proposals hold that public funds would be better used on transport and ___.",
+       "answer": "housing",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "improving public transport and housing"
+        },
+        "how": "<b>public funds</b> = public money.",
+        "think": "<b>housing</b>."
+       }
+      },
+      {
+       "n": 40,
+       "text": "Experts expect the quantity of retail space required to continue to ___.",
+       "answer": "shrink",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 6,
+         "quote": "the number of shops needed will continue to shrink"
+        },
+        "how": "<b>quantity … required</b> = number of shops needed.",
+        "think": "<b>shrink</b>."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

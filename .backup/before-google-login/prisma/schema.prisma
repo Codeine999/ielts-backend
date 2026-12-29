@@ -1,0 +1,762 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+  runtime  = "bun"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ============================================================================
+// ENUMS
+// ============================================================================
+
+enum UserRole {
+  student
+  admin
+
+  @@map("user_role")
+}
+
+enum IeltsSkill {
+  reading
+  listening
+  writing
+  speaking
+
+  @@map("ielts_skill")
+}
+
+enum IeltsModule {
+  academic
+  general_training
+  both
+
+  @@map("ielts_module")
+}
+
+enum TestFormat {
+  full_test
+  single_section
+
+  @@map("test_format")
+}
+
+enum DifficultyLevel {
+  easy
+  medium
+  hard
+
+  @@map("difficulty_level")
+}
+
+enum QuestionGroupKind {
+  tfng
+  match
+  mcq
+  input
+  essay
+  speaking_prompt
+
+  @@map("question_group_kind")
+}
+
+enum AttemptStatus {
+  in_progress
+  submitted
+  grading
+  graded
+  grading_failed
+
+  @@map("attempt_status")
+}
+
+enum TaskStatus {
+  pending
+  completed
+  skipped
+
+  @@map("task_status")
+}
+
+enum TaskType {
+  mock_test
+  single_section
+  review_mistakes
+  vocab_review
+  lesson
+  custom
+
+  @@map("task_type")
+}
+
+enum CefrLevel {
+  A1
+  A2
+  B1
+  B2
+  C1
+  C2
+
+  @@map("cefr_level")
+}
+
+enum MistakeStatus {
+  unreviewed
+  practicing
+  mastered
+
+  @@map("mistake_status")
+}
+
+// ============================================================================
+// DOMAIN 1: USER, AUTH, GUEST SESSION & PROFILE
+// ============================================================================
+
+model User {
+  id           String   @id @default(uuid()) @db.Uuid
+  email        String   @unique
+  passwordHash String?  @map("password_hash")
+  firstName    String   @default("") @map("first_name")
+  lastName     String   @default("") @map("last_name")
+  name         String
+  country      String?  @map("country")
+  phone        String?  @map("phone")
+  avatarUrl    String?  @map("avatar_url")
+  role         UserRole @default(student)
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  profile              UserProfile?
+  refreshTokens        RefreshToken[]
+  claimedGuestSessions GuestSession[]
+  bookmarks            TestBookmark[]
+  attempts             TestAttempt[]
+  mistakes             MistakeEntry[]
+  vocabularyItems      VocabularyItem[]
+  studyGoals           StudyGoal[]
+  placements           PlacementAttempt[]
+  studyPlanTasks       StudyPlanTask[]
+  studySessions        StudySession[]
+  dailyStudyLogs       DailyStudyLog[]
+  subscriptions        Subscription[]
+  payments             Payment[]
+  creditLedger         CreditLedger[]
+
+  @@map("users")
+}
+
+model RefreshToken {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @map("user_id") @db.Uuid
+  tokenHash String    @unique @map("token_hash")
+  expiresAt DateTime  @map("expires_at")
+  revokedAt DateTime? @map("revoked_at")
+  createdAt DateTime  @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, expiresAt])
+  @@map("refresh_tokens")
+}
+
+model GuestSession {
+  id              String      @id @default(uuid()) @db.Uuid
+  tokenHash       String      @unique @map("token_hash")
+  testModule      IeltsModule @default(academic) @map("test_module")
+  timezone        String      @default("Asia/Bangkok")
+  claimedByUserId String?     @map("claimed_by_user_id") @db.Uuid
+  claimedAt       DateTime?   @map("claimed_at")
+  expiresAt       DateTime    @map("expires_at")
+  lastActiveAt    DateTime    @default(now()) @map("last_active_at")
+  createdAt       DateTime    @default(now()) @map("created_at")
+
+  claimedByUser User?              @relation(fields: [claimedByUserId], references: [id], onDelete: SetNull)
+  attempts      TestAttempt[]
+  studyGoals    StudyGoal[]
+  placements    PlacementAttempt[]
+
+  @@index([expiresAt])
+  @@index([claimedByUserId])
+  @@map("guest_sessions")
+}
+
+model UserProfile {
+  userId     String      @id @map("user_id") @db.Uuid
+  testModule IeltsModule @default(academic) @map("test_module")
+  targetBand Decimal?    @map("target_band") @db.Decimal(2, 1)
+  examDate   DateTime?   @map("exam_date") @db.Date
+
+  // IELTS scores per module (one set per user, latest known result)
+  academicOverallBand   Decimal? @map("academic_overall_band") @db.Decimal(2, 1)
+  academicReadingBand   Decimal? @map("academic_reading_band") @db.Decimal(2, 1)
+  academicWritingBand   Decimal? @map("academic_writing_band") @db.Decimal(2, 1)
+  academicSpeakingBand  Decimal? @map("academic_speaking_band") @db.Decimal(2, 1)
+  academicListeningBand Decimal? @map("academic_listening_band") @db.Decimal(2, 1)
+  generalOverallBand    Decimal? @map("general_overall_band") @db.Decimal(2, 1)
+  generalReadingBand    Decimal? @map("general_reading_band") @db.Decimal(2, 1)
+  generalWritingBand    Decimal? @map("general_writing_band") @db.Decimal(2, 1)
+  generalSpeakingBand   Decimal? @map("general_speaking_band") @db.Decimal(2, 1)
+  generalListeningBand  Decimal? @map("general_listening_band") @db.Decimal(2, 1)
+
+  // Level system (see common/utils/level.util.ts): 100 = one level
+  xpHundredths   Int          @default(0) @map("xp_hundredths")
+  /// Skills whose full paper was done since the last full-test bonus
+  fullTestSkills IeltsSkill[] @default([]) @map("full_test_skills")
+
+  timezone          String    @default("Asia/Bangkok")
+  aiCreditsBalance  Int       @default(3) @map("ai_credits_balance")
+  streakFreezeCount Int       @default(1) @map("streak_freeze_count")
+  currentStreak     Int       @default(0) @map("current_streak")
+  longestStreak     Int       @default(0) @map("longest_streak")
+  lastStudyDate     DateTime? @map("last_study_date") @db.Date
+  totalStudySeconds Int       @default(0) @map("total_study_seconds")
+  updatedAt         DateTime  @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("user_profiles")
+}
+
+// ============================================================================
+// DOMAIN 2: EXAM BANK (SUPPORTS READING / WRITING / LISTENING / SPEAKING + IELTS-WEB STRUCTURE)
+// ============================================================================
+
+model Test {
+  id              String          @id @default(uuid()) @db.Uuid
+  slug            String          @unique
+  title           String
+  description     String?
+  skill           IeltsSkill
+  module          IeltsModule
+  moduleLabel     String?         @map("module_label")
+  format          TestFormat
+  difficulty      DifficultyLevel @default(medium)
+  durationSeconds Int             @map("duration_seconds")
+  totalQuestions  Int             @default(0) @map("total_questions")
+  questionTypes   String[]        @default([]) @map("question_types")
+  isPremium       Boolean         @default(false) @map("is_premium")
+  isPublished     Boolean         @default(false) @map("is_published")
+  createdAt       DateTime        @default(now()) @map("created_at")
+  updatedAt       DateTime        @default(now()) @updatedAt @map("updated_at")
+
+  sections        TestSection[]
+  bookmarks       TestBookmark[]
+  attempts        TestAttempt[]
+  vocabularyItems VocabularyItem[]
+  studyPlanTasks  StudyPlanTask[]
+
+  @@index([questionTypes], type: Gin)
+  @@index([isPublished, skill, module, format])
+  @@map("tests")
+}
+
+model TestSection {
+  id              String  @id @default(uuid()) @db.Uuid
+  testId          String  @map("test_id") @db.Uuid
+  sectionNumber   Int     @map("section_number")
+  partKey         String? @map("part_key")
+  title           String
+  subtitle        String?
+  intro           String?
+  durationSeconds Int?    @map("duration_seconds")
+  audioUrl        String? @map("audio_url")
+  transcript      String?
+  answerKey       Json    @default("{}") @map("answer_key")
+  content         Json    @default("{}")
+
+  test           Test                @relation(fields: [testId], references: [id], onDelete: Cascade)
+  passages       SectionPassage[]
+  questionGroups QuestionGroup[]
+  questions      Question[]
+  attempts       TestAttempt[]
+  submissions    AttemptSubmission[]
+  studyPlanTasks StudyPlanTask[]
+  recordings     SpeakingResponse[]
+
+  @@unique([testId, sectionNumber])
+  @@map("test_sections")
+}
+
+model SectionPassage {
+  id           String  @id @default(uuid()) @db.Uuid
+  sectionId    String  @map("section_id") @db.Uuid
+  passageOrder Int     @map("passage_order")
+  title        String
+  note         String?
+  paragraphs   Json    @default("[]")
+
+  section    TestSection        @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+  embeddings PassageEmbedding[]
+
+  @@unique([sectionId, passageOrder])
+  @@map("section_passages")
+}
+
+/// One vector per passage paragraph and embedding model (pgvector).
+/// The column has no fixed dimension, so models of different sizes can coexist; always filter by `model`.
+model PassageEmbedding {
+  id             String                @id @default(uuid()) @db.Uuid
+  passageId      String                @map("passage_id") @db.Uuid
+  paragraphIndex Int                   @map("paragraph_index")
+  model          String
+  content        String
+  embedding      Unsupported("vector")
+  createdAt      DateTime              @default(now()) @map("created_at")
+
+  passage SectionPassage @relation(fields: [passageId], references: [id], onDelete: Cascade)
+
+  @@unique([passageId, paragraphIndex, model])
+  @@index([model])
+  @@map("passage_embeddings")
+}
+
+model QuestionGroup {
+  id          String            @id @default(uuid()) @db.Uuid
+  sectionId   String            @map("section_id") @db.Uuid
+  groupOrder  Int               @map("group_order")
+  kind        QuestionGroupKind
+  title       String
+  instruction String
+  list        String[]          @default([])
+  options     String[]          @default([])
+  choices     String[]          @default([])
+  tech        String?
+
+  section   TestSection @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+  questions Question[]
+
+  @@unique([sectionId, groupOrder])
+  @@map("question_groups")
+}
+
+model Question {
+  id             String   @id @default(uuid()) @db.Uuid
+  sectionId      String   @map("section_id") @db.Uuid
+  groupId        String?  @map("group_id") @db.Uuid
+  questionNumber Int      @map("question_number")
+  questionType   String   @map("question_type")
+  prompt         String
+  options        String[] @default([])
+  metadata       Json     @default("{}")
+  answerKey      Json     @default("{}") @map("answer_key")
+  teach          Json?
+  explanation    String?
+
+  section        TestSection     @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+  group          QuestionGroup?  @relation(fields: [groupId], references: [id], onDelete: SetNull)
+  attemptAnswers AttemptAnswer[]
+  mistakeEntries MistakeEntry[]
+
+  @@unique([sectionId, questionNumber])
+  @@index([groupId])
+  @@index([questionType])
+  @@map("questions")
+}
+
+model TestBookmark {
+  userId    String   @map("user_id") @db.Uuid
+  testId    String   @map("test_id") @db.Uuid
+  createdAt DateTime @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  test Test @relation(fields: [testId], references: [id], onDelete: Cascade)
+
+  @@id([userId, testId])
+  @@map("test_bookmarks")
+}
+
+// ============================================================================
+// DOMAIN 3: EXAM ENGINE, HIGHLIGHTS & ATTEMPT HISTORY
+// ============================================================================
+
+model TestAttempt {
+  id               String        @id @default(uuid()) @db.Uuid
+  userId           String?       @map("user_id") @db.Uuid
+  guestSessionId   String?       @map("guest_session_id") @db.Uuid
+  /// Hash of the address a guest started from, for the free test limit. Kept after the guest signs up.
+  guestIpHash      String?       @map("guest_ip_hash")
+  testId           String        @map("test_id") @db.Uuid
+  sectionId        String?       @map("section_id") @db.Uuid
+  selectedParts    Int[]         @default([]) @map("selected_parts")
+  skill            IeltsSkill
+  attemptNumber    Int           @map("attempt_number")
+  status           AttemptStatus @default(in_progress)
+  isTimed          Boolean       @default(true) @map("is_timed")
+  timeSpentSeconds Int           @default(0) @map("time_spent_seconds")
+  pausedAt         DateTime?     @map("paused_at")
+  pausedSeconds    Int           @default(0) @map("paused_seconds")
+  /// Measured by the server on submit (start to finish, pauses removed). This is what practice totals add up.
+  activeSeconds    Int?          @map("active_seconds")
+  remainingSeconds Int?          @map("remaining_seconds")
+  totalQuestions   Int           @default(0) @map("total_questions")
+  answeredCount    Int           @default(0) @map("answered_count")
+  correctCount     Int?          @map("correct_count")
+  bandScore        Decimal?      @map("band_score") @db.Decimal(2, 1)
+  highlights       Json          @default("[]")
+  strokes          Json          @default("{}")
+  resultBreakdown  Json          @default("{}") @map("result_breakdown")
+  startedAt        DateTime      @default(now()) @map("started_at")
+  submittedAt      DateTime?     @map("submitted_at")
+  deletedAt        DateTime?     @map("deleted_at")
+
+  user            User?               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  guestSession    GuestSession?       @relation(fields: [guestSessionId], references: [id], onDelete: Cascade)
+  test            Test                @relation(fields: [testId], references: [id], onDelete: Cascade)
+  section         TestSection?        @relation(fields: [sectionId], references: [id], onDelete: SetNull)
+  answers         AttemptAnswer[]
+  submissions     AttemptSubmission[]
+  recordings  SpeakingResponse[]
+  mistakeEntries  MistakeEntry[]
+  linkedPlanTasks StudyPlanTask[]
+
+  @@index([userId, testId, startedAt(sort: Desc)])
+  @@index([guestSessionId, testId, startedAt(sort: Desc)])
+  @@index([userId, skill, status])
+  @@index([guestSessionId, skill, status])
+  @@index([guestIpHash, startedAt])
+  @@map("test_attempts")
+}
+
+model AttemptAnswer {
+  id             String   @id @default(uuid()) @db.Uuid
+  attemptId      String   @map("attempt_id") @db.Uuid
+  questionId     String   @map("question_id") @db.Uuid
+  userAnswer     String?  @map("user_answer")
+  crossedOptions String[] @default([]) @map("crossed_options")
+  isFlagged      Boolean  @default(false) @map("is_flagged")
+  isCorrect      Boolean? @map("is_correct")
+  updatedAt      DateTime @updatedAt @map("updated_at")
+
+  attempt  TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  question Question    @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@unique([attemptId, questionId])
+  @@map("attempt_answers")
+}
+
+model AttemptSubmission {
+  id                   String    @id @default(uuid()) @db.Uuid
+  attemptId            String    @map("attempt_id") @db.Uuid
+  sectionId            String    @map("section_id") @db.Uuid
+  essayText            String?   @map("essay_text")
+  wordCount            Int?      @map("word_count")
+  audioUrl             String?   @map("audio_url")
+  audioDurationSeconds Int?      @map("audio_duration_seconds")
+  transcript           String?
+  rubricScores         Json      @default("{}") @map("rubric_scores")
+  aiFeedback           Json      @default("{}") @map("ai_feedback")
+  aiModel              String?   @map("ai_model")
+  gradedAt             DateTime? @map("graded_at")
+  createdAt            DateTime  @default(now()) @map("created_at")
+
+  attempt TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  section TestSection @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+
+  @@unique([attemptId, sectionId])
+  @@map("attempt_submissions")
+}
+
+/// The recorded answer to one Speaking question.
+model SpeakingResponse {
+  id              String   @id @default(uuid()) @db.Uuid
+  attemptId       String   @map("attempt_id") @db.Uuid
+  sectionId       String   @map("section_id") @db.Uuid
+  /// Position of the question in its part, from 0.
+  questionIndex   Int      @map("question_index")
+  /// What was asked, taken from the paper.
+  prompt          String
+  /// In the private bucket.
+  objectKey       String   @map("object_key")
+  durationSeconds Int      @map("duration_seconds")
+  createdAt       DateTime @default(now()) @map("created_at")
+
+  attempt TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  section TestSection @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+
+  @@unique([attemptId, sectionId, questionIndex])
+  @@map("speaking_responses")
+}
+
+// ============================================================================
+// DOMAIN 4: MISTAKE BANK & VOCABULARY VAULT
+// ============================================================================
+
+model MistakeEntry {
+  id             String        @id @default(uuid()) @db.Uuid
+  userId         String        @map("user_id") @db.Uuid
+  questionId     String        @map("question_id") @db.Uuid
+  lastAttemptId  String?       @map("last_attempt_id") @db.Uuid
+  skill          IeltsSkill
+  questionType   String        @map("question_type")
+  wrongCount     Int           @default(1) @map("wrong_count")
+  lastUserAnswer String?       @map("last_user_answer")
+  userNote       String?       @map("user_note")
+  status         MistakeStatus @default(unreviewed)
+  masteredAt     DateTime?     @map("mastered_at")
+  updatedAt      DateTime      @updatedAt @map("updated_at")
+
+  user        User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question    Question     @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  lastAttempt TestAttempt? @relation(fields: [lastAttemptId], references: [id], onDelete: SetNull)
+
+  @@unique([userId, questionId])
+  @@index([userId, skill, status, questionType])
+  @@map("mistake_entries")
+}
+
+model VocabularyItem {
+  id              String   @id @default(uuid()) @db.Uuid
+  userId          String   @map("user_id") @db.Uuid
+  word            String
+  meaning         String?
+  partOfSpeech    String?  @map("part_of_speech")
+  contextSentence String?  @map("context_sentence")
+  sourceTestId    String?  @map("source_test_id") @db.Uuid
+  masteryLevel    Int      @default(0) @map("mastery_level")
+  nextReviewAt    DateTime @default(now()) @map("next_review_at")
+  createdAt       DateTime @default(now()) @map("created_at")
+  updatedAt       DateTime @updatedAt @map("updated_at")
+
+  user       User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  sourceTest Test? @relation(fields: [sourceTestId], references: [id], onDelete: SetNull)
+
+  @@unique([userId, word])
+  @@index([userId, nextReviewAt])
+  @@map("vocabulary_items")
+}
+
+// ============================================================================
+// DOMAIN 5: GOAL, STUDY PLAN, ACTIVE TIME & STREAK
+// ============================================================================
+
+model StudyGoal {
+  id                  String       @id @default(uuid()) @db.Uuid
+  userId              String?      @map("user_id") @db.Uuid
+  guestSessionId      String?      @map("guest_session_id") @db.Uuid
+  testModule          IeltsModule  @default(academic) @map("test_module")
+  targetOverallBand   Decimal      @map("target_overall_band") @db.Decimal(2, 1)
+  targetReadingBand   Decimal?     @map("target_reading_band") @db.Decimal(2, 1)
+  targetListeningBand Decimal?     @map("target_listening_band") @db.Decimal(2, 1)
+  targetWritingBand   Decimal?     @map("target_writing_band") @db.Decimal(2, 1)
+  targetSpeakingBand  Decimal?     @map("target_speaking_band") @db.Decimal(2, 1)
+  examDate            DateTime?    @map("exam_date") @db.Date
+  dailyTargetMinutes  Int          @default(30) @map("daily_target_minutes")
+  weeklyTargetTasks   Int          @default(5) @map("weekly_target_tasks")
+  preferredStudyDays  Int[]        @default([1, 2, 3, 4, 5]) @map("preferred_study_days")
+  notes               String?
+  /// Set only for goals that have a generated plan (see plan.service.ts)
+  startLevel          CefrLevel?   @map("start_level")
+  durationMonths      Int?         @map("duration_months")
+  startDate           DateTime?    @map("start_date") @db.Date
+  endDate             DateTime?    @map("end_date") @db.Date
+  focusSkills         IeltsSkill[] @default([]) @map("focus_skills")
+  hoursNeeded         Int?         @map("hours_needed")
+  isActive            Boolean      @default(true) @map("is_active")
+  createdAt           DateTime     @default(now()) @map("created_at")
+  updatedAt           DateTime     @updatedAt @map("updated_at")
+
+  user         User?           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  guestSession GuestSession?   @relation(fields: [guestSessionId], references: [id], onDelete: Cascade)
+  tasks        StudyPlanTask[]
+
+  @@index([userId, isActive])
+  @@index([guestSessionId, isActive])
+  @@map("study_goals")
+}
+
+/// One finished placement test. Items live in src/modules/placement/placement-content.ts.
+model PlacementAttempt {
+  id               String    @id @default(uuid()) @db.Uuid
+  userId           String?   @map("user_id") @db.Uuid
+  guestSessionId   String?   @map("guest_session_id") @db.Uuid
+  version          Int
+  /// Item id to chosen option index
+  answers          Json
+  /// Skill to the CEFR level the learner chose
+  selfAssessment   Json      @default("{}") @map("self_assessment")
+  level            CefrLevel
+  lowLevel         CefrLevel @map("low_level")
+  highLevel        CefrLevel @map("high_level")
+  /// 0 is the start of A1, 6 the end of C2
+  position         Decimal   @db.Decimal(4, 3)
+  areas            Json
+  correctCount     Int       @map("correct_count")
+  totalQuestions   Int       @map("total_questions")
+  timeSpentSeconds Int       @default(0) @map("time_spent_seconds")
+  createdAt        DateTime  @default(now()) @map("created_at")
+
+  user         User?         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  guestSession GuestSession? @relation(fields: [guestSessionId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([guestSessionId, createdAt])
+  @@map("placement_attempts")
+}
+
+model StudyPlanTask {
+  id               String      @id @default(uuid()) @db.Uuid
+  userId           String      @map("user_id") @db.Uuid
+  goalId           String?     @map("goal_id") @db.Uuid
+  scheduledDate    DateTime    @map("scheduled_date") @db.Date
+  title            String
+  taskType         TaskType    @map("task_type")
+  skill            IeltsSkill?
+  targetTestId     String?     @map("target_test_id") @db.Uuid
+  targetSectionId  String?     @map("target_section_id") @db.Uuid
+  estimatedMinutes Int         @default(20) @map("estimated_minutes")
+  status           TaskStatus  @default(pending)
+  linkedAttemptId  String?     @map("linked_attempt_id") @db.Uuid
+  description      String?
+  /// Page of the web app where the task is done
+  href             String?
+  phase            String?
+  /// Identifies the lesson or test, so a new plan can skip what is already done
+  contentKey       String?     @map("content_key")
+  sortOrder        Int         @default(0) @map("sort_order")
+  completedAt      DateTime?   @map("completed_at")
+  createdAt        DateTime    @default(now()) @map("created_at")
+
+  user          User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  goal          StudyGoal?   @relation(fields: [goalId], references: [id], onDelete: SetNull)
+  targetTest    Test?        @relation(fields: [targetTestId], references: [id], onDelete: SetNull)
+  targetSection TestSection? @relation(fields: [targetSectionId], references: [id], onDelete: SetNull)
+  linkedAttempt TestAttempt? @relation(fields: [linkedAttemptId], references: [id], onDelete: SetNull)
+
+  @@index([userId, scheduledDate, status])
+  @@map("study_plan_tasks")
+}
+
+model StudySession {
+  id              String      @id @default(uuid()) @db.Uuid
+  userId          String      @map("user_id") @db.Uuid
+  studyDate       DateTime    @map("study_date") @db.Date
+  activityType    String      @map("activity_type")
+  skill           IeltsSkill?
+  referenceId     String?     @map("reference_id") @db.Uuid
+  startedAt       DateTime    @default(now()) @map("started_at")
+  lastHeartbeatAt DateTime    @default(now()) @map("last_heartbeat_at")
+  durationSeconds Int         @default(0) @map("duration_seconds")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, studyDate, skill])
+  @@map("study_sessions")
+}
+
+model DailyStudyLog {
+  userId                String   @map("user_id") @db.Uuid
+  studyDate             DateTime @map("study_date") @db.Date
+  targetMinutesSnapshot Int      @default(30) @map("target_minutes_snapshot")
+  studySeconds          Int      @default(0) @map("study_seconds")
+  tasksCompleted        Int      @default(0) @map("tasks_completed")
+  attemptsCompleted     Int      @default(0) @map("attempts_completed")
+  checkInCount          Int      @default(1) @map("check_in_count")
+  isGoalMet             Boolean  @default(false) @map("is_goal_met")
+  usedStreakFreeze      Boolean  @default(false) @map("used_streak_freeze")
+  updatedAt             DateTime @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, studyDate])
+  @@map("daily_study_logs")
+}
+
+// ============================================================================
+// DOMAIN 6: PAYMENTS & AI CREDITS (FUTURE-READY)
+// ============================================================================
+
+model Plan {
+  id               String  @id @default(uuid()) @db.Uuid
+  code             String  @unique
+  name             String
+  priceSatang      Int     @map("price_satang")
+  currency         String  @default("THB")
+  billingInterval  String? @map("billing_interval")
+  entitlements     Json    @default("{}")
+  providerPriceIds Json    @default("{}") @map("provider_price_ids")
+  isActive         Boolean @default(true) @map("is_active")
+
+  subscriptions Subscription[]
+  payments      Payment[]
+
+  @@map("plans")
+}
+
+model Subscription {
+  id                     String   @id @default(uuid()) @db.Uuid
+  userId                 String   @map("user_id") @db.Uuid
+  planId                 String   @map("plan_id") @db.Uuid
+  provider               String
+  providerCustomerId     String?  @map("provider_customer_id")
+  providerSubscriptionId String?  @unique @map("provider_subscription_id")
+  status                 String
+  currentPeriodStart     DateTime @map("current_period_start")
+  currentPeriodEnd       DateTime @map("current_period_end")
+  cancelAtPeriodEnd      Boolean  @default(false) @map("cancel_at_period_end")
+  createdAt              DateTime @default(now()) @map("created_at")
+  updatedAt              DateTime @updatedAt @map("updated_at")
+
+  user     User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  plan     Plan      @relation(fields: [planId], references: [id])
+  payments Payment[]
+
+  @@index([userId, status])
+  @@map("subscriptions")
+}
+
+model Payment {
+  id                String    @id @default(uuid()) @db.Uuid
+  userId            String    @map("user_id") @db.Uuid
+  subscriptionId    String?   @map("subscription_id") @db.Uuid
+  planId            String?   @map("plan_id") @db.Uuid
+  provider          String
+  providerPaymentId String    @unique @map("provider_payment_id")
+  amountSatang      Int       @map("amount_satang")
+  currency          String    @default("THB")
+  status            String
+  rawWebhook        Json?     @map("raw_webhook")
+  paidAt            DateTime? @map("paid_at")
+  createdAt         DateTime  @default(now()) @map("created_at")
+
+  user         User          @relation(fields: [userId], references: [id])
+  subscription Subscription? @relation(fields: [subscriptionId], references: [id])
+  plan         Plan?         @relation(fields: [planId], references: [id])
+
+  @@index([userId, createdAt(sort: Desc)])
+  @@map("payments")
+}
+
+model CreditLedger {
+  id          String   @id @default(uuid()) @db.Uuid
+  userId      String   @map("user_id") @db.Uuid
+  delta       Int
+  reason      String
+  referenceId String?  @map("reference_id") @db.Uuid
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt(sort: Desc)])
+  @@map("credit_ledger")
+}
+
+// ============================================================================
+// DOMAIN 7: ADS
+// ============================================================================
+
+model Ad {
+  id          String    @id @default(uuid()) @db.Uuid
+  title       String
+  description String?
+  imageUrl    String?   @map("image_url")
+  targetUrl   String    @map("target_url")
+  isActive    Boolean   @default(true) @map("is_active")
+  startsAt    DateTime? @map("starts_at")
+  endsAt      DateTime? @map("ends_at")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+
+  @@map("ads")
+}

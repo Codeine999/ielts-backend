@@ -1,0 +1,1036 @@
+{
+ "id": "listening-1",
+ "kind": "full",
+ "title": "Listening Test 1",
+ "module": "Academic / General Training",
+ "minutes": 32,
+ "parts": [
+  {
+   "id": "P1",
+   "title": "Part 1",
+   "subtitle": "Questions 1–10",
+   "intro": "Moving to a storage unit — A phone call between a customer and a storage company.",
+   "texts": [
+    {
+     "title": "Moving to a storage unit",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Agent: Good morning, Northgate Storage. This is Helen speaking."
+      },
+      {
+       "id": "",
+       "text": "Customer: Hi. I'm moving flat next month and I need somewhere to keep my furniture for a while."
+      },
+      {
+       "id": "",
+       "text": "Agent: Of course. Let me take a few details first. Could I have your surname?"
+      },
+      {
+       "id": "",
+       "text": "Customer: It's Whitlock. That's W, H, I, T, L, O, C, K."
+      },
+      {
+       "id": "",
+       "text": "Agent: Thank you. And a contact number?"
+      },
+      {
+       "id": "",
+       "text": "Customer: It's 0 7 7 0 0, 9 0 0, 4 1 6."
+      },
+      {
+       "id": "",
+       "text": "Agent: Lovely. When would you like the unit from?"
+      },
+      {
+       "id": "",
+       "text": "Customer: I was going to say the twelfth, but my lease actually ends a bit later, so the seventeenth of March."
+      },
+      {
+       "id": "",
+       "text": "Agent: The seventeenth of March. And how long do you think you'll need it?"
+      },
+      {
+       "id": "",
+       "text": "Customer: Probably ten weeks. My new place should be ready by the end of May."
+      },
+      {
+       "id": "",
+       "text": "Agent: Fine. Now, what will you be storing? That helps me recommend a size."
+      },
+      {
+       "id": "",
+       "text": "Customer: A double bed, a sofa, and a desk. Oh, and my piano. That's the thing I'm most worried about."
+      },
+      {
+       "id": "",
+       "text": "Agent: A piano is fine, but it needs to stay dry. I'd suggest one of our units on the ground floor, because they're heated."
+      },
+      {
+       "id": "",
+       "text": "Customer: That sounds sensible. How much would that be?"
+      },
+      {
+       "id": "",
+       "text": "Agent: The medium unit is normally thirty-eight pounds a week, but for bookings of over eight weeks it comes down to thirty-two pounds."
+      },
+      {
+       "id": "",
+       "text": "Customer: Great. Does that cover insurance?"
+      },
+      {
+       "id": "",
+       "text": "Agent: Basic insurance is included. You do have to bring your own padlock, though. We don't provide those."
+      },
+      {
+       "id": "",
+       "text": "Customer: OK, I'll buy one. And can I get in whenever I like?"
+      },
+      {
+       "id": "",
+       "text": "Agent: You can come any day between six in the morning and ten at night. You'll need a code for the gate, which we send you by text."
+      },
+      {
+       "id": "",
+       "text": "Customer: Perfect. Is there anywhere to park a van?"
+      },
+      {
+       "id": "",
+       "text": "Agent: Yes, there's a loading bay behind the building. Just bring some identification on your first visit. A passport is best."
+      },
+      {
+       "id": "",
+       "text": "Customer: I'll do that. Thank you very much."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "input",
+     "title": "Questions 1–10",
+     "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "Customer's surname: ___",
+       "answer": "Whitlock",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "It's Whitlock"
+        },
+        "how": "ฟังช่วงที่ <b>Customer</b> พูดว่า <i>It's Whitlock</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>Whitlock</b>"
+       }
+      },
+      {
+       "n": 2,
+       "text": "Contact number: 07700 900 ___",
+       "answer": "416",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "4 1 6"
+        },
+        "how": "ฟังช่วงที่ <b>Customer</b> พูดว่า <i>4 1 6</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>416</b>"
+       }
+      },
+      {
+       "n": 3,
+       "text": "Start date: ___ March",
+       "answer": [
+        "17",
+        "17th",
+        "seventeenth"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 7,
+         "quote": "the seventeenth of March"
+        },
+        "how": "ฟังช่วงที่ <b>Customer</b> พูดว่า <i>the seventeenth of March</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>17</b>"
+       }
+      },
+      {
+       "n": 4,
+       "text": "Length of storage: ___ weeks",
+       "answer": [
+        "10",
+        "ten"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 9,
+         "quote": "Probably ten weeks"
+        },
+        "how": "ฟังช่วงที่ <b>Customer</b> พูดว่า <i>Probably ten weeks</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>10</b>"
+       }
+      },
+      {
+       "n": 5,
+       "text": "Items: double bed, sofa, desk and a ___",
+       "answer": "piano",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 11,
+         "quote": "my piano"
+        },
+        "how": "ฟังช่วงที่ <b>Customer</b> พูดว่า <i>my piano</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>piano</b>"
+       }
+      },
+      {
+       "n": 6,
+       "text": "Recommended unit: on the ground floor, because it is ___",
+       "answer": "heated",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 12,
+         "quote": "because they're heated"
+        },
+        "how": "ฟังช่วงที่ <b>Agent</b> พูดว่า <i>because they're heated</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>heated</b>"
+       }
+      },
+      {
+       "n": 7,
+       "text": "Weekly cost: £ ___",
+       "answer": [
+        "32",
+        "thirty-two",
+        "thirty two"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 14,
+         "quote": "thirty-two pounds"
+        },
+        "how": "ฟังช่วงที่ <b>Agent</b> พูดว่า <i>thirty-two pounds</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>32</b>"
+       }
+      },
+      {
+       "n": 8,
+       "text": "Customer must bring their own ___",
+       "answer": "padlock",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 16,
+         "quote": "bring your own padlock"
+        },
+        "how": "ฟังช่วงที่ <b>Agent</b> พูดว่า <i>bring your own padlock</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>padlock</b>"
+       }
+      },
+      {
+       "n": 9,
+       "text": "Gate code will be sent by ___",
+       "answer": [
+        "text",
+        "text message"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 18,
+         "quote": "which we send you by text"
+        },
+        "how": "ฟังช่วงที่ <b>Agent</b> พูดว่า <i>which we send you by text</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>text</b>"
+       }
+      },
+      {
+       "n": 10,
+       "text": "Identification for first visit: ___",
+       "answer": [
+        "passport",
+        "a passport"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 20,
+         "quote": "A passport is best"
+        },
+        "how": "ฟังช่วงที่ <b>Agent</b> พูดว่า <i>A passport is best</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>passport</b>"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "title": "Part 2",
+   "subtitle": "Questions 11–20",
+   "intro": "Welcome to Fernhill Farm Park — A talk for new volunteers.",
+   "texts": [
+    {
+     "title": "Welcome to Fernhill Farm Park",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Guide: Good morning, everyone, and welcome to Fernhill Farm Park. My name's Daniel and I look after our volunteers."
+      },
+      {
+       "id": "",
+       "text": "Guide: Let me start with a bit of background. People often assume the park was set up by the local council, or that it grew out of a school project. In fact it was started by a group of neighbours who wanted to save the land from being built on."
+      },
+      {
+       "id": "",
+       "text": "Guide: Most of our visitors used to be tourists passing through in the summer. These days the largest group is families from the town itself, who come back again and again."
+      },
+      {
+       "id": "",
+       "text": "Guide: As a volunteer you'll work one fixed morning a week. We did try letting people choose their hours each month, but the animals need a routine, so the day you pick is the day you keep."
+      },
+      {
+       "id": "",
+       "text": "Guide: You don't need boots or gloves, because we lend you those. What we do ask is that you bring a waterproof jacket, since we work outside in all weathers."
+      },
+      {
+       "id": "",
+       "text": "Guide: Your first two sessions are spent with an experienced volunteer. After that there's a short safety course, and only then will you work on your own."
+      },
+      {
+       "id": "",
+       "text": "Guide: Now, a quick guide to the site, so you know what happens where. The Old Barn is where we run cookery classes, using vegetables grown here."
+      },
+      {
+       "id": "",
+       "text": "Guide: The Glasshouse is where young plants are raised, and it's also where we sell them to the public at weekends."
+      },
+      {
+       "id": "",
+       "text": "Guide: Down by the water you'll find the Boathouse. There are no boats any more, I'm afraid. It's now a quiet space where people come to watch birds."
+      },
+      {
+       "id": "",
+       "text": "Guide: The Stables no longer have horses. We've turned them into a workshop where broken tools and furniture get repaired."
+      },
+      {
+       "id": "",
+       "text": "Guide: And finally the Long Meadow. That's usually left alone for wild flowers, but in August it's where we hold our music evening, which raises most of our money for the year."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "mcq",
+     "title": "Questions 11–15",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 11,
+       "text": "The farm park was originally set up by",
+       "options": [
+        "the local council.",
+        "a group of local residents.",
+        "a nearby school."
+       ],
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "it was started by a group of neighbours"
+        },
+        "how": "ฟังช่วงที่ <b>Guide</b> พูดว่า <i>it was started by a group of neighbours</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>B</b>"
+       }
+      },
+      {
+       "n": 12,
+       "text": "Who are most of the visitors now?",
+       "options": [
+        "local families",
+        "summer tourists",
+        "school groups"
+       ],
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "the largest group is families from the town itself"
+        },
+        "how": "ฟังช่วงที่ <b>Guide</b> พูดว่า <i>the largest group is families from the town itself</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>A</b>"
+       }
+      },
+      {
+       "n": 13,
+       "text": "Volunteers are expected to work",
+       "options": [
+        "whenever they are free.",
+        "different hours each month.",
+        "on the same morning every week."
+       ],
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "you'll work one fixed morning a week"
+        },
+        "how": "ฟังช่วงที่ <b>Guide</b> พูดว่า <i>you'll work one fixed morning a week</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>C</b>"
+       }
+      },
+      {
+       "n": 14,
+       "text": "What should volunteers bring with them?",
+       "options": [
+        "boots",
+        "a waterproof jacket",
+        "gloves"
+       ],
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "bring a waterproof jacket"
+        },
+        "how": "ฟังช่วงที่ <b>Guide</b> พูดว่า <i>bring a waterproof jacket</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>B</b>"
+       }
+      },
+      {
+       "n": 15,
+       "text": "Before working alone, volunteers must",
+       "options": [
+        "complete a safety course.",
+        "pass a written test.",
+        "work for two months."
+       ],
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "After that there's a short safety course, and only then will you work on your own"
+        },
+        "how": "ฟังช่วงที่ <b>Guide</b> พูดว่า <i>After that there's a short safety course, and only then will you work on your own</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>A</b>"
+       }
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "title": "Questions 16–20",
+     "instruction": "What takes place in each of the following locations? Choose FIVE answers from the box and write the correct letter, A–G.",
+     "list": [
+      "A plant sales",
+      "B musical events",
+      "C birdwatching",
+      "D horse riding",
+      "E cookery classes",
+      "F repairs",
+      "G boat trips"
+     ],
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "questions": [
+      {
+       "n": 16,
+       "text": "Old Barn",
+       "answer": "E",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 6,
+         "quote": "The Old Barn is where we run cookery classes"
+        },
+        "how": "ฟังช่วงที่ <b>Guide</b> พูดว่า <i>The Old Barn is where we run cookery classes</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>E</b>"
+       }
+      },
+      {
+       "n": 17,
+       "text": "Glasshouse",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 7,
+         "quote": "it's also where we sell them to the public at weekends"
+        },
+        "how": "ฟังช่วงที่ <b>Guide</b> พูดว่า <i>it's also where we sell them to the public at weekends</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>A</b>"
+       }
+      },
+      {
+       "n": 18,
+       "text": "Boathouse",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 8,
+         "quote": "a quiet space where people come to watch birds"
+        },
+        "how": "ฟังช่วงที่ <b>Guide</b> พูดว่า <i>a quiet space where people come to watch birds</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>C</b>"
+       }
+      },
+      {
+       "n": 19,
+       "text": "Stables",
+       "answer": "F",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 9,
+         "quote": "a workshop where broken tools and furniture get repaired"
+        },
+        "how": "ฟังช่วงที่ <b>Guide</b> พูดว่า <i>a workshop where broken tools and furniture get repaired</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>F</b>"
+       }
+      },
+      {
+       "n": 20,
+       "text": "Long Meadow",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 10,
+         "quote": "it's where we hold our music evening"
+        },
+        "how": "ฟังช่วงที่ <b>Guide</b> พูดว่า <i>it's where we hold our music evening</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>B</b>"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "title": "Part 3",
+   "subtitle": "Questions 21–30",
+   "intro": "A project on city noise — A discussion between two students and their tutor.",
+   "texts": [
+    {
+     "title": "A project on city noise",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Tutor: Come in, both of you. So, Maya and Tom, how is the project on noise in the city going?"
+      },
+      {
+       "id": "",
+       "text": "Maya: Quite well, I think. We chose noise because everyone else was doing air pollution, and we wanted something that fewer people had covered."
+      },
+      {
+       "id": "",
+       "text": "Tom: Although I was worried at first that there wouldn't be enough to read."
+      },
+      {
+       "id": "",
+       "text": "Tutor: And was there?"
+      },
+      {
+       "id": "",
+       "text": "Tom: More than enough, actually. The trouble was that most of the studies were old, so the figures didn't match the city as it is today."
+      },
+      {
+       "id": "",
+       "text": "Tutor: That's a common difficulty. How did you gather your own data?"
+      },
+      {
+       "id": "",
+       "text": "Maya: We had planned to hire proper sound meters, but they were far too expensive. So we used an app on our phones instead."
+      },
+      {
+       "id": "",
+       "text": "Tom: And we checked it against a meter in the physics department. The readings were surprisingly close."
+      },
+      {
+       "id": "",
+       "text": "Tutor: Good, do mention that. What was the most unexpected result?"
+      },
+      {
+       "id": "",
+       "text": "Maya: For me it was the parks. We assumed they'd be the quietest places, but two of them were louder than the shopping streets, because of the roads around them."
+      },
+      {
+       "id": "",
+       "text": "Tutor: Interesting. And what about your presentation? You have fifteen minutes."
+      },
+      {
+       "id": "",
+       "text": "Tom: We thought we'd play some recordings at the start, rather than show a lot of graphs."
+      },
+      {
+       "id": "",
+       "text": "Tutor: I like that. People remember what they hear."
+      },
+      {
+       "id": "",
+       "text": "Tutor: Now let's look at who is doing what before the deadline. The introduction?"
+      },
+      {
+       "id": "",
+       "text": "Maya: I've already drafted that, so I'll finish it."
+      },
+      {
+       "id": "",
+       "text": "Tom: I'll do the maps, since I have the software on my laptop."
+      },
+      {
+       "id": "",
+       "text": "Tutor: And the interviews with residents? There are quite a few to write up."
+      },
+      {
+       "id": "",
+       "text": "Maya: We'll share those. It's too much for one person."
+      },
+      {
+       "id": "",
+       "text": "Tutor: What about the bibliography?"
+      },
+      {
+       "id": "",
+       "text": "Tom: Maya did the last one, so it's my turn."
+      },
+      {
+       "id": "",
+       "text": "Tutor: And booking the room for a practice run?"
+      },
+      {
+       "id": "",
+       "text": "Tutor: Actually, leave that with me. I need to speak to the office anyway."
+      },
+      {
+       "id": "",
+       "text": "Maya: Thank you. That's really helpful."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "mcq",
+     "title": "Questions 21–25",
+     "instruction": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 21,
+       "text": "Why did the students choose the topic of noise?",
+       "options": [
+        "Their tutor recommended it.",
+        "Few other students were working on it.",
+        "They had studied it before."
+       ],
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "we wanted something that fewer people had covered"
+        },
+        "how": "ฟังช่วงที่ <b>Maya</b> พูดว่า <i>we wanted something that fewer people had covered</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>B</b>"
+       }
+      },
+      {
+       "n": 22,
+       "text": "What problem did Tom find with the published studies?",
+       "options": [
+        "They were out of date.",
+        "They were difficult to understand.",
+        "There were too few of them."
+       ],
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "most of the studies were old"
+        },
+        "how": "ฟังช่วงที่ <b>Tom</b> พูดว่า <i>most of the studies were old</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>A</b>"
+       }
+      },
+      {
+       "n": 23,
+       "text": "The students measured noise by using",
+       "options": [
+        "hired equipment.",
+        "equipment from the physics department.",
+        "a phone application."
+       ],
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 6,
+         "quote": "we used an app on our phones instead"
+        },
+        "how": "ฟังช่วงที่ <b>Maya</b> พูดว่า <i>we used an app on our phones instead</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>C</b>"
+       }
+      },
+      {
+       "n": 24,
+       "text": "What surprised Maya about the results?",
+       "options": [
+        "Some parks were noisier than shopping streets.",
+        "Traffic was quieter than expected.",
+        "Noise levels did not change at night."
+       ],
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 9,
+         "quote": "two of them were louder than the shopping streets"
+        },
+        "how": "ฟังช่วงที่ <b>Maya</b> พูดว่า <i>two of them were louder than the shopping streets</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>A</b>"
+       }
+      },
+      {
+       "n": 25,
+       "text": "How will the students begin their presentation?",
+       "options": [
+        "by showing graphs",
+        "by playing recordings",
+        "by asking questions"
+       ],
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 11,
+         "quote": "play some recordings at the start"
+        },
+        "how": "ฟังช่วงที่ <b>Tom</b> พูดว่า <i>play some recordings at the start</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>B</b>"
+       }
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "title": "Questions 26–30",
+     "instruction": "Who will do each of the following tasks? Write the correct letter, A–D. You may use any letter more than once.",
+     "list": [
+      "A Maya",
+      "B Tom",
+      "C both Maya and Tom",
+      "D the tutor"
+     ],
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "questions": [
+      {
+       "n": 26,
+       "text": "finish the introduction",
+       "answer": "A",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 14,
+         "quote": "I've already drafted that, so I'll finish it"
+        },
+        "how": "ฟังช่วงที่ <b>Maya</b> พูดว่า <i>I've already drafted that, so I'll finish it</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>A</b>"
+       }
+      },
+      {
+       "n": 27,
+       "text": "prepare the maps",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 15,
+         "quote": "I'll do the maps"
+        },
+        "how": "ฟังช่วงที่ <b>Tom</b> พูดว่า <i>I'll do the maps</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>B</b>"
+       }
+      },
+      {
+       "n": 28,
+       "text": "write up the interviews",
+       "answer": "C",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 17,
+         "quote": "We'll share those"
+        },
+        "how": "ฟังช่วงที่ <b>Maya</b> พูดว่า <i>We'll share those</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>C</b>"
+       }
+      },
+      {
+       "n": 29,
+       "text": "complete the bibliography",
+       "answer": "B",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 19,
+         "quote": "it's my turn"
+        },
+        "how": "ฟังช่วงที่ <b>Tom</b> พูดว่า <i>it's my turn</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>B</b>"
+       }
+      },
+      {
+       "n": 30,
+       "text": "book a room for practice",
+       "answer": "D",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 21,
+         "quote": "leave that with me"
+        },
+        "how": "ฟังช่วงที่ <b>Tutor</b> พูดว่า <i>leave that with me</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>D</b>"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "title": "Part 4",
+   "subtitle": "Questions 31–40",
+   "intro": "The history of the pencil — A lecture on everyday design.",
+   "texts": [
+    {
+     "title": "The history of the pencil",
+     "paragraphs": [
+      {
+       "id": "",
+       "text": "Lecturer: Good afternoon. In this series we've been looking at objects that are so ordinary that we no longer notice them. Today's example is the pencil."
+      },
+      {
+       "id": "",
+       "text": "Lecturer: The story begins in the north of England in the sixteenth century, when a large deposit of graphite was discovered. According to tradition it was uncovered by a storm, which had blown down a tree."
+      },
+      {
+       "id": "",
+       "text": "Lecturer: Local farmers were the first to find a use for it. They used it to mark their sheep, so that they could tell which animals were theirs."
+      },
+      {
+       "id": "",
+       "text": "Lecturer: People at the time didn't understand what the material was. They believed it was a kind of lead, and that mistake survives in the language, because we still talk about the lead in a pencil."
+      },
+      {
+       "id": "",
+       "text": "Lecturer: Graphite is soft and it breaks easily, so early users wrapped it in string to protect it. Wooden cases came later, and were probably first made in Italy."
+      },
+      {
+       "id": "",
+       "text": "Lecturer: For a long time the best graphite came only from England, and it was so valuable that it was moved under armed guard. That became a serious problem for France in the seventeen nineties, when war cut off the supply."
+      },
+      {
+       "id": "",
+       "text": "Lecturer: A French officer called Conté was asked to find an answer. His solution was to mix powdered graphite with clay and then bake it in an oven."
+      },
+      {
+       "id": "",
+       "text": "Lecturer: This did more than save material. By changing the proportions, he could control the hardness of the pencil, and that is the basis of the grades we use today."
+      },
+      {
+       "id": "",
+       "text": "Lecturer: Let me turn to the shape. Round pencils are comfortable, but they roll off a desk. A six-sided pencil stays where it is, and it also wastes less wood, because more of them can be cut from a single block."
+      },
+      {
+       "id": "",
+       "text": "Lecturer: And the colour? Many pencils are painted yellow. This dates from the eighteen nineties, when one manufacturer wanted to suggest that its product was a luxury, and chose a colour linked with royalty in China."
+      },
+      {
+       "id": "",
+       "text": "Lecturer: Finally, why has the pencil survived in a digital age? One reason is that it works almost anywhere. It doesn't need a battery, it writes in the cold, and marks can be removed. For designers in particular, that freedom to make mistakes is its greatest strength."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "input",
+     "title": "Questions 31–40",
+     "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+     "questions": [
+      {
+       "n": 31,
+       "text": "Graphite is said to have been uncovered by a ___",
+       "answer": "storm",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "it was uncovered by a storm"
+        },
+        "how": "ฟังช่วงที่ <b>Lecturer</b> พูดว่า <i>it was uncovered by a storm</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>storm</b>"
+       }
+      },
+      {
+       "n": 32,
+       "text": "It was first used by farmers to mark their ___",
+       "answer": "sheep",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "They used it to mark their sheep"
+        },
+        "how": "ฟังช่วงที่ <b>Lecturer</b> พูดว่า <i>They used it to mark their sheep</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>sheep</b>"
+       }
+      },
+      {
+       "n": 33,
+       "text": "People wrongly believed the material was a type of ___",
+       "answer": "lead",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "They believed it was a kind of lead"
+        },
+        "how": "ฟังช่วงที่ <b>Lecturer</b> พูดว่า <i>They believed it was a kind of lead</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>lead</b>"
+       }
+      },
+      {
+       "n": 34,
+       "text": "To protect it, early users wrapped the graphite in ___",
+       "answer": "string",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "wrapped it in string"
+        },
+        "how": "ฟังช่วงที่ <b>Lecturer</b> พูดว่า <i>wrapped it in string</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>string</b>"
+       }
+      },
+      {
+       "n": 35,
+       "text": "In the 1790s France lost its supply because of ___",
+       "answer": "war",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "war cut off the supply"
+        },
+        "how": "ฟังช่วงที่ <b>Lecturer</b> พูดว่า <i>war cut off the supply</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>war</b>"
+       }
+      },
+      {
+       "n": 36,
+       "text": "Conté mixed graphite powder with ___",
+       "answer": "clay",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 6,
+         "quote": "mix powdered graphite with clay"
+        },
+        "how": "ฟังช่วงที่ <b>Lecturer</b> พูดว่า <i>mix powdered graphite with clay</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>clay</b>"
+       }
+      },
+      {
+       "n": 37,
+       "text": "Changing the mixture made it possible to control the ___ of the pencil",
+       "answer": "hardness",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 7,
+         "quote": "he could control the hardness of the pencil"
+        },
+        "how": "ฟังช่วงที่ <b>Lecturer</b> พูดว่า <i>he could control the hardness of the pencil</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>hardness</b>"
+       }
+      },
+      {
+       "n": 38,
+       "text": "Six-sided pencils do not roll and use less ___",
+       "answer": "wood",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 8,
+         "quote": "it also wastes less wood"
+        },
+        "how": "ฟังช่วงที่ <b>Lecturer</b> พูดว่า <i>it also wastes less wood</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>wood</b>"
+       }
+      },
+      {
+       "n": 39,
+       "text": "Yellow paint was meant to suggest that the product was a ___",
+       "answer": "luxury",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 9,
+         "quote": "its product was a luxury"
+        },
+        "how": "ฟังช่วงที่ <b>Lecturer</b> พูดว่า <i>its product was a luxury</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>luxury</b>"
+       }
+      },
+      {
+       "n": 40,
+       "text": "For designers, the main advantage is the freedom to make ___",
+       "answer": "mistakes",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 10,
+         "quote": "that freedom to make mistakes is its greatest strength"
+        },
+        "how": "ฟังช่วงที่ <b>Lecturer</b> พูดว่า <i>that freedom to make mistakes is its greatest strength</i>",
+        "think": "ประโยคนี้ตรงกับโจทย์ คำตอบคือ <b>mistakes</b>"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

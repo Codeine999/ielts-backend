@@ -1,0 +1,309 @@
+{
+ "id": "four-day-week",
+ "kind": "passage",
+ "title": "The Four-Day Week",
+ "module": "Passage practice",
+ "minutes": 20,
+ "parts": [
+  {
+   "id": "P1",
+   "title": "Passage",
+   "subtitle": "Questions 1–14",
+   "texts": [
+    {
+     "title": "The Four-Day Week: From Experiment to Policy?",
+     "paragraphs": [
+      {
+       "id": "A",
+       "text": "Few features of modern working life seem as fixed as the five-day week. It began in the early twentieth century, when some factory owners in the United States started closing on Saturdays to accommodate workers who observed a religious day of rest on that day. Other employers soon copied the practice after noticing that rested staff made fewer errors and had fewer accidents. By the 1940s the five-day week had become the standard pattern across most industrialised nations, and for the following eighty years it changed very little. Yet in the last decade a growing number of organisations have begun to ask whether the arrangement still serves anyone well, particularly now that many employees can complete tasks from home and be contacted at almost any hour of the day."
+      },
+      {
+       "id": "B",
+       "text": "The most widely discussed experiments have been organised by an independent research group working with companies in several countries. In its largest pilot, around sixty firms, ranging from small marketing agencies to a fish-and-chip restaurant, agreed to reduce staff hours by roughly a fifth without cutting pay. Participants were not told how to reorganise. Instead, managers and employees were asked to devise their own methods for completing the same work in less time, and many held workshops in which staff suggested which tasks could be shortened, automated or dropped altogether. The researchers then tracked revenue, absenteeism and staff turnover over a period of six months, and they also surveyed employees about their stress levels and their satisfaction with life outside work."
+      },
+      {
+       "id": "C",
+       "text": "The results surprised many sceptics. Average revenue across the participating companies stayed broadly level, and in some cases rose slightly. Sick days fell by about two-thirds, and resignations dropped by more than a third. Employees reported lower levels of burnout and said they found it easier to combine work with caring responsibilities. Almost all the firms chose to continue the new schedule once the trial ended. Several managers admitted that the shorter week had forced them to cancel meetings that served no real purpose, and to replace long email chains with brief conversations. In other words, much of the time that had apparently been saved had previously been wasted."
+      },
+      {
+       "id": "D",
+       "text": "Not every sector adapts easily, however. Hospitals, schools and emergency services must be staffed at fixed times, and simply removing a day would leave gaps in provision. Some organisations have responded by compressing the same total hours into four longer days, but this approach has drawbacks. Employees in one study reported feeling more exhausted at the end of ten-hour shifts, and several said that the extra day off did not compensate for the strain. Researchers therefore distinguish between a genuine reduction in working hours and a mere rearrangement of them, and they warn that the benefits seen in the large pilots may not apply to schedules that merely repackage the same workload."
+      },
+      {
+       "id": "E",
+       "text": "Critics raise further concerns. Some economists argue that results from volunteer firms cannot be generalised, since companies that join a trial are likely to be those already enthusiastic about change. Others point out that productivity gains may be hard to sustain: staff who work intensely for a six-month pilot may eventually tire of the pace. There is also the question of fairness. Workers in jobs where output is difficult to measure, such as care work, risk being left with the five-day week while office colleagues enjoy three-day weekends. Without careful design, one commentator has suggested, a shorter week could widen the gap between those who already enjoy flexibility and those who do not."
+      },
+      {
+       "id": "F",
+       "text": "Governments have begun to take notice. A number of national and regional authorities have funded pilots in the public sector, and one country's legislature has debated making a shorter standard week a legal right. Business groups have generally been cautious, warning that rigid legal requirements could damage smaller firms that operate on thin margins. Supporters respond that flexibility could be built into any law, allowing employers to phase in changes over several years and to adapt the details to their own industries. Trade unions, for their part, have mostly welcomed the debate but insist that any reduction in hours must not come with a reduction in take-home pay."
+      },
+      {
+       "id": "G",
+       "text": "What seems clear is that the debate has moved on. Ten years ago the idea was dismissed as a fantasy; today it is treated as a serious option that deserves systematic testing. Whether the four-day week becomes the new norm may depend less on the evidence from offices than on how effectively it can be adapted for workers whose jobs cannot be easily rescheduled. If that challenge can be met, the five-day week may eventually look as dated as the six-day week does now."
+      }
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "match",
+     "title": "Questions 1–5",
+     "instruction": "Reading Passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below. Write the correct number, i–vii. (มี heading เกิน 2 อัน)",
+     "list": [
+      "i  The disadvantages of compressed hours",
+      "ii  A public debate over legal change",
+      "iii  How the trial was designed",
+      "iv  Unexpected benefits for employers and staff",
+      "v  Doubts about the reliability of the findings",
+      "vi  The history of an old tradition",
+      "vii  Why the idea no longer seems unrealistic"
+     ],
+     "options": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii"
+     ],
+     "questions": [
+      {
+       "n": 1,
+       "text": "Paragraph B",
+       "answer": "iii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "Participants were not told how to reorganise."
+        },
+        "how": "อ่านประโยคแรกและประโยคสุดท้ายของ B ก่อน แล้วสรุปว่าทั้งย่อหน้าเล่าเรื่องอะไร: ใครเข้าร่วม (sixty firms) ลดชั่วโมงเท่าไร (a fifth) ไม่ตัดเงินเดือน ให้บริษัทคิดวิธีเอง และติดตามผล 6 เดือน.",
+        "think": "ทั้งย่อหน้าอธิบาย \"รูปแบบการทดลอง\" → <b>iii How the trial was designed</b>. หัวข้อ iv (ผลลัพธ์) เป็นกับดักเพราะผลลัพธ์จริงอยู่ย่อหน้า C ส่วน B ยังไม่พูดถึงผลเลย.",
+        "tech": "Matching headings: heading ต้องครอบคลุม <b>ใจความหลักของทั้งย่อหน้า</b> ไม่ใช่แค่คำเดียวหรือประโยคเดียว. ขีดฆ่า heading ที่ใช้แล้ว และระวัง heading ที่มีคำเหมือนแต่ขอบเขตไม่ตรง."
+       }
+      },
+      {
+       "n": 2,
+       "text": "Paragraph C",
+       "answer": "iv",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "The results surprised many sceptics."
+        },
+        "how": "ประโยคแรกบอกชัด: <i>The results surprised many sceptics</i> แล้วตามด้วยรายการผลดี: รายได้คงที่ วันลาป่วยลด ลาออกลด burnout ลดลง.",
+        "think": "surprised sceptics = unexpected; ผลดีทั้งต่อบริษัท (revenue) และพนักงาน (sick days, burnout) → <b>iv Unexpected benefits for employers and staff</b>. ย่อหน้า C ไม่ได้พูดถึงการออกแบบการทดลองหรือข้อสงสัย.",
+        "tech": "ประโยคแรกของย่อหน้ามักเป็น topic sentence. ให้ paraphrase: surprised → unexpected, results/revenue/sick days → benefits."
+       }
+      },
+      {
+       "n": 3,
+       "text": "Paragraph D",
+       "answer": "i",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "Some organisations have responded by compressing the same total hours into four longer days, but this approach has drawbacks."
+        },
+        "how": "D เริ่มด้วย <i>Not every sector adapts easily</i> แล้วโฟกัสที่ compressing hours into four longer days และ <i>drawbacks</i> (เหนื่อยกว่า วันหยุดเพิ่มไม่คุ้ม).",
+        "think": "compressing = compressed, drawbacks = disadvantages → <b>i The disadvantages of compressed hours</b>.",
+        "tech": "Heading มักใช้ paraphrase ของคำสำคัญ (compressing → compressed, drawbacks → disadvantages). ฝึกจับคู่คำเหล่านี้."
+       }
+      },
+      {
+       "n": 4,
+       "text": "Paragraph E",
+       "answer": "v",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "results from volunteer firms cannot be generalised"
+        },
+        "how": "E เริ่มด้วย <i>Critics raise further concerns</i> แล้วยกข้อโต้แย้ง: ผลจากบริษัทอาสาสมัคร (volunteer) ใช้ทั่วไปไม่ได้, ประสิทธิภาพอาจไม่ยั่งยืน, ความไม่เป็นธรรม.",
+        "think": "ทั้งหมดเป็นการตั้งคำถามกับ \"ความน่าเชื่อถือ/การนำผลไปใช้\" → <b>v Doubts about the reliability of the findings</b>. หัวข้อ ii ไม่ใช่เพราะ E ไม่พูดถึงรัฐบาลหรือกฎหมาย.",
+        "tech": "ย่อหน้าที่ไม่มี keyword ตรง heading ให้ดู \"น้ำเสียง\" ของผู้เขียน: critics, concerns, argue = ข้อสงสัย/ข้อโต้แย้ง."
+       }
+      },
+      {
+       "n": 5,
+       "text": "Paragraph F",
+       "answer": "ii",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 5,
+         "quote": "one country's legislature has debated making a shorter standard week a legal right"
+        },
+        "how": "F เปิดด้วย <i>Governments have begun to take notice</i> → รัฐ, legislature, law, business groups, trade unions ถกเถียงกันเรื่องกฎหมาย.",
+        "think": "legislature debated … legal right = a public debate over legal change → <b>ii</b>. heading vii (ทำไมความคิดนี้ดูไม่เพ้อฝันแล้ว) ตรงกับย่อหน้า G ที่สรุปว่า \"the debate has moved on\" ไม่ใช่ F.",
+        "tech": "Heading ที่เกินมา (vi, vii) มักตรงกับย่อหน้าที่ไม่ได้ถูกถาม (A, G). เช็กว่า heading ที่ไม่ได้ใช้ตรงกับย่อหน้าไหน จะช่วยยืนยันว่าไม่ได้เลือกผิด."
+       }
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "title": "Questions 6–10",
+     "instruction": "Do the following statements agree with the information given in the Reading Passage? Choose TRUE / FALSE / NOT GIVEN",
+     "questions": [
+      {
+       "n": 6,
+       "text": "The five-day week had become standard in most industrialised countries before 1950.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 0,
+         "quote": "By the 1940s the five-day week had become the standard pattern across most industrialised nations"
+        },
+        "how": "Keyword: <b>standard</b>, <b>most industrialised countries</b>, <b>before 1950</b> (ตัวเลขช่วงเวลา). ค้นหา 1940s/standard ใน A.",
+        "think": "By the 1940s = ก่อน 1950 (the 1940s จบที่ 1949); standard pattern across most industrialised nations ตรงกับโจทย์ → <b>TRUE</b>. ต้องแปลงช่วงเวลา (1940s → before 1950) เป็นความหมายเดียวกัน.",
+        "tech": "โจทย์ T/F/NG มักเปลี่ยนตัวเลข/ช่วงเวลาเป็นอีกแบบที่มีความหมายเดียวกัน. อย่าหาแค่ตัวเลขเดิม ให้คิดความหมาย."
+       }
+      },
+      {
+       "n": 7,
+       "text": "In the largest pilot, employees' pay was reduced in proportion to their hours.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "agreed to reduce staff hours by roughly a fifth without cutting pay"
+        },
+        "how": "Keyword: <b>largest pilot</b>, <b>pay reduced</b>. ใน B: <i>reduce staff hours by roughly a fifth <u>without cutting pay</u></i>.",
+        "think": "โจทย์บอกว่าเงินลดตามชั่วโมง แต่ passage บอก \"ไม่ตัดเงิน\" → ขัดแย้งตรงๆ = <b>FALSE</b>.",
+        "tech": "ระวังคำว่า <b>without</b> / <b>not</b> / <b>no</b> ที่ทำให้ความหมายกลับด้าน. อ่านให้ครบทั้งประโยค."
+       }
+      },
+      {
+       "n": 8,
+       "text": "Many firms found it difficult to persuade enough employees to take part in the trial.",
+       "answer": "NOT GIVEN",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "around sixty firms"
+        },
+        "how": "Keyword: <b>persuade employees</b>, <b>take part</b>, <b>difficult</b>. ค้นเรื่องการเข้าร่วม/การหาผู้เข้าร่วมใน B (เป็นเรื่องของ pilot) พบแค่ว่ามี 60 บริษัทเข้าร่วม.",
+        "think": "passage ไม่พูดถึง \"ความยากในการชักชวนพนักงาน\" เลย ทั้งไม่ยืนยันและไม่ปฏิเสธ → <b>NOT GIVEN</b>. (ประโยคที่ใกล้เคียงอย่าง \"Participants were not told how to reorganise\" พูดเรื่องอื่น)",
+        "tech": "ถ้าหลังอ่านย่อหน้าที่เกี่ยวข้องแล้วชี้ประโยคหลักฐานไม่ได้เลย (ทั้ง T และ F) ให้ตอบ NG. อย่าเดาจากความเป็นไปได้ในชีวิตจริง."
+       }
+      },
+      {
+       "n": 9,
+       "text": "Every employee in the study welcomed the compressed four-day schedule.",
+       "answer": "FALSE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 3,
+         "quote": "several said that the extra day off did not compensate for the strain"
+        },
+        "how": "Keyword: <b>Every employee</b> (extreme word), <b>welcomed</b>, <b>compressed</b> (= four longer days). ค้นใน D.",
+        "think": "D บอกว่าพนักงานรู้สึกเหนื่อยกว่าและ <i>several said the extra day off did not compensate</i> → มีคนไม่ชอบ ดังนั้น \"ทุกคนยินดี\" ผิด = <b>FALSE</b>.",
+        "tech": "คำ extreme (every, all) เจอตัวอย่างค้านเพียงคนเดียวก็เป็น FALSE ได้. ตรงข้ามกับ NG: ที่นี่ passage \"พูดถึง\" ปฏิกิริยาของพนักงาน."
+       }
+      },
+      {
+       "n": 10,
+       "text": "Some economists believe that firms which volunteer for a trial may not be typical.",
+       "answer": "TRUE",
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "companies that join a trial are likely to be those already enthusiastic about change"
+        },
+        "how": "Keyword: <b>economists</b>, <b>volunteer</b>, <b>not typical</b> (= cannot be generalised). ค้นคำว่า economists ใน E.",
+        "think": "Some economists argue … cannot be generalised, companies … likely already enthusiastic = ไม่เป็นตัวแทนของบริษัททั่วไป → <b>TRUE</b>.",
+        "tech": "\"not typical\" ไม่ใช่คำใน passage แต่คือ paraphrase ของ \"cannot be generalised\". ฝึกแปลงเป็นความหมายด้วยภาษาตัวเอง."
+       }
+      }
+     ]
+    },
+    {
+     "type": "input",
+     "title": "Questions 11–14",
+     "instruction": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "n": 11,
+       "text": "Managers and employees were asked to devise their own ___ for completing the same work in less time.",
+       "answer": [
+        "methods"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 1,
+         "quote": "devise their own methods for completing the same work in less time"
+        },
+        "how": "ข้อเติมคำ: ใช้ keyword ที่อยู่รอบช่องว่าง (devise their own, completing the same work) ไปค้น. ลำดับคำตอบเรียงตาม passage. ใน B ประโยคเดียวกันเป๊ะ.",
+        "think": "ช่องว่างต้องเป็นคำนามพหูพจน์ตาม \"their own\" และตรงความหมาย → <b>methods</b>.",
+        "tech": "เติมคำ: (1) เดาชนิดคำ (นาม/กริยา/คำคุณศัพท์) (2) คัดคำจาก passage ตรงตัว ห้ามเปลี่ยนรูป (3) เช็กจำนวนคำไม่เกินที่กำหนด (4) ตรวจสะกด."
+       }
+      },
+      {
+       "n": 12,
+       "text": "After the trial, the number of ___ taken by employees fell by about two-thirds.",
+       "answer": [
+        "sick days",
+        "sick leave"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "Sick days fell by about two-thirds"
+        },
+        "how": "Keyword: <b>fell by about two-thirds</b> (ตัวเลข/สัดส่วน หาง่ายสุด) → C: <i>Sick days fell by about two-thirds</i>.",
+        "think": "ช่องว่างตามหลัง \"number of … taken\" = สิ่งที่ถูก \"take\" ได้ → <b>sick days</b> (2 คำ ไม่เกินที่กำหนด).",
+        "tech": "มองหาตัวเลขหรือเปอร์เซ็นต์ก่อน เพราะเป็น keyword ที่ไม่ถูก paraphrase. สังเกตว่ามี two-thirds แล้วก็มี \"more than a third\" (resignations) เป็นกับดักถัดไป."
+       }
+      },
+      {
+       "n": 13,
+       "text": "Some managers realised that they had been holding meetings with no real ___.",
+       "answer": [
+        "purpose"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 2,
+         "quote": "cancel meetings that served no real purpose"
+        },
+        "how": "Keyword: <b>managers</b>, <b>meetings</b>, <b>no real</b> → C: <i>cancel meetings that served no real purpose</i>.",
+        "think": "ประโยคโจทย์ใช้ \"no real ___\" เหมือนใน passage ทุกคำ ต้องการคำนาม → <b>purpose</b>.",
+        "tech": "ในข้อเติมคำ บางครั้งโจทย์ใช้วลีเดียวกับ passage ช่วยให้หาเจอเร็ว แต่ให้เช็กว่าคำที่เติมถูกไวยากรณ์ด้วย."
+       }
+      },
+      {
+       "n": 14,
+       "text": "Workers in jobs such as ___ may be left on the five-day week while others enjoy shorter weeks.",
+       "answer": [
+        "care work"
+       ],
+       "teach": {
+        "evidence": {
+         "text": 0,
+         "paragraph": 4,
+         "quote": "Workers in jobs where output is difficult to measure, such as care work"
+        },
+        "how": "Keyword: <b>left on the five-day week</b>, <b>others enjoy shorter</b> → E: <i>Workers in jobs … such as care work, risk being left with the five-day week</i>.",
+        "think": "\"such as\" ตามด้วยตัวอย่างอาชีพ → <b>care work</b> (2 คำ). อย่าตอบ \"office colleagues\" ซึ่งเป็นฝั่งตรงข้าม.",
+        "tech": "\"such as / for example\" ในโจทย์และ passage เป็นสัญญาณว่าคำตอบคือตัวอย่าง. ตัดกับดักที่อยู่ใกล้กันแต่คนละบทบาท."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
